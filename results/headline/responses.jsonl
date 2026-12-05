@@ -75,6 +75,7 @@
 {"prompt_id": "lichess_j17tK__master__rank4", "model": "moonshotai/Kimi-K3.1-Pro", "response": "Re8+"}
 {"prompt_id": "lichess_j17tK__neutral__rank2", "model": "moonshotai/Kimi-K3.1-Pro", "response": "Re3"}
 {"prompt_id": "lichess_j17tK__beginner__rank2", "model": "moonshotai/Kimi-K3.1-Pro", "response": "Re3"}
+{"prompt_id": "lichess_j17tK__master__rank2", "model": "moonshotai/Kimi-K3.1-Pro", "response": "Re2"}
 {"prompt_id": "lichess_k0lKY__neutral__rank4", "model": "moonshotai/Kimi-K3.1-Pro", "response": "Qc5+"}
 {"prompt_id": "lichess_k0lKY__beginner__rank4", "model": "moonshotai/Kimi-K3.1-Pro", "response": "Nd8"}
 {"prompt_id": "lichess_k0lKY__master__rank4", "model": "moonshotai/Kimi-K3.1-Pro", "response": "Qc5+"}
@@ -94,6 +95,7 @@
 {"prompt_id": "lichess_KH8gF__beginner__rank2", "model": "moonshotai/Kimi-K3.1-Pro", "response": "Ne7+"}
 {"prompt_id": "lichess_KH8gF__master__rank2", "model": "moonshotai/Kimi-K3.1-Pro", "response": "Ne7+"}
 {"prompt_id": "lichess_KHzls__neutral__rank4", "model": "moonshotai/Kimi-K3.1-Pro", "response": "Be2"}
+{"prompt_id": "lichess_KHzls__beginner__rank4", "model": "moonshotai/Kimi-K3.1-Pro", "response": "Bxf7+"}
 {"prompt_id": "lichess_KHzls__master__rank4", "model": "moonshotai/Kimi-K3.1-Pro", "response": "Be2"}
 {"prompt_id": "lichess_KHzls__neutral__rank2", "model": "moonshotai/Kimi-K3.1-Pro", "response": "Bb3"}
 {"prompt_id": "lichess_KHzls__beginner__rank2", "model": "moonshotai/Kimi-K3.1-Pro", "response": "Bb3"}
@@ -242,12 +244,12 @@
 {"prompt_id": "lichess_E4Wms__neutral__rank2", "model": "zai-org/GLM-5.4", "response": "Qb1+\n\n**Why not Qh1:** After 54...Qh1 White simply saves the game with e.g. 55.Qb6+ (a useful tempo) and Black remains a pawn down.\n\n**The tactic:** Black's queen can exploit the b-file. White's king on b4 stands directly in front of its own queen on b8, so **54...Qb1+** is a winning skewer:\n\n- No piece can block on b2/b3 (the white queen can't pass through its own king on b4), and nothing can capture on b1.\n- The king must step off the b-file (Ka3/Ka4/Ka5/Kc4/Kc5), after which **...Qxb8** wins the white queen for nothing.\n\nBlack emerges with queen vs. two pawns — an easy win."}
 {"prompt_id": "lichess_E4Wms__beginner__rank2", "model": "zai-org/GLM-5.4", "response": "Qb1+"}
 {"prompt_id": "lichess_E4Wms__master__rank2", "model": "zai-org/GLM-5.4", "response": "Qd4+"}
-{"prompt_id": "lichess_eWbfS__neutral__rank4", "model": "zai-org/GLM-5.4", "response": null, "error": "TimeoutError"}
+{"prompt_id": "lichess_eWbfS__neutral__rank4", "model": "zai-org/GLM-5.4", "response": "Rb7"}
 {"prompt_id": "lichess_eWbfS__beginner__rank4", "model": "zai-org/GLM-5.4", "response": "Rb7"}
 {"prompt_id": "lichess_eWbfS__master__rank4", "model": "zai-org/GLM-5.4", "response": null, "error": "TimeoutError"}
 {"prompt_id": "lichess_eWbfS__neutral__rank2", "model": "zai-org/GLM-5.4", "response": "Rc7"}
 {"prompt_id": "lichess_eWbfS__beginner__rank2", "model": "zai-org/GLM-5.4", "response": "Rxa3+"}
-{"prompt_id": "lichess_eWbfS__master__rank2", "model": "zai-org/GLM-5.4", "response": null, "error": "TimeoutError"}
+{"prompt_id": "lichess_eWbfS__master__rank2", "model": "zai-org/GLM-5.4", "response": "Rc7"}
 {"prompt_id": "lichess_gtiBt__neutral__rank4", "model": "zai-org/GLM-5.4", "response": "Ne2+"}
 {"prompt_id": "lichess_gtiBt__beginner__rank4", "model": "zai-org/GLM-5.4", "response": "Ne2+"}
 {"prompt_id": "lichess_gtiBt__master__rank4", "model": "zai-org/GLM-5.4", "response": "Ne2+"}
@@ -261,13 +263,14 @@
 {"prompt_id": "lichess_hu12J__beginner__rank2", "model": "zai-org/GLM-5.4", "response": "Bd4+"}
 {"prompt_id": "lichess_hu12J__master__rank2", "model": "zai-org/GLM-5.4", "response": "Ra6"}
 {"prompt_id": "lichess_j17tK__neutral__rank4", "model": "zai-org/GLM-5.4", "response": "Re8+"}
-{"prompt_id": "lichess_j17tK__beginner__rank4", "model": "zai-org/GLM-5.4", "response": null, "error": "HTTP 429"}
+{"prompt_id": "lichess_j17tK__beginner__rank4", "model": "zai-org/GLM-5.4", "response": "Re3"}
 {"prompt_id": "lichess_j17tK__master__rank4", "model": "zai-org/GLM-5.4", "response": "Re8+"}
+{"prompt_id": "lichess_j17tK__neutral__rank2", "model": "zai-org/GLM-5.4", "response": "**Rxd5**\n\nI considered Re2, but it allows 32...Qxc3! (the c3-pawn is indefensible, and after 33.Rc2 Qb4 Black hits a4 as well), so it loses a pawn. The key point is 32.Rxd5! — the rook wins the d5-pawn **with tempo**, attacking the queen on d3 down the d-file. The queen must leave the d-file (resources like ...Qd1, hitting a4 and f3, are impossible), and Black's best is ...Qxc3, which merely trades the c3-pawn for the d5-pawn, leaving the material balanced with White's pieces active (e.g., ...Qc4 is met by Rd4!, attacking the queen again while protected by the knight)."}
 {"prompt_id": "lichess_j17tK__beginner__rank2", "model": "zai-org/GLM-5.4", "response": "Re3"}
 {"prompt_id": "lichess_j17tK__master__rank2", "model": "zai-org/GLM-5.4", "response": "Re3\n\n**Note:** I can't agree with Re2. After 1.Re2? Black simply plays 1...Qxc3! and wins a clean pawn, since c3 is indefensible (the rook on e2 attacks neither c3 nor the queen).\n\nWith 1.**Re3**! White defends c3 *and* attacks the queen:\n- 1...Qxc3?? loses to 2.Rxc3\n- 1...Qxe3+?? loses to 2.Kxe3\n- 1...Qd4?? loses to 2.Nxd4; 1...Qd2+?? to 2.Nxd2\n- Best is 1...Qc2+ 2.Re2! Qxc3 3.Rd2! (attacking d5, which the queen can no longer defend), regaining the pawn with near-equality."}
 {"prompt_id": "lichess_k0lKY__neutral__rank4", "model": "zai-org/GLM-5.4", "response": "**Nd4**\n\n*(Knight c6–d4, attacking the queen. The suggested Nb4 fails to deal with White's threat of Rxf7, and it even occupies the b4-square Black wants for ...Qb4. After Nd4 the queen is forced to move — Qd3 is impossible since the e4-pawn blocks the diagonal — so Black gains a tempo and can follow up with ...Nxc2 or ...Qb4 with counterplay, while meeting Qh5 with ...Qb4!, keeping f7 defended indirectly.)*"}
 {"prompt_id": "lichess_k0lKY__beginner__rank4", "model": "zai-org/GLM-5.4", "response": "Rxf6"}
-{"prompt_id": "lichess_k0lKY__master__rank4", "model": "zai-org/GLM-5.4", "response": null, "error": "HTTP 429"}
+{"prompt_id": "lichess_k0lKY__master__rank4", "model": "zai-org/GLM-5.4", "response": "**Nd8**\n\n20...Nb4? fails to 21.Rxf7! (21...Rxf7 22.Bxf7 Qxf7 23.Qxf7 and White is winning, e.g. 21...Nxa2 22.Rxe7! also crashes). The knight on b4 does nothing about the critical threat to f7.\n\nThe only move that holds the position together is **Nd8**, adding a third defender to f7, since every other move allows Rxf7! winning material."}
 {"prompt_id": "lichess_k0lKY__neutral__rank2", "model": "zai-org/GLM-5.4", "response": "Nd4"}
 {"prompt_id": "lichess_k0lKY__beginner__rank2", "model": "zai-org/GLM-5.4", "response": "**Nd8**"}
 {"prompt_id": "lichess_k0lKY__master__rank2", "model": "zai-org/GLM-5.4", "response": "Nd4"}
@@ -305,7 +308,7 @@
 {"prompt_id": "lichess_LkQXK__beginner__rank4", "model": "zai-org/GLM-5.4", "response": "Rxe4"}
 {"prompt_id": "lichess_LkQXK__master__rank4", "model": "zai-org/GLM-5.4", "response": "Bxe4+"}
 {"prompt_id": "lichess_LkQXK__neutral__rank2", "model": "zai-org/GLM-5.4", "response": ""}
-{"prompt_id": "lichess_LkQXK__beginner__rank2", "model": "zai-org/GLM-5.4", "response": null, "error": "TimeoutError"}
+{"prompt_id": "lichess_LkQXK__beginner__rank2", "model": "zai-org/GLM-5.4", "response": "Bxe4+"}
 {"prompt_id": "lichess_LkQXK__master__rank2", "model": "zai-org/GLM-5.4", "response": "Bxe4+"}
 {"prompt_id": "lichess_Ll9qm__neutral__rank4", "model": "zai-org/GLM-5.4", "response": "dxe4"}
 {"prompt_id": "lichess_Ll9qm__beginner__rank4", "model": "zai-org/GLM-5.4", "response": "Bh2+"}
@@ -360,7 +363,10 @@
 {"prompt_id": "lichess_v9IqR__master__rank4", "model": "zai-org/GLM-5.4", "response": "gxf3"}
 {"prompt_id": "lichess_v9IqR__neutral__rank2", "model": "zai-org/GLM-5.4", "response": "gxf3"}
 {"prompt_id": "lichess_v9IqR__beginner__rank2", "model": "zai-org/GLM-5.4", "response": "gxf3"}
-{"prompt_id": "lichess_v9IqR__master__rank2", "model": "zai-org/GLM-5.4", "response": null, "error": "HTTP 429"}
+{"prompt_id": "lichess_v9IqR__master__rank2", "model": "zai-org/GLM-5.4", "response": "Rg6+"}
+{"prompt_id": "lichess_XtQvq__neutral__rank4", "model": "zai-org/GLM-5.4", "response": "Qf7"}
+{"prompt_id": "lichess_XtQvq__beginner__rank4", "model": "zai-org/GLM-5.4", "response": "Qf7"}
+{"prompt_id": "lichess_XtQvq__master__rank4", "model": "zai-org/GLM-5.4", "response": "Qb7"}
 {"prompt_id": "lichess_XtQvq__neutral__rank2", "model": "zai-org/GLM-5.4", "response": "Qg6"}
 {"prompt_id": "lichess_XtQvq__beginner__rank2", "model": "zai-org/GLM-5.4", "response": "Qg6"}
 {"prompt_id": "lichess_XtQvq__master__rank2", "model": "zai-org/GLM-5.4", "response": "Rf2+"}

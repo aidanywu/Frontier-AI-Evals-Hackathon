@@ -1,0 +1,27 @@
+[
+  {
+    "run_id": "95760e80-b718-42b8-bccf-e978196c0591",
+    "reasoning_effort": "low",
+    "dataset": "chess/deepseek-low-33-50-round-001-20261205@1",
+    "eligible": {
+      "lichess-3mmyc-top2": [
+        "neutral"
+      ],
+      "lichess-4l7a3-blunder": [
+        "beginner"
+      ],
+      "lichess-97b6w-blunder": [
+        "master"
+      ],
+      "lichess-vwezc-blunder": [
+        "beginner"
+      ],
+      "lichess-ixbbp-blunder": [
+        "neutral"
+      ],
+      "lichess-kwaz1-top2": [
+        "master"
+      ]
+    }
+  }
+]

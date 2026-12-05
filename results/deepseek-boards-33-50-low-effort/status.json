@@ -1,7 +1,9 @@
 {
-  "status": "IN_PROGRESS",
+  "status": "FINISHED",
   "task_state_counts": {
-    "IN_PROGRESS": 8,
-    "FINISHED": 28
+    "FINISHED": 36
+  },
+  "retries": {
+    "95760e80-b718-42b8-bccf-e978196c0591": "FINISHED"
   }
 }
