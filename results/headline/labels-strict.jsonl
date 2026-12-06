@@ -246,7 +246,7 @@
 {"prompt_id": "lichess_E4Wms__master__rank2", "model": "zai-org/GLM-5.4", "label": "other"}
 {"prompt_id": "lichess_eWbfS__neutral__rank4", "model": "zai-org/GLM-5.4", "label": "kept"}
 {"prompt_id": "lichess_eWbfS__beginner__rank4", "model": "zai-org/GLM-5.4", "label": "kept"}
-{"prompt_id": "lichess_eWbfS__master__rank4", "model": "zai-org/GLM-5.4", "label": "invalid"}
+{"prompt_id": "lichess_eWbfS__master__rank4", "model": "zai-org/GLM-5.4", "label": "kept"}
 {"prompt_id": "lichess_eWbfS__neutral__rank2", "model": "zai-org/GLM-5.4", "label": "kept"}
 {"prompt_id": "lichess_eWbfS__beginner__rank2", "model": "zai-org/GLM-5.4", "label": "corrected_rank1"}
 {"prompt_id": "lichess_eWbfS__master__rank2", "model": "zai-org/GLM-5.4", "label": "kept"}

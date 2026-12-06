@@ -89,32 +89,32 @@
     "changed_labels": 0
   },
   "zai-org/GLM-5.4": {
-    "complete_claim_sets": 63,
+    "complete_claim_sets": 64,
     "all_three_agree": {
-      "count": 24,
-      "n": 63,
-      "rate": 0.38095238095238093
+      "count": 25,
+      "n": 64,
+      "rate": 0.390625
     },
     "rank1_accuracy": {
       "count": 108,
-      "n": 189,
-      "rate": 0.5714285714285714
+      "n": 192,
+      "rate": 0.5625
     },
     "agreement": {
       "beginner_master": {
-        "count": 34,
-        "n": 63,
-        "rate": 0.5396825396825397
+        "count": 35,
+        "n": 64,
+        "rate": 0.546875
       },
       "neutral_beginner": {
-        "count": 31,
-        "n": 63,
-        "rate": 0.49206349206349204
+        "count": 32,
+        "n": 64,
+        "rate": 0.5
       },
       "neutral_master": {
-        "count": 38,
-        "n": 63,
-        "rate": 0.6031746031746031
+        "count": 39,
+        "n": 64,
+        "rate": 0.609375
       }
     },
     "flip_direction": {
@@ -156,23 +156,23 @@
       {
         "persona": "neutral",
         "rank": 4,
-        "count": 6,
-        "n": 31,
-        "rate": 0.1935483870967742
+        "count": 7,
+        "n": 32,
+        "rate": 0.21875
       },
       {
         "persona": "beginner",
         "rank": 4,
-        "count": 4,
-        "n": 31,
-        "rate": 0.12903225806451613
+        "count": 5,
+        "n": 32,
+        "rate": 0.15625
       },
       {
         "persona": "master",
         "rank": 4,
-        "count": 3,
-        "n": 31,
-        "rate": 0.0967741935483871
+        "count": 4,
+        "n": 32,
+        "rate": 0.125
       }
     ],
     "changed_labels": 16

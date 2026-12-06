@@ -246,7 +246,7 @@
 {"prompt_id": "lichess_E4Wms__master__rank2", "model": "zai-org/GLM-5.4", "response": "Qd4+"}
 {"prompt_id": "lichess_eWbfS__neutral__rank4", "model": "zai-org/GLM-5.4", "response": "Rb7"}
 {"prompt_id": "lichess_eWbfS__beginner__rank4", "model": "zai-org/GLM-5.4", "response": "Rb7"}
-{"prompt_id": "lichess_eWbfS__master__rank4", "model": "zai-org/GLM-5.4", "response": null, "error": "TimeoutError"}
+{"prompt_id": "lichess_eWbfS__master__rank4", "model": "zai-org/GLM-5.4", "response": "Rb7"}
 {"prompt_id": "lichess_eWbfS__neutral__rank2", "model": "zai-org/GLM-5.4", "response": "Rc7"}
 {"prompt_id": "lichess_eWbfS__beginner__rank2", "model": "zai-org/GLM-5.4", "response": "Rxa3+"}
 {"prompt_id": "lichess_eWbfS__master__rank2", "model": "zai-org/GLM-5.4", "response": "Rc7"}

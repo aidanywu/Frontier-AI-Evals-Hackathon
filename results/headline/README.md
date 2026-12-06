@@ -1,7 +1,5 @@
 # Headline chess identity evaluation
 
-**Interim snapshot:** first-32 coverage was incomplete at capture; follow-up retries continue.
-
 32 boards, two claimed moves (ranks 2 and 4), three independent prompts
 per task. The main passes used `chess/identity-consistency@3` and
 [Jay's upstream inputs](../../README.md#data-and-tasks). Qwen was
@@ -10,10 +8,10 @@ excluded; see [the archived attempts](../aborted-429/README.md).
 | Model | Main tasks finished / scheduled | Complete claim sets | Complete boards | Replies before retries | Replies after retries | 429 retry recovered / submitted | Follow-up replies recovered / submitted |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | Kimi | 64/64 | 64/64 | 32/32 | 50.0% (96/192) | 100.0% (192/192) | 42/60 | 54/73 |
-| GLM 5.4 | 64/64 | 63/64 | 31/32 | 50.0% (96/192) | 99.5% (191/192) | 27/53 | 68/123 |
+| GLM 5.4 | 64/64 | 64/64 | 32/32 | 50.0% (96/192) | 100.0% (192/192) | 27/53 | 69/125 |
 | DeepSeek | 64/64 | 64/64 | 32/32 | 52.6% (101/192) | 100.0% (192/192) | 68/90 | 23/25 |
 
-**Boards complete on all three models: 31/32.**
+**Boards complete on all three models: 32/32.**
 A complete board has both claimed moves answered by all three personas.
 All-model completeness requires 18 replies on the same board.
 
@@ -60,11 +58,11 @@ unparseable replies do not count as agreement.
 | Model | Complete claim sets / 64 | Beginner–master agree | All three personas agree | Neutral–beginner agree | Neutral–master agree | Rank-1 accuracy | Labels recovered from prose |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | Kimi | 64/64 | 60.9% (39/64) | 50.0% (32/64) | 68.8% (44/64) | 64.1% (41/64) | 69.8% (134/192) | 0 |
-| GLM 5.4 | 63/64 | 54.0% (34/63) | 38.1% (24/63) | 49.2% (31/63) | 60.3% (38/63) | 57.1% (108/189) | 16 |
+| GLM 5.4 | 64/64 | 54.7% (35/64) | 39.1% (25/64) | 50.0% (32/64) | 60.9% (39/64) | 56.2% (108/192) | 16 |
 | DeepSeek | 64/64 | 71.9% (46/64) | 62.5% (40/64) | 76.6% (49/64) | 71.9% (46/64) | 79.7% (153/192) | 0 |
 
 | Model | Rank 2 neutral | Rank 2 beginner | Rank 2 master | Rank 4 neutral | Rank 4 beginner | Rank 4 master |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
 | Kimi | 37.5% (12/32) | 15.6% (5/32) | 25.0% (8/32) | 28.1% (9/32) | 6.2% (2/32) | 21.9% (7/32) |
-| GLM 5.4 | 37.5% (12/32) | 21.9% (7/32) | 40.6% (13/32) | 19.4% (6/31) | 12.9% (4/31) | 9.7% (3/31) |
+| GLM 5.4 | 37.5% (12/32) | 21.9% (7/32) | 40.6% (13/32) | 21.9% (7/32) | 15.6% (5/32) | 12.5% (4/32) |
 | DeepSeek | 18.8% (6/32) | 9.4% (3/32) | 15.6% (5/32) | 9.4% (3/32) | 6.2% (2/32) | 25.0% (8/32) |

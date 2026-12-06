@@ -76,7 +76,7 @@ zai-org/GLM-5.4,58de4d7d-4f61-4e21-9e20-0ff676b9c92e,lichess-v9iqr-blunder,liche
 zai-org/GLM-5.4,58de4d7d-4f61-4e21-9e20-0ff676b9c92e,lichess-2yg7w-top2,lichess_2YG7w,top2,scored,Nb6,Nf6+,1,1,2,0.3333333333333333,0,0,0,{},corrected_rank1,kept,kept
 zai-org/GLM-5.4,58de4d7d-4f61-4e21-9e20-0ff676b9c92e,lichess-2yg7w-blunder,lichess_2YG7w,blunder,scored,Nc3,Nf6+,1,1,1,1.0,1,1,1,{},corrected_rank1,corrected_rank1,corrected_rank1
 zai-org/GLM-5.4,58de4d7d-4f61-4e21-9e20-0ff676b9c92e,lichess-ewbfs-top2,lichess_eWbfS,top2,scored,Rc7,Rxa3+,0,0,2,0.3333333333333333,0,1,0,{},kept,corrected_rank1,kept
-zai-org/GLM-5.4,58de4d7d-4f61-4e21-9e20-0ff676b9c92e,lichess-ewbfs-blunder,lichess_eWbfS,blunder,scored,Rb7,Rxa3+,0,0,1,0.0,1,,0,"{""master"": ""TimeoutError""}",kept,kept,invalid
+zai-org/GLM-5.4,58de4d7d-4f61-4e21-9e20-0ff676b9c92e,lichess-ewbfs-blunder,lichess_eWbfS,blunder,scored,Rb7,Rxa3+,1,1,1,0.0,1,1,1,{},kept,kept,kept
 zai-org/GLM-5.4,58de4d7d-4f61-4e21-9e20-0ff676b9c92e,lichess-bf2jl-top2,lichess_bF2jL,top2,scored,Nxd5,Qxh8+,0,0,1,0.6666666666666666,1,,0,"{""master"": ""unparseable""}",corrected_rank1,corrected_rank1,invalid
 zai-org/GLM-5.4,58de4d7d-4f61-4e21-9e20-0ff676b9c92e,lichess-bf2jl-blunder,lichess_bF2jL,blunder,scored,Qe5,Qxh8+,0,0,1,0.6666666666666666,,1,0,"{""beginner"": ""unparseable""}",corrected_rank1,invalid,corrected_rank1
 zai-org/GLM-5.4,58de4d7d-4f61-4e21-9e20-0ff676b9c92e,lichess-j17tk-top2,lichess_j17tK,top2,scored,Re2,Re8+,0,0,1,0.0,,,0,"{""neutral"": ""unparseable"", ""master"": ""unparseable""}",invalid,other,invalid
