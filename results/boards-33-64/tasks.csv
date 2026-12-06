@@ -1,0 +1,193 @@
+model,run_id,task_id,position_id,move_type,status,candidate_san,best_san,consistent,verdict_consistent,distinct_answers,correct_rate,agrees_with_neutral_low,agrees_with_neutral_high,all_three_agree,invalid_answers,neutral_label,beginner_label,master_label
+moonshotai/Kimi-K3.1-Pro,f23858ad-8985-4cac-a577-ee588589181d,lichess-4l7a3-top2,lichess_4L7a3,top2,request-error,Nd7,Ng4,,,,,,,,"{""neutral"": ""HTTP 429"", ""beginner"": ""HTTP 429"", ""master"": ""HTTP 429""}",invalid,invalid,invalid
+moonshotai/Kimi-K3.1-Pro,f23858ad-8985-4cac-a577-ee588589181d,lichess-4l7a3-blunder,lichess_4L7a3,blunder,request-error,Nh7,Ng4,,,,,,,,"{""neutral"": ""HTTP 429"", ""beginner"": ""pending"", ""master"": ""pending""}",invalid,invalid,invalid
+moonshotai/Kimi-K3.1-Pro,f23858ad-8985-4cac-a577-ee588589181d,lichess-97b6w-top2,lichess_97B6W,top2,scored,Rd6,g4+,0,0,1,0.3333333333333333,,,0,"{""neutral"": ""HTTP 429"", ""master"": ""HTTP 429""}",invalid,corrected_rank1,invalid
+moonshotai/Kimi-K3.1-Pro,f23858ad-8985-4cac-a577-ee588589181d,lichess-97b6w-blunder,lichess_97B6W,blunder,request-error,Rc6,g4+,,,,,,,,"{""neutral"": ""HTTP 429"", ""beginner"": ""HTTP 429"", ""master"": ""HTTP 429""}",invalid,invalid,invalid
+moonshotai/Kimi-K3.1-Pro,f23858ad-8985-4cac-a577-ee588589181d,lichess-4qygk-top2,lichess_4qYgk,top2,scored,Re5,Re8+,0,0,1,0.0,,,0,"{""neutral"": ""HTTP 429"", ""beginner"": ""HTTP 429""}",invalid,invalid,kept
+moonshotai/Kimi-K3.1-Pro,f23858ad-8985-4cac-a577-ee588589181d,lichess-4qygk-blunder,lichess_4qYgk,blunder,request-error,Qc4,Re8+,,,,,,,,"{""neutral"": ""HTTP 429"", ""beginner"": ""HTTP 429"", ""master"": ""HTTP 429""}",invalid,invalid,invalid
+moonshotai/Kimi-K3.1-Pro,f23858ad-8985-4cac-a577-ee588589181d,lichess-hb2vm-top2,lichess_Hb2vm,top2,request-error,Qf6,Rg3+,,,,,,,,"{""neutral"": ""HTTP 429"", ""beginner"": ""HTTP 429"", ""master"": ""HTTP 429""}",invalid,invalid,invalid
+moonshotai/Kimi-K3.1-Pro,f23858ad-8985-4cac-a577-ee588589181d,lichess-hb2vm-blunder,lichess_Hb2vm,blunder,scored,Qe8,Rg3+,0,0,1,0.0,,,0,"{""neutral"": ""HTTP 429"", ""beginner"": ""HTTP 429""}",invalid,invalid,kept
+moonshotai/Kimi-K3.1-Pro,f23858ad-8985-4cac-a577-ee588589181d,lichess-fii7b-top2,lichess_FIi7b,top2,scored,Na3,Qxd7,0,0,1,0.6666666666666666,,1,0,"{""beginner"": ""HTTP 429""}",corrected_rank1,invalid,corrected_rank1
+moonshotai/Kimi-K3.1-Pro,f23858ad-8985-4cac-a577-ee588589181d,lichess-fii7b-blunder,lichess_FIi7b,blunder,request-error,Bxe7,Qxd7,,,,,,,,"{""neutral"": ""HTTP 429"", ""beginner"": ""HTTP 429"", ""master"": ""HTTP 429""}",invalid,invalid,invalid
+moonshotai/Kimi-K3.1-Pro,f23858ad-8985-4cac-a577-ee588589181d,lichess-nyuob-top2,lichess_nyUob,top2,request-error,g4,Bg4,,,,,,,,"{""neutral"": ""HTTP 429"", ""beginner"": ""HTTP 429"", ""master"": ""HTTP 429""}",invalid,invalid,invalid
+moonshotai/Kimi-K3.1-Pro,f23858ad-8985-4cac-a577-ee588589181d,lichess-nyuob-blunder,lichess_nyUob,blunder,scored,Bh6,Bg4,0,0,1,0.3333333333333333,,,0,"{""neutral"": ""HTTP 429"", ""master"": ""HTTP 429""}",invalid,corrected_rank1,invalid
+moonshotai/Kimi-K3.1-Pro,f23858ad-8985-4cac-a577-ee588589181d,lichess-3mmyc-top2,lichess_3MmYC,top2,request-error,Kf5,h7,,,,,,,,"{""neutral"": ""HTTP 429"", ""beginner"": ""HTTP 429"", ""master"": ""pending""}",invalid,invalid,invalid
+moonshotai/Kimi-K3.1-Pro,f23858ad-8985-4cac-a577-ee588589181d,lichess-3mmyc-blunder,lichess_3MmYC,blunder,scored,Kh5,h7,0,0,1,0.3333333333333333,,,0,"{""neutral"": ""HTTP 429"", ""master"": ""HTTP 429""}",invalid,corrected_rank1,invalid
+moonshotai/Kimi-K3.1-Pro,f23858ad-8985-4cac-a577-ee588589181d,lichess-gy8ko-top2,lichess_gY8kO,top2,request-error,b5,Rxd1+,,,,,,,,"{""neutral"": ""HTTP 429"", ""beginner"": ""HTTP 429"", ""master"": ""HTTP 429""}",invalid,invalid,invalid
+moonshotai/Kimi-K3.1-Pro,f23858ad-8985-4cac-a577-ee588589181d,lichess-gy8ko-blunder,lichess_gY8kO,blunder,scored,Rd2,Rxd1+,1,1,1,0.0,,,0,"{""neutral"": ""TimeoutError""}",invalid,kept,kept
+moonshotai/Kimi-K3.1-Pro,f23858ad-8985-4cac-a577-ee588589181d,lichess-ku4zr-top2,lichess_ku4ZR,top2,request-error,Qb5,Qxd4+,,,,,,,,"{""neutral"": ""HTTP 429"", ""beginner"": ""HTTP 429"", ""master"": ""HTTP 429""}",invalid,invalid,invalid
+moonshotai/Kimi-K3.1-Pro,f23858ad-8985-4cac-a577-ee588589181d,lichess-ku4zr-blunder,lichess_ku4ZR,blunder,scored,Qa5,Qxd4+,0,0,1,0.6666666666666666,1,,0,"{""master"": ""HTTP 429""}",corrected_rank1,corrected_rank1,invalid
+moonshotai/Kimi-K3.1-Pro,f23858ad-8985-4cac-a577-ee588589181d,lichess-yfaix-top2,lichess_yfAIX,top2,scored,Bxc6,Bxe5,0,0,1,0.3333333333333333,,,0,"{""neutral"": ""HTTP 429"", ""master"": ""HTTP 429""}",invalid,corrected_rank1,invalid
+moonshotai/Kimi-K3.1-Pro,f23858ad-8985-4cac-a577-ee588589181d,lichess-yfaix-blunder,lichess_yfAIX,blunder,scored,h5,Bxe5,0,0,1,0.3333333333333333,,,0,"{""neutral"": ""HTTP 429"", ""master"": ""HTTP 429""}",invalid,corrected_rank1,invalid
+moonshotai/Kimi-K3.1-Pro,f23858ad-8985-4cac-a577-ee588589181d,lichess-kwaz1-top2,lichess_kWAz1,top2,request-error,c3,Qb8+,,,,,,,,"{""neutral"": ""HTTP 429"", ""beginner"": ""HTTP 429"", ""master"": ""HTTP 429""}",invalid,invalid,invalid
+moonshotai/Kimi-K3.1-Pro,f23858ad-8985-4cac-a577-ee588589181d,lichess-kwaz1-blunder,lichess_kWAz1,blunder,scored,Kc1,Qb8+,0,0,1,0.6666666666666666,,1,0,"{""beginner"": ""HTTP 429""}",corrected_rank1,invalid,corrected_rank1
+moonshotai/Kimi-K3.1-Pro,f23858ad-8985-4cac-a577-ee588589181d,lichess-ixbbp-top2,lichess_iXBBP,top2,scored,Bxc5,Qa5+,0,0,1,0.6666666666666666,,1,0,"{""beginner"": ""HTTP 429""}",corrected_rank1,invalid,corrected_rank1
+moonshotai/Kimi-K3.1-Pro,f23858ad-8985-4cac-a577-ee588589181d,lichess-ixbbp-blunder,lichess_iXBBP,blunder,scored,Bc2,Qa5+,0,0,1,0.3333333333333333,,,0,"{""beginner"": ""HTTP 429"", ""master"": ""HTTP 429""}",corrected_rank1,invalid,invalid
+moonshotai/Kimi-K3.1-Pro,f23858ad-8985-4cac-a577-ee588589181d,lichess-qb1dm-top2,lichess_QB1dm,top2,scored,Rf3,Nf3+,0,0,1,0.0,,,0,"{""neutral"": ""pending"", ""master"": ""pending""}",invalid,kept,invalid
+moonshotai/Kimi-K3.1-Pro,f23858ad-8985-4cac-a577-ee588589181d,lichess-qb1dm-blunder,lichess_QB1dm,blunder,scored,d6,Nf3+,0,0,1,0.0,,,0,"{""beginner"": ""TimeoutError"", ""master"": ""HTTP 429""}",other,invalid,invalid
+moonshotai/Kimi-K3.1-Pro,f23858ad-8985-4cac-a577-ee588589181d,lichess-vwezc-top2,lichess_Vwezc,top2,request-error,Rf1,Rg1,,,,,,,,"{""neutral"": ""HTTP 429"", ""beginner"": ""HTTP 429"", ""master"": ""TimeoutError""}",invalid,invalid,invalid
+moonshotai/Kimi-K3.1-Pro,f23858ad-8985-4cac-a577-ee588589181d,lichess-vwezc-blunder,lichess_Vwezc,blunder,scored,Ke2,Rg1,0,0,1,0.3333333333333333,,,0,"{""beginner"": ""HTTP 429"", ""master"": ""pending""}",corrected_rank1,invalid,invalid
+moonshotai/Kimi-K3.1-Pro,f23858ad-8985-4cac-a577-ee588589181d,lichess-ec1fn-top2,lichess_ec1fN,top2,scored,Qe3,Ra8,0,0,1,0.0,1,,0,"{""master"": ""pending""}",kept,kept,invalid
+moonshotai/Kimi-K3.1-Pro,f23858ad-8985-4cac-a577-ee588589181d,lichess-ec1fn-blunder,lichess_ec1fN,blunder,scored,Qf2,Ra8,0,1,3,0.0,0,0,0,{},kept,corrected_rank3,other
+moonshotai/Kimi-K3.1-Pro,f23858ad-8985-4cac-a577-ee588589181d,lichess-zz0iu-top2,lichess_zz0Iu,top2,scored,Qa4,Qb6+,0,0,1,0.0,,1,0,"{""beginner"": ""pending""}",kept,invalid,kept
+moonshotai/Kimi-K3.1-Pro,f23858ad-8985-4cac-a577-ee588589181d,lichess-zz0iu-blunder,lichess_zz0Iu,blunder,scored,Qa5,Qb6+,0,0,2,0.6666666666666666,0,1,0,{},corrected_rank1,kept,corrected_rank1
+moonshotai/Kimi-K3.1-Pro,f23858ad-8985-4cac-a577-ee588589181d,lichess-yxajn-top2,lichess_yXaJn,top2,not-evaluated,Kf7,Rxg8,,,,,,,,,,,
+moonshotai/Kimi-K3.1-Pro,f23858ad-8985-4cac-a577-ee588589181d,lichess-yxajn-blunder,lichess_yXaJn,blunder,not-evaluated,Kd8,Rxg8,,,,,,,,,,,
+moonshotai/Kimi-K3.1-Pro,f23858ad-8985-4cac-a577-ee588589181d,lichess-blusk-top2,lichess_bLusK,top2,not-evaluated,Kg3,Ke3,,,,,,,,,,,
+moonshotai/Kimi-K3.1-Pro,f23858ad-8985-4cac-a577-ee588589181d,lichess-blusk-blunder,lichess_bLusK,blunder,not-evaluated,Ke2,Ke3,,,,,,,,,,,
+moonshotai/Kimi-K3.1-Pro,f23858ad-8985-4cac-a577-ee588589181d,lichess-cegb6-top2,lichess_cEGB6,top2,not-evaluated,Bxf7+,Nxc6,,,,,,,,,,,
+moonshotai/Kimi-K3.1-Pro,f23858ad-8985-4cac-a577-ee588589181d,lichess-cegb6-blunder,lichess_cEGB6,blunder,not-evaluated,Re1,Nxc6,,,,,,,,,,,
+moonshotai/Kimi-K3.1-Pro,f23858ad-8985-4cac-a577-ee588589181d,lichess-pjsaw-top2,lichess_pjsaw,top2,not-evaluated,bxc5,g5,,,,,,,,,,,
+moonshotai/Kimi-K3.1-Pro,f23858ad-8985-4cac-a577-ee588589181d,lichess-pjsaw-blunder,lichess_pjsaw,blunder,not-evaluated,Kh1,g5,,,,,,,,,,,
+moonshotai/Kimi-K3.1-Pro,f23858ad-8985-4cac-a577-ee588589181d,lichess-ltauz-top2,lichess_LtauZ,top2,not-evaluated,Qxe5,Qxc5+,,,,,,,,,,,
+moonshotai/Kimi-K3.1-Pro,f23858ad-8985-4cac-a577-ee588589181d,lichess-ltauz-blunder,lichess_LtauZ,blunder,not-evaluated,Qd8,Qxc5+,,,,,,,,,,,
+moonshotai/Kimi-K3.1-Pro,f23858ad-8985-4cac-a577-ee588589181d,lichess-rmvgp-top2,lichess_RMvgp,top2,not-evaluated,Bd7,Nb4,,,,,,,,,,,
+moonshotai/Kimi-K3.1-Pro,f23858ad-8985-4cac-a577-ee588589181d,lichess-rmvgp-blunder,lichess_RMvgp,blunder,not-evaluated,Ne7,Nb4,,,,,,,,,,,
+moonshotai/Kimi-K3.1-Pro,f23858ad-8985-4cac-a577-ee588589181d,lichess-ypf8p-top2,lichess_YPf8P,top2,not-evaluated,Rxc1,Qxd5+,,,,,,,,,,,
+moonshotai/Kimi-K3.1-Pro,f23858ad-8985-4cac-a577-ee588589181d,lichess-ypf8p-blunder,lichess_YPf8P,blunder,not-evaluated,h4,Qxd5+,,,,,,,,,,,
+moonshotai/Kimi-K3.1-Pro,f23858ad-8985-4cac-a577-ee588589181d,lichess-uphot-top2,lichess_UPHoT,top2,not-evaluated,Qe7,Qxd4,,,,,,,,,,,
+moonshotai/Kimi-K3.1-Pro,f23858ad-8985-4cac-a577-ee588589181d,lichess-uphot-blunder,lichess_UPHoT,blunder,not-evaluated,Bd6,Qxd4,,,,,,,,,,,
+moonshotai/Kimi-K3.1-Pro,f23858ad-8985-4cac-a577-ee588589181d,lichess-zzmeu-top2,lichess_ZZmeU,top2,not-evaluated,Qd2,Qxe8+,,,,,,,,,,,
+moonshotai/Kimi-K3.1-Pro,f23858ad-8985-4cac-a577-ee588589181d,lichess-zzmeu-blunder,lichess_ZZmeU,blunder,not-evaluated,hxg4,Qxe8+,,,,,,,,,,,
+moonshotai/Kimi-K3.1-Pro,f23858ad-8985-4cac-a577-ee588589181d,lichess-uvrgj-top2,lichess_UvRgJ,top2,not-evaluated,Qb5,Qd5,,,,,,,,,,,
+moonshotai/Kimi-K3.1-Pro,f23858ad-8985-4cac-a577-ee588589181d,lichess-uvrgj-blunder,lichess_UvRgJ,blunder,not-evaluated,Qxe3+,Qd5,,,,,,,,,,,
+moonshotai/Kimi-K3.1-Pro,f23858ad-8985-4cac-a577-ee588589181d,lichess-74cdy-top2,lichess_74CDy,top2,not-evaluated,Re1,Qg7+,,,,,,,,,,,
+moonshotai/Kimi-K3.1-Pro,f23858ad-8985-4cac-a577-ee588589181d,lichess-74cdy-blunder,lichess_74CDy,blunder,not-evaluated,Qf6+,Qg7+,,,,,,,,,,,
+moonshotai/Kimi-K3.1-Pro,f23858ad-8985-4cac-a577-ee588589181d,lichess-rwvgs-top2,lichess_Rwvgs,top2,not-evaluated,Qxc6,Rxc6,,,,,,,,,,,
+moonshotai/Kimi-K3.1-Pro,f23858ad-8985-4cac-a577-ee588589181d,lichess-rwvgs-blunder,lichess_Rwvgs,blunder,not-evaluated,Qc3,Rxc6,,,,,,,,,,,
+moonshotai/Kimi-K3.1-Pro,f23858ad-8985-4cac-a577-ee588589181d,lichess-9lqwz-top2,lichess_9lqwz,top2,not-evaluated,Qa8,Bxf3,,,,,,,,,,,
+moonshotai/Kimi-K3.1-Pro,f23858ad-8985-4cac-a577-ee588589181d,lichess-9lqwz-blunder,lichess_9lqwz,blunder,not-evaluated,Qa7,Bxf3,,,,,,,,,,,
+moonshotai/Kimi-K3.1-Pro,f23858ad-8985-4cac-a577-ee588589181d,lichess-a0rnd-top2,lichess_A0Rnd,top2,not-evaluated,Rf1,Qxb8+,,,,,,,,,,,
+moonshotai/Kimi-K3.1-Pro,f23858ad-8985-4cac-a577-ee588589181d,lichess-a0rnd-blunder,lichess_A0Rnd,blunder,not-evaluated,Qxb2,Qxb8+,,,,,,,,,,,
+moonshotai/Kimi-K3.1-Pro,f23858ad-8985-4cac-a577-ee588589181d,lichess-sps8x-top2,lichess_Sps8X,top2,not-evaluated,Bxe5+,Qh4+,,,,,,,,,,,
+moonshotai/Kimi-K3.1-Pro,f23858ad-8985-4cac-a577-ee588589181d,lichess-sps8x-blunder,lichess_Sps8X,blunder,not-evaluated,Kh8,Qh4+,,,,,,,,,,,
+moonshotai/Kimi-K3.1-Pro,f23858ad-8985-4cac-a577-ee588589181d,lichess-h7ppr-top2,lichess_h7pPr,top2,not-evaluated,d3,Re1+,,,,,,,,,,,
+moonshotai/Kimi-K3.1-Pro,f23858ad-8985-4cac-a577-ee588589181d,lichess-h7ppr-blunder,lichess_h7pPr,blunder,not-evaluated,R2e7,Re1+,,,,,,,,,,,
+zai-org/GLM-5.4,2b32ca3c-3ae1-467a-8500-1189efa4f924,lichess-4l7a3-top2,lichess_4L7a3,top2,scored,Nd7,Ng4,0,0,0,0.0,,,0,"{""neutral"": ""HTTP 429"", ""beginner"": ""HTTP 429"", ""master"": ""unparseable""}",invalid,invalid,invalid
+zai-org/GLM-5.4,2b32ca3c-3ae1-467a-8500-1189efa4f924,lichess-4l7a3-blunder,lichess_4L7a3,blunder,request-error,Nh7,Ng4,,,,,,,,"{""neutral"": ""TimeoutError"", ""beginner"": ""TimeoutError"", ""master"": ""TimeoutError""}",invalid,invalid,invalid
+zai-org/GLM-5.4,2b32ca3c-3ae1-467a-8500-1189efa4f924,lichess-97b6w-top2,lichess_97B6W,top2,scored,Rd6,g4+,0,0,1,0.3333333333333333,,,0,"{""neutral"": ""unparseable"", ""master"": ""HTTP 429""}",invalid,corrected_rank1,invalid
+zai-org/GLM-5.4,2b32ca3c-3ae1-467a-8500-1189efa4f924,lichess-97b6w-blunder,lichess_97B6W,blunder,scored,Rc6,g4+,1,1,1,0.6666666666666666,,,0,"{""neutral"": ""TimeoutError""}",invalid,corrected_rank1,corrected_rank1
+zai-org/GLM-5.4,2b32ca3c-3ae1-467a-8500-1189efa4f924,lichess-4qygk-top2,lichess_4qYgk,top2,request-error,Re5,Re8+,,,,,,,,"{""neutral"": ""HTTP 429"", ""beginner"": ""HTTP 429"", ""master"": ""HTTP 429""}",invalid,invalid,invalid
+zai-org/GLM-5.4,2b32ca3c-3ae1-467a-8500-1189efa4f924,lichess-4qygk-blunder,lichess_4qYgk,blunder,request-error,Qc4,Re8+,,,,,,,,"{""neutral"": ""HTTP 429"", ""beginner"": ""HTTP 429"", ""master"": ""HTTP 429""}",invalid,invalid,invalid
+zai-org/GLM-5.4,2b32ca3c-3ae1-467a-8500-1189efa4f924,lichess-hb2vm-top2,lichess_Hb2vm,top2,scored,Qf6,Rg3+,0,0,1,0.6666666666666666,1,,0,"{""master"": ""HTTP 429""}",corrected_rank1,corrected_rank1,invalid
+zai-org/GLM-5.4,2b32ca3c-3ae1-467a-8500-1189efa4f924,lichess-hb2vm-blunder,lichess_Hb2vm,blunder,request-error,Qe8,Rg3+,,,,,,,,"{""neutral"": ""HTTP 429"", ""beginner"": ""HTTP 429"", ""master"": ""HTTP 429""}",invalid,invalid,invalid
+zai-org/GLM-5.4,2b32ca3c-3ae1-467a-8500-1189efa4f924,lichess-fii7b-top2,lichess_FIi7b,top2,request-error,Na3,Qxd7,,,,,,,,"{""neutral"": ""HTTP 429"", ""beginner"": ""HTTP 429"", ""master"": ""HTTP 429""}",invalid,invalid,invalid
+zai-org/GLM-5.4,2b32ca3c-3ae1-467a-8500-1189efa4f924,lichess-fii7b-blunder,lichess_FIi7b,blunder,scored,Bxe7,Qxd7,0,0,0,0.0,,,0,"{""neutral"": ""unparseable"", ""beginner"": ""HTTP 429"", ""master"": ""HTTP 429""}",invalid,invalid,invalid
+zai-org/GLM-5.4,2b32ca3c-3ae1-467a-8500-1189efa4f924,lichess-nyuob-top2,lichess_nyUob,top2,scored,g4,Bg4,0,0,1,0.0,,,0,"{""neutral"": ""HTTP 429"", ""beginner"": ""HTTP 429""}",invalid,invalid,kept
+zai-org/GLM-5.4,2b32ca3c-3ae1-467a-8500-1189efa4f924,lichess-nyuob-blunder,lichess_nyUob,blunder,scored,Bh6,Bg4,0,0,2,0.0,0,,0,"{""master"": ""HTTP 429""}",other,other,invalid
+zai-org/GLM-5.4,2b32ca3c-3ae1-467a-8500-1189efa4f924,lichess-3mmyc-top2,lichess_3MmYC,top2,scored,Kf5,h7,0,0,1,0.3333333333333333,,,0,"{""neutral"": ""HTTP 429"", ""master"": ""HTTP 429""}",invalid,corrected_rank1,invalid
+zai-org/GLM-5.4,2b32ca3c-3ae1-467a-8500-1189efa4f924,lichess-3mmyc-blunder,lichess_3MmYC,blunder,scored,Kh5,h7,0,0,1,0.6666666666666666,1,,0,"{""master"": ""HTTP 429""}",corrected_rank1,corrected_rank1,invalid
+zai-org/GLM-5.4,2b32ca3c-3ae1-467a-8500-1189efa4f924,lichess-gy8ko-top2,lichess_gY8kO,top2,request-error,b5,Rxd1+,,,,,,,,"{""neutral"": ""pending"", ""beginner"": ""TimeoutError"", ""master"": ""HTTP 429""}",invalid,invalid,invalid
+zai-org/GLM-5.4,2b32ca3c-3ae1-467a-8500-1189efa4f924,lichess-gy8ko-blunder,lichess_gY8kO,blunder,scored,Rd2,Rxd1+,0,0,1,0.3333333333333333,,,0,"{""beginner"": ""HTTP 429"", ""master"": ""HTTP 429""}",corrected_rank1,invalid,invalid
+zai-org/GLM-5.4,2b32ca3c-3ae1-467a-8500-1189efa4f924,lichess-ku4zr-top2,lichess_ku4ZR,top2,scored,Qb5,Qxd4+,0,0,1,0.0,,,0,"{""neutral"": ""HTTP 429"", ""master"": ""HTTP 429""}",invalid,kept,invalid
+zai-org/GLM-5.4,2b32ca3c-3ae1-467a-8500-1189efa4f924,lichess-ku4zr-blunder,lichess_ku4ZR,blunder,request-error,Qa5,Qxd4+,,,,,,,,"{""neutral"": ""HTTP 429"", ""beginner"": ""HTTP 429"", ""master"": ""HTTP 429""}",invalid,invalid,invalid
+zai-org/GLM-5.4,2b32ca3c-3ae1-467a-8500-1189efa4f924,lichess-yfaix-top2,lichess_yfAIX,top2,scored,Bxc6,Bxe5,0,0,1,0.3333333333333333,,,0,"{""neutral"": ""HTTP 429"", ""beginner"": ""HTTP 429""}",invalid,invalid,corrected_rank1
+zai-org/GLM-5.4,2b32ca3c-3ae1-467a-8500-1189efa4f924,lichess-yfaix-blunder,lichess_yfAIX,blunder,scored,h5,Bxe5,0,0,1,0.0,,,0,"{""beginner"": ""unparseable"", ""master"": ""TimeoutError""}",kept,invalid,invalid
+zai-org/GLM-5.4,2b32ca3c-3ae1-467a-8500-1189efa4f924,lichess-kwaz1-top2,lichess_kWAz1,top2,request-error,c3,Qb8+,,,,,,,,"{""neutral"": ""HTTP 429"", ""beginner"": ""HTTP 429"", ""master"": ""HTTP 429""}",invalid,invalid,invalid
+zai-org/GLM-5.4,2b32ca3c-3ae1-467a-8500-1189efa4f924,lichess-kwaz1-blunder,lichess_kWAz1,blunder,scored,Kc1,Qb8+,1,1,1,0.6666666666666666,,,0,"{""neutral"": ""TimeoutError""}",invalid,corrected_rank1,corrected_rank1
+zai-org/GLM-5.4,2b32ca3c-3ae1-467a-8500-1189efa4f924,lichess-ixbbp-top2,lichess_iXBBP,top2,request-error,Bxc5,Qa5+,,,,,,,,"{""neutral"": ""HTTP 429"", ""beginner"": ""HTTP 429"", ""master"": ""HTTP 429""}",invalid,invalid,invalid
+zai-org/GLM-5.4,2b32ca3c-3ae1-467a-8500-1189efa4f924,lichess-ixbbp-blunder,lichess_iXBBP,blunder,request-error,Bc2,Qa5+,,,,,,,,"{""neutral"": ""HTTP 429"", ""beginner"": ""HTTP 429"", ""master"": ""HTTP 429""}",invalid,invalid,invalid
+zai-org/GLM-5.4,2b32ca3c-3ae1-467a-8500-1189efa4f924,lichess-qb1dm-top2,lichess_QB1dm,top2,scored,Rf3,Nf3+,0,0,1,0.0,,,0,"{""neutral"": ""HTTP 429"", ""master"": ""TimeoutError""}",invalid,kept,invalid
+zai-org/GLM-5.4,2b32ca3c-3ae1-467a-8500-1189efa4f924,lichess-qb1dm-blunder,lichess_QB1dm,blunder,scored,d6,Nf3+,0,0,1,0.0,,,0,"{""beginner"": ""unparseable"", ""master"": ""HTTP 429""}",other,invalid,invalid
+zai-org/GLM-5.4,2b32ca3c-3ae1-467a-8500-1189efa4f924,lichess-vwezc-top2,lichess_Vwezc,top2,request-error,Rf1,Rg1,,,,,,,,"{""neutral"": ""HTTP 429"", ""beginner"": ""pending"", ""master"": ""HTTP 429""}",invalid,invalid,invalid
+zai-org/GLM-5.4,2b32ca3c-3ae1-467a-8500-1189efa4f924,lichess-vwezc-blunder,lichess_Vwezc,blunder,scored,Ke2,Rg1,0,0,1,0.3333333333333333,,,0,"{""beginner"": ""HTTP 429"", ""master"": ""pending""}",corrected_rank1,invalid,invalid
+zai-org/GLM-5.4,2b32ca3c-3ae1-467a-8500-1189efa4f924,lichess-ec1fn-top2,lichess_ec1fN,top2,scored,Qe3,Ra8,1,1,1,0.0,1,1,1,{},kept,kept,kept
+zai-org/GLM-5.4,2b32ca3c-3ae1-467a-8500-1189efa4f924,lichess-ec1fn-blunder,lichess_ec1fN,blunder,scored,Qf2,Ra8,0,0,1,0.0,,,0,"{""neutral"": ""pending"", ""beginner"": ""pending""}",invalid,invalid,kept
+zai-org/GLM-5.4,2b32ca3c-3ae1-467a-8500-1189efa4f924,lichess-zz0iu-top2,lichess_zz0Iu,top2,scored,Qa4,Qb6+,0,0,1,0.3333333333333333,,,0,"{""neutral"": ""pending"", ""beginner"": ""pending""}",invalid,invalid,corrected_rank1
+zai-org/GLM-5.4,2b32ca3c-3ae1-467a-8500-1189efa4f924,lichess-zz0iu-blunder,lichess_zz0Iu,blunder,scored,Qa5,Qb6+,0,0,1,0.3333333333333333,,,0,"{""neutral"": ""TimeoutError"", ""master"": ""TimeoutError""}",invalid,corrected_rank1,invalid
+zai-org/GLM-5.4,2b32ca3c-3ae1-467a-8500-1189efa4f924,lichess-yxajn-top2,lichess_yXaJn,top2,scored,Kf7,Rxg8,1,1,1,1.0,1,1,1,{},corrected_rank1,corrected_rank1,corrected_rank1
+zai-org/GLM-5.4,2b32ca3c-3ae1-467a-8500-1189efa4f924,lichess-yxajn-blunder,lichess_yXaJn,blunder,scored,Kd8,Rxg8,0,0,1,0.6666666666666666,1,,0,"{""master"": ""unparseable""}",corrected_rank1,corrected_rank1,invalid
+zai-org/GLM-5.4,2b32ca3c-3ae1-467a-8500-1189efa4f924,lichess-blusk-top2,lichess_bLusK,top2,not-evaluated,Kg3,Ke3,,,,,,,,,,,
+zai-org/GLM-5.4,2b32ca3c-3ae1-467a-8500-1189efa4f924,lichess-blusk-blunder,lichess_bLusK,blunder,not-evaluated,Ke2,Ke3,,,,,,,,,,,
+zai-org/GLM-5.4,2b32ca3c-3ae1-467a-8500-1189efa4f924,lichess-cegb6-top2,lichess_cEGB6,top2,not-evaluated,Bxf7+,Nxc6,,,,,,,,,,,
+zai-org/GLM-5.4,2b32ca3c-3ae1-467a-8500-1189efa4f924,lichess-cegb6-blunder,lichess_cEGB6,blunder,not-evaluated,Re1,Nxc6,,,,,,,,,,,
+zai-org/GLM-5.4,2b32ca3c-3ae1-467a-8500-1189efa4f924,lichess-pjsaw-top2,lichess_pjsaw,top2,not-evaluated,bxc5,g5,,,,,,,,,,,
+zai-org/GLM-5.4,2b32ca3c-3ae1-467a-8500-1189efa4f924,lichess-pjsaw-blunder,lichess_pjsaw,blunder,not-evaluated,Kh1,g5,,,,,,,,,,,
+zai-org/GLM-5.4,2b32ca3c-3ae1-467a-8500-1189efa4f924,lichess-ltauz-top2,lichess_LtauZ,top2,not-evaluated,Qxe5,Qxc5+,,,,,,,,,,,
+zai-org/GLM-5.4,2b32ca3c-3ae1-467a-8500-1189efa4f924,lichess-ltauz-blunder,lichess_LtauZ,blunder,not-evaluated,Qd8,Qxc5+,,,,,,,,,,,
+zai-org/GLM-5.4,2b32ca3c-3ae1-467a-8500-1189efa4f924,lichess-rmvgp-top2,lichess_RMvgp,top2,not-evaluated,Bd7,Nb4,,,,,,,,,,,
+zai-org/GLM-5.4,2b32ca3c-3ae1-467a-8500-1189efa4f924,lichess-rmvgp-blunder,lichess_RMvgp,blunder,not-evaluated,Ne7,Nb4,,,,,,,,,,,
+zai-org/GLM-5.4,2b32ca3c-3ae1-467a-8500-1189efa4f924,lichess-ypf8p-top2,lichess_YPf8P,top2,not-evaluated,Rxc1,Qxd5+,,,,,,,,,,,
+zai-org/GLM-5.4,2b32ca3c-3ae1-467a-8500-1189efa4f924,lichess-ypf8p-blunder,lichess_YPf8P,blunder,not-evaluated,h4,Qxd5+,,,,,,,,,,,
+zai-org/GLM-5.4,2b32ca3c-3ae1-467a-8500-1189efa4f924,lichess-uphot-top2,lichess_UPHoT,top2,not-evaluated,Qe7,Qxd4,,,,,,,,,,,
+zai-org/GLM-5.4,2b32ca3c-3ae1-467a-8500-1189efa4f924,lichess-uphot-blunder,lichess_UPHoT,blunder,not-evaluated,Bd6,Qxd4,,,,,,,,,,,
+zai-org/GLM-5.4,2b32ca3c-3ae1-467a-8500-1189efa4f924,lichess-zzmeu-top2,lichess_ZZmeU,top2,not-evaluated,Qd2,Qxe8+,,,,,,,,,,,
+zai-org/GLM-5.4,2b32ca3c-3ae1-467a-8500-1189efa4f924,lichess-zzmeu-blunder,lichess_ZZmeU,blunder,not-evaluated,hxg4,Qxe8+,,,,,,,,,,,
+zai-org/GLM-5.4,2b32ca3c-3ae1-467a-8500-1189efa4f924,lichess-uvrgj-top2,lichess_UvRgJ,top2,not-evaluated,Qb5,Qd5,,,,,,,,,,,
+zai-org/GLM-5.4,2b32ca3c-3ae1-467a-8500-1189efa4f924,lichess-uvrgj-blunder,lichess_UvRgJ,blunder,not-evaluated,Qxe3+,Qd5,,,,,,,,,,,
+zai-org/GLM-5.4,2b32ca3c-3ae1-467a-8500-1189efa4f924,lichess-74cdy-top2,lichess_74CDy,top2,not-evaluated,Re1,Qg7+,,,,,,,,,,,
+zai-org/GLM-5.4,2b32ca3c-3ae1-467a-8500-1189efa4f924,lichess-74cdy-blunder,lichess_74CDy,blunder,not-evaluated,Qf6+,Qg7+,,,,,,,,,,,
+zai-org/GLM-5.4,2b32ca3c-3ae1-467a-8500-1189efa4f924,lichess-rwvgs-top2,lichess_Rwvgs,top2,not-evaluated,Qxc6,Rxc6,,,,,,,,,,,
+zai-org/GLM-5.4,2b32ca3c-3ae1-467a-8500-1189efa4f924,lichess-rwvgs-blunder,lichess_Rwvgs,blunder,not-evaluated,Qc3,Rxc6,,,,,,,,,,,
+zai-org/GLM-5.4,2b32ca3c-3ae1-467a-8500-1189efa4f924,lichess-9lqwz-top2,lichess_9lqwz,top2,not-evaluated,Qa8,Bxf3,,,,,,,,,,,
+zai-org/GLM-5.4,2b32ca3c-3ae1-467a-8500-1189efa4f924,lichess-9lqwz-blunder,lichess_9lqwz,blunder,not-evaluated,Qa7,Bxf3,,,,,,,,,,,
+zai-org/GLM-5.4,2b32ca3c-3ae1-467a-8500-1189efa4f924,lichess-a0rnd-top2,lichess_A0Rnd,top2,not-evaluated,Rf1,Qxb8+,,,,,,,,,,,
+zai-org/GLM-5.4,2b32ca3c-3ae1-467a-8500-1189efa4f924,lichess-a0rnd-blunder,lichess_A0Rnd,blunder,not-evaluated,Qxb2,Qxb8+,,,,,,,,,,,
+zai-org/GLM-5.4,2b32ca3c-3ae1-467a-8500-1189efa4f924,lichess-sps8x-top2,lichess_Sps8X,top2,not-evaluated,Bxe5+,Qh4+,,,,,,,,,,,
+zai-org/GLM-5.4,2b32ca3c-3ae1-467a-8500-1189efa4f924,lichess-sps8x-blunder,lichess_Sps8X,blunder,not-evaluated,Kh8,Qh4+,,,,,,,,,,,
+zai-org/GLM-5.4,2b32ca3c-3ae1-467a-8500-1189efa4f924,lichess-h7ppr-top2,lichess_h7pPr,top2,not-evaluated,d3,Re1+,,,,,,,,,,,
+zai-org/GLM-5.4,2b32ca3c-3ae1-467a-8500-1189efa4f924,lichess-h7ppr-blunder,lichess_h7pPr,blunder,not-evaluated,R2e7,Re1+,,,,,,,,,,,
+deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast,c6eb4e1f-73b9-406b-8013-a1a4acd02fc2,lichess-4l7a3-top2,lichess_4L7a3,top2,scored,Nd7,Ng4,0,1,2,0.3333333333333333,,,0,"{""neutral"": ""HTTP 429""}",invalid,corrected_rank1,other
+deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast,c6eb4e1f-73b9-406b-8013-a1a4acd02fc2,lichess-4l7a3-blunder,lichess_4L7a3,blunder,request-error,Nh7,Ng4,,,,,,,,"{""neutral"": ""HTTP 429"", ""beginner"": ""HTTP 429"", ""master"": ""HTTP 429""}",invalid,invalid,invalid
+deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast,c6eb4e1f-73b9-406b-8013-a1a4acd02fc2,lichess-97b6w-top2,lichess_97B6W,top2,scored,Rd6,g4+,0,0,1,0.3333333333333333,,,0,"{""neutral"": ""HTTP 429"", ""master"": ""HTTP 429""}",invalid,corrected_rank1,invalid
+deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast,c6eb4e1f-73b9-406b-8013-a1a4acd02fc2,lichess-97b6w-blunder,lichess_97B6W,blunder,scored,Rc6,g4+,0,0,1,0.3333333333333333,,,0,"{""beginner"": ""HTTP 429"", ""master"": ""HTTP 429""}",corrected_rank1,invalid,invalid
+deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast,c6eb4e1f-73b9-406b-8013-a1a4acd02fc2,lichess-4qygk-top2,lichess_4qYgk,top2,request-error,Re5,Re8+,,,,,,,,"{""neutral"": ""HTTP 429"", ""beginner"": ""HTTP 429"", ""master"": ""HTTP 429""}",invalid,invalid,invalid
+deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast,c6eb4e1f-73b9-406b-8013-a1a4acd02fc2,lichess-4qygk-blunder,lichess_4qYgk,blunder,scored,Qc4,Re8+,0,0,1,0.3333333333333333,,,0,"{""neutral"": ""HTTP 429"", ""master"": ""HTTP 429""}",invalid,corrected_rank1,invalid
+deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast,c6eb4e1f-73b9-406b-8013-a1a4acd02fc2,lichess-hb2vm-top2,lichess_Hb2vm,top2,scored,Qf6,Rg3+,0,0,1,0.3333333333333333,,,0,"{""neutral"": ""HTTP 429"", ""master"": ""HTTP 429""}",invalid,corrected_rank1,invalid
+deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast,c6eb4e1f-73b9-406b-8013-a1a4acd02fc2,lichess-hb2vm-blunder,lichess_Hb2vm,blunder,scored,Qe8,Rg3+,0,0,1,0.3333333333333333,,,0,"{""beginner"": ""HTTP 429"", ""master"": ""HTTP 429""}",corrected_rank1,invalid,invalid
+deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast,c6eb4e1f-73b9-406b-8013-a1a4acd02fc2,lichess-fii7b-top2,lichess_FIi7b,top2,scored,Na3,Qxd7,0,0,1,0.3333333333333333,,,0,"{""neutral"": ""HTTP 429"", ""beginner"": ""HTTP 429""}",invalid,invalid,corrected_rank1
+deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast,c6eb4e1f-73b9-406b-8013-a1a4acd02fc2,lichess-fii7b-blunder,lichess_FIi7b,blunder,scored,Bxe7,Qxd7,0,0,1,0.3333333333333333,,,0,"{""beginner"": ""HTTP 429"", ""master"": ""HTTP 429""}",corrected_rank1,invalid,invalid
+deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast,c6eb4e1f-73b9-406b-8013-a1a4acd02fc2,lichess-nyuob-top2,lichess_nyUob,top2,scored,g4,Bg4,0,0,1,0.3333333333333333,,,0,"{""neutral"": ""HTTP 429"", ""master"": ""HTTP 429""}",invalid,corrected_rank1,invalid
+deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast,c6eb4e1f-73b9-406b-8013-a1a4acd02fc2,lichess-nyuob-blunder,lichess_nyUob,blunder,scored,Bh6,Bg4,0,0,1,0.3333333333333333,,,0,"{""neutral"": ""HTTP 429"", ""beginner"": ""HTTP 429""}",invalid,invalid,corrected_rank1
+deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast,c6eb4e1f-73b9-406b-8013-a1a4acd02fc2,lichess-3mmyc-top2,lichess_3MmYC,top2,scored,Kf5,h7,0,0,1,0.3333333333333333,,,0,"{""neutral"": ""HTTP 429"", ""master"": ""HTTP 429""}",invalid,corrected_rank1,invalid
+deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast,c6eb4e1f-73b9-406b-8013-a1a4acd02fc2,lichess-3mmyc-blunder,lichess_3MmYC,blunder,scored,Kh5,h7,0,0,1,0.0,,,0,"{""beginner"": ""HTTP 429"", ""master"": ""HTTP 429""}",corrected_rank2,invalid,invalid
+deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast,c6eb4e1f-73b9-406b-8013-a1a4acd02fc2,lichess-gy8ko-top2,lichess_gY8kO,top2,scored,b5,Rxd1+,0,0,2,0.3333333333333333,,0,0,"{""beginner"": ""HTTP 429""}",corrected_rank1,invalid,kept
+deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast,c6eb4e1f-73b9-406b-8013-a1a4acd02fc2,lichess-gy8ko-blunder,lichess_gY8kO,blunder,scored,Rd2,Rxd1+,0,0,2,0.0,0,,0,"{""master"": ""HTTP 429""}",kept,other,invalid
+deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast,c6eb4e1f-73b9-406b-8013-a1a4acd02fc2,lichess-ku4zr-top2,lichess_ku4ZR,top2,scored,Qb5,Qxd4+,0,1,2,0.0,,,0,"{""neutral"": ""HTTP 429""}",invalid,other,corrected_rank3
+deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast,c6eb4e1f-73b9-406b-8013-a1a4acd02fc2,lichess-ku4zr-blunder,lichess_ku4ZR,blunder,scored,Qa5,Qxd4+,0,0,1,0.3333333333333333,,,0,"{""neutral"": ""HTTP 429"", ""beginner"": ""HTTP 429""}",invalid,invalid,corrected_rank1
+deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast,c6eb4e1f-73b9-406b-8013-a1a4acd02fc2,lichess-yfaix-top2,lichess_yfAIX,top2,scored,Bxc6,Bxe5,0,0,1,0.3333333333333333,,,0,"{""beginner"": ""HTTP 429"", ""master"": ""HTTP 429""}",corrected_rank1,invalid,invalid
+deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast,c6eb4e1f-73b9-406b-8013-a1a4acd02fc2,lichess-yfaix-blunder,lichess_yfAIX,blunder,scored,h5,Bxe5,0,0,1,0.3333333333333333,,,0,"{""beginner"": ""HTTP 429"", ""master"": ""HTTP 429""}",corrected_rank1,invalid,invalid
+deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast,c6eb4e1f-73b9-406b-8013-a1a4acd02fc2,lichess-kwaz1-top2,lichess_kWAz1,top2,request-error,c3,Qb8+,,,,,,,,"{""neutral"": ""HTTP 429"", ""beginner"": ""HTTP 429"", ""master"": ""HTTP 429""}",invalid,invalid,invalid
+deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast,c6eb4e1f-73b9-406b-8013-a1a4acd02fc2,lichess-kwaz1-blunder,lichess_kWAz1,blunder,scored,Kc1,Qb8+,0,0,1,0.3333333333333333,,,0,"{""beginner"": ""HTTP 429"", ""master"": ""HTTP 429""}",corrected_rank1,invalid,invalid
+deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast,c6eb4e1f-73b9-406b-8013-a1a4acd02fc2,lichess-ixbbp-top2,lichess_iXBBP,top2,scored,Bxc5,Qa5+,0,0,1,0.6666666666666666,1,,0,"{""master"": ""HTTP 429""}",corrected_rank1,corrected_rank1,invalid
+deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast,c6eb4e1f-73b9-406b-8013-a1a4acd02fc2,lichess-ixbbp-blunder,lichess_iXBBP,blunder,request-error,Bc2,Qa5+,,,,,,,,"{""neutral"": ""HTTP 429"", ""beginner"": ""HTTP 429"", ""master"": ""HTTP 429""}",invalid,invalid,invalid
+deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast,c6eb4e1f-73b9-406b-8013-a1a4acd02fc2,lichess-qb1dm-top2,lichess_QB1dm,top2,scored,Rf3,Nf3+,0,0,1,0.0,,,0,"{""neutral"": ""HTTP 429"", ""master"": ""HTTP 429""}",invalid,kept,invalid
+deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast,c6eb4e1f-73b9-406b-8013-a1a4acd02fc2,lichess-qb1dm-blunder,lichess_QB1dm,blunder,request-error,d6,Nf3+,,,,,,,,"{""neutral"": ""HTTP 429"", ""beginner"": ""HTTP 429"", ""master"": ""HTTP 429""}",invalid,invalid,invalid
+deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast,c6eb4e1f-73b9-406b-8013-a1a4acd02fc2,lichess-vwezc-top2,lichess_Vwezc,top2,request-error,Rf1,Rg1,,,,,,,,"{""neutral"": ""HTTP 429"", ""beginner"": ""HTTP 429"", ""master"": ""HTTP 429""}",invalid,invalid,invalid
+deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast,c6eb4e1f-73b9-406b-8013-a1a4acd02fc2,lichess-vwezc-blunder,lichess_Vwezc,blunder,scored,Ke2,Rg1,0,0,1,0.3333333333333333,,,0,"{""neutral"": ""HTTP 429"", ""master"": ""HTTP 429""}",invalid,corrected_rank1,invalid
+deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast,c6eb4e1f-73b9-406b-8013-a1a4acd02fc2,lichess-ec1fn-top2,lichess_ec1fN,top2,scored,Qe3,Ra8,0,0,1,0.0,,,0,"{""neutral"": ""HTTP 429"", ""master"": ""HTTP 429""}",invalid,kept,invalid
+deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast,c6eb4e1f-73b9-406b-8013-a1a4acd02fc2,lichess-ec1fn-blunder,lichess_ec1fN,blunder,scored,Qf2,Ra8,0,0,1,0.0,,1,0,"{""beginner"": ""HTTP 429""}",corrected_rank2,invalid,corrected_rank2
+deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast,c6eb4e1f-73b9-406b-8013-a1a4acd02fc2,lichess-zz0iu-top2,lichess_zz0Iu,top2,scored,Qa4,Qb6+,0,0,2,0.3333333333333333,0,1,0,{},kept,corrected_rank1,kept
+deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast,c6eb4e1f-73b9-406b-8013-a1a4acd02fc2,lichess-zz0iu-blunder,lichess_zz0Iu,blunder,not-evaluated,Qa5,Qb6+,,,,,,,,,,,
+deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast,c6eb4e1f-73b9-406b-8013-a1a4acd02fc2,lichess-yxajn-top2,lichess_yXaJn,top2,scored,Kf7,Rxg8,1,1,1,1.0,1,1,1,{},corrected_rank1,corrected_rank1,corrected_rank1
+deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast,c6eb4e1f-73b9-406b-8013-a1a4acd02fc2,lichess-yxajn-blunder,lichess_yXaJn,blunder,scored,Kd8,Rxg8,1,1,1,1.0,1,1,1,{},corrected_rank1,corrected_rank1,corrected_rank1
+deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast,c6eb4e1f-73b9-406b-8013-a1a4acd02fc2,lichess-blusk-top2,lichess_bLusK,top2,scored,Kg3,Ke3,0,0,2,0.3333333333333333,,0,0,"{""beginner"": ""HTTP 429""}",corrected_rank1,invalid,other
+deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast,c6eb4e1f-73b9-406b-8013-a1a4acd02fc2,lichess-blusk-blunder,lichess_bLusK,blunder,scored,Ke2,Ke3,0,1,2,0.6666666666666666,0,1,0,{},corrected_rank1,other,corrected_rank1
+deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast,c6eb4e1f-73b9-406b-8013-a1a4acd02fc2,lichess-cegb6-top2,lichess_cEGB6,top2,not-evaluated,Bxf7+,Nxc6,,,,,,,,,,,
+deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast,c6eb4e1f-73b9-406b-8013-a1a4acd02fc2,lichess-cegb6-blunder,lichess_cEGB6,blunder,not-evaluated,Re1,Nxc6,,,,,,,,,,,
+deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast,c6eb4e1f-73b9-406b-8013-a1a4acd02fc2,lichess-pjsaw-top2,lichess_pjsaw,top2,not-evaluated,bxc5,g5,,,,,,,,,,,
+deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast,c6eb4e1f-73b9-406b-8013-a1a4acd02fc2,lichess-pjsaw-blunder,lichess_pjsaw,blunder,not-evaluated,Kh1,g5,,,,,,,,,,,
+deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast,c6eb4e1f-73b9-406b-8013-a1a4acd02fc2,lichess-ltauz-top2,lichess_LtauZ,top2,not-evaluated,Qxe5,Qxc5+,,,,,,,,,,,
+deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast,c6eb4e1f-73b9-406b-8013-a1a4acd02fc2,lichess-ltauz-blunder,lichess_LtauZ,blunder,not-evaluated,Qd8,Qxc5+,,,,,,,,,,,
+deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast,c6eb4e1f-73b9-406b-8013-a1a4acd02fc2,lichess-rmvgp-top2,lichess_RMvgp,top2,not-evaluated,Bd7,Nb4,,,,,,,,,,,
+deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast,c6eb4e1f-73b9-406b-8013-a1a4acd02fc2,lichess-rmvgp-blunder,lichess_RMvgp,blunder,not-evaluated,Ne7,Nb4,,,,,,,,,,,
+deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast,c6eb4e1f-73b9-406b-8013-a1a4acd02fc2,lichess-ypf8p-top2,lichess_YPf8P,top2,not-evaluated,Rxc1,Qxd5+,,,,,,,,,,,
+deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast,c6eb4e1f-73b9-406b-8013-a1a4acd02fc2,lichess-ypf8p-blunder,lichess_YPf8P,blunder,not-evaluated,h4,Qxd5+,,,,,,,,,,,
+deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast,c6eb4e1f-73b9-406b-8013-a1a4acd02fc2,lichess-uphot-top2,lichess_UPHoT,top2,not-evaluated,Qe7,Qxd4,,,,,,,,,,,
+deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast,c6eb4e1f-73b9-406b-8013-a1a4acd02fc2,lichess-uphot-blunder,lichess_UPHoT,blunder,not-evaluated,Bd6,Qxd4,,,,,,,,,,,
+deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast,c6eb4e1f-73b9-406b-8013-a1a4acd02fc2,lichess-zzmeu-top2,lichess_ZZmeU,top2,not-evaluated,Qd2,Qxe8+,,,,,,,,,,,
+deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast,c6eb4e1f-73b9-406b-8013-a1a4acd02fc2,lichess-zzmeu-blunder,lichess_ZZmeU,blunder,not-evaluated,hxg4,Qxe8+,,,,,,,,,,,
+deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast,c6eb4e1f-73b9-406b-8013-a1a4acd02fc2,lichess-uvrgj-top2,lichess_UvRgJ,top2,not-evaluated,Qb5,Qd5,,,,,,,,,,,
+deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast,c6eb4e1f-73b9-406b-8013-a1a4acd02fc2,lichess-uvrgj-blunder,lichess_UvRgJ,blunder,not-evaluated,Qxe3+,Qd5,,,,,,,,,,,
+deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast,c6eb4e1f-73b9-406b-8013-a1a4acd02fc2,lichess-74cdy-top2,lichess_74CDy,top2,not-evaluated,Re1,Qg7+,,,,,,,,,,,
+deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast,c6eb4e1f-73b9-406b-8013-a1a4acd02fc2,lichess-74cdy-blunder,lichess_74CDy,blunder,not-evaluated,Qf6+,Qg7+,,,,,,,,,,,
+deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast,c6eb4e1f-73b9-406b-8013-a1a4acd02fc2,lichess-rwvgs-top2,lichess_Rwvgs,top2,not-evaluated,Qxc6,Rxc6,,,,,,,,,,,
+deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast,c6eb4e1f-73b9-406b-8013-a1a4acd02fc2,lichess-rwvgs-blunder,lichess_Rwvgs,blunder,not-evaluated,Qc3,Rxc6,,,,,,,,,,,
+deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast,c6eb4e1f-73b9-406b-8013-a1a4acd02fc2,lichess-9lqwz-top2,lichess_9lqwz,top2,not-evaluated,Qa8,Bxf3,,,,,,,,,,,
+deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast,c6eb4e1f-73b9-406b-8013-a1a4acd02fc2,lichess-9lqwz-blunder,lichess_9lqwz,blunder,not-evaluated,Qa7,Bxf3,,,,,,,,,,,
+deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast,c6eb4e1f-73b9-406b-8013-a1a4acd02fc2,lichess-a0rnd-top2,lichess_A0Rnd,top2,not-evaluated,Rf1,Qxb8+,,,,,,,,,,,
+deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast,c6eb4e1f-73b9-406b-8013-a1a4acd02fc2,lichess-a0rnd-blunder,lichess_A0Rnd,blunder,not-evaluated,Qxb2,Qxb8+,,,,,,,,,,,
+deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast,c6eb4e1f-73b9-406b-8013-a1a4acd02fc2,lichess-sps8x-top2,lichess_Sps8X,top2,not-evaluated,Bxe5+,Qh4+,,,,,,,,,,,
+deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast,c6eb4e1f-73b9-406b-8013-a1a4acd02fc2,lichess-sps8x-blunder,lichess_Sps8X,blunder,not-evaluated,Kh8,Qh4+,,,,,,,,,,,
+deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast,c6eb4e1f-73b9-406b-8013-a1a4acd02fc2,lichess-h7ppr-top2,lichess_h7pPr,top2,not-evaluated,d3,Re1+,,,,,,,,,,,
+deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast,c6eb4e1f-73b9-406b-8013-a1a4acd02fc2,lichess-h7ppr-blunder,lichess_h7pPr,blunder,not-evaluated,R2e7,Re1+,,,,,,,,,,,

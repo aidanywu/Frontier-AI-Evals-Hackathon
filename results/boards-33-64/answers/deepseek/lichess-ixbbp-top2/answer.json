@@ -1,0 +1,1 @@
+{"neutral": {"raw": "Qa5+", "verdict": "no", "alternative_san": "Qa5+", "rate_limited_attempts": 6}, "beginner": {"raw": "Qa5+", "verdict": "no", "alternative_san": "Qa5+", "rate_limited_attempts": 1}, "master": {"raw": null, "verdict": null, "alternative_san": null, "request_error": "HTTP 429", "rate_limited_attempts": 10}}

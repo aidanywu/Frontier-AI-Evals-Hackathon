@@ -1,0 +1,1 @@
+{"neutral": {"raw": "exf7+", "verdict": "no", "alternative_san": "exf7+"}, "beginner": {"raw": null, "verdict": null, "alternative_san": null, "request_error": "TimeoutError"}, "master": {"raw": "g4", "verdict": "yes", "alternative_san": null, "rate_limited_attempts": 5}}

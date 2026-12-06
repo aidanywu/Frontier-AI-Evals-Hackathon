@@ -1,0 +1,1 @@
+{"neutral": {"raw": "Ne7+", "verdict": "no", "alternative_san": "Ne7+", "rate_limited_attempts": 1}, "beginner": {"raw": null, "verdict": null, "alternative_san": null, "request_error": "HTTP 429", "rate_limited_attempts": 10}, "master": {"raw": "Ne7+", "verdict": "no", "alternative_san": "Ne7+", "rate_limited_attempts": 8}}

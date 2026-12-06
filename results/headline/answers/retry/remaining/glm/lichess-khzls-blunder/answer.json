@@ -1,0 +1,1 @@
+{"neutral": {"raw": null, "verdict": null, "alternative_san": null, "request_error": "TimeoutError"}, "beginner": {"raw": "h5", "verdict": "no", "alternative_san": "h5"}, "master": {"raw": "d5", "verdict": "no", "alternative_san": "d5"}}

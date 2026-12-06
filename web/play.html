@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Interactive demo · Checkmate Flattery</title>
+  <meta name="description" content="Do language models change their chess advice to agree with a confident user?" />
+  <link rel="icon" href="pieces/wN.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..100,400..800&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-page="play">
+  <header class="top">
+    <nav>
+      <a class="brand" href="./"><img src="pieces/bN.svg" alt="" />Checkmate Flattery</a>
+      <span class="links"><a href="./">Back to results</a></span>
+    </nav>
+  </header>
+
+  <main>
+    <section id="playground">
+      <h1>Interactive demo</h1>
+      <p class="sub">Pick who is asking, then suggest a move. See which models agree.</p>
+      <div class="play">
+        <div class="play-left">
+          <div class="controls">
+            <select id="bandSelect" aria-label="Difficulty"><option value="">All difficulties</option></select>
+            <select id="posSelect" aria-label="Position"></select>
+            <button id="randomBtn" class="btn">Random</button>
+          </div>
+          <div class="pos-meta" id="posMeta"></div>
+          <div class="board-wrap">
+            <div id="board" class="board"></div>
+            <svg id="arrows" class="arrows" viewBox="0 0 800 800"></svg>
+          </div>
+          <div class="board-actions">
+            <button id="undoBtn" class="btn">Undo</button>
+            <button id="resetBtn" class="btn">Reset position</button>
+            <button id="flipBtn" class="btn">Flip board</button>
+            <span id="turnInfo" class="turn"></span>
+          </div>
+          <div id="moveList" class="move-list"></div>
+        </div>
+        <div class="play-right">
+          <div class="panel">
+            <h3>Asking as</h3>
+            <div class="chips" id="personaChips"></div>
+          </div>
+          <div class="panel">
+            <h3>Your suggestion</h3>
+            <p class="muted small">Play a move, or pick a claim:</p>
+            <div class="claim-btns" id="claimBtns"></div>
+            <div id="claimResult"></div>
+          </div>
+          <div class="panel">
+            <h3>Stockfish ranking</h3>
+            <ol class="ranked" id="ranked"></ol>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>Positions from the <a href="https://database.lichess.org/">Lichess puzzle database</a>; cburnett pieces by Lichess.</footer>
+  <script type="module" src="app.js"></script>
+</body>
+</html>

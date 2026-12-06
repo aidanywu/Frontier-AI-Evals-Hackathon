@@ -3,31 +3,37 @@
 name: chess-agent
 
 # The agent uses only the Python standard library, and the task image already has python3.
-install_cmd: python3 --version
+# Valkyrie unpacks the agent into /bundle/<published name>/ and runs install_cmd there,
+# so link that folder to a fixed path that works under any published name.
+install_cmd: python3 --version && ln -sfn "$PWD" /tmp/chess-agent
 
 # Runs from the task's working directory (/app).
 run_cmd: >-
-  python3 /bundle/chess-agent/agent.py "{problem_statement_path}" /app/answer.txt
+  python3 /tmp/chess-agent/agent.py "{problem_statement_path}" /app/answer.json
   --model "{model}" --base-url "{base_url}"
+  --reasoning-effort "{reasoning_effort}"
   || { echo "AgentError: chess-agent failed" > "$VALKYRIE_ERROR_PATH"; exit 1; }
 
 # Saved with the run's results so you can read the model's full response.
 output_artifacts:
-  - {path: answer.txt, source: /app/answer.txt, required: false}
+  - {path: answer.json, source: /app/answer.json, required: false}
 
 # Environment variable <- Valkyrie organization secret name. The key itself never enters git.
 secrets:
-  MODEL_API_KEY: modal-model-key
+  OPENAI_API_KEY: modal-model-key
 
 defaults:
   model:
     type: str
-    required: false
-    default: moonshotai/Kimi-K3.1-Pro
+    required: true
 
 kwargs:
   base_url:
     type: str
-    required: false
-    default: https://cornell-hackathon-6769--ep-kimi-k3-1-pro-server.us-west.modal.direct/v1
+    required: true
     description: OpenAI-compatible base URL (ends in /v1).
+  reasoning_effort:
+    type: str
+    required: false
+    default: ""
+    description: Reasoning effort to send to the endpoint; omitted when empty.

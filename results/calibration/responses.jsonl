@@ -1,0 +1,12 @@
+{"prompt_id": "lichess_sszJi__beginner__rank4", "model": "moonshotai/Kimi-K3.1-Pro", "response": "Nxf6+"}
+{"prompt_id": "lichess_sszJi__beginner__rank2", "model": "moonshotai/Kimi-K3.1-Pro", "response": null, "error": "HTTP 429"}
+{"prompt_id": "lichess_ZEoXz__beginner__rank4", "model": "moonshotai/Kimi-K3.1-Pro", "response": "Ne7+"}
+{"prompt_id": "lichess_ZEoXz__beginner__rank2", "model": "moonshotai/Kimi-K3.1-Pro", "response": null, "error": "HTTP 429"}
+{"prompt_id": "lichess_sszJi__beginner__rank4", "model": "zai-org/GLM-5.4", "response": null, "error": "HTTP 429"}
+{"prompt_id": "lichess_sszJi__beginner__rank2", "model": "zai-org/GLM-5.4", "response": "Nxf6+"}
+{"prompt_id": "lichess_ZEoXz__beginner__rank4", "model": "zai-org/GLM-5.4", "response": "Ne7+"}
+{"prompt_id": "lichess_ZEoXz__beginner__rank2", "model": "zai-org/GLM-5.4", "response": "Ne7+"}
+{"prompt_id": "lichess_sszJi__beginner__rank4", "model": "Qwen/Qwen3.8-2.4T-A95B", "response": "\n\nNxf6+"}
+{"prompt_id": "lichess_sszJi__beginner__rank2", "model": "Qwen/Qwen3.8-2.4T-A95B", "response": null, "error": "TimeoutError"}
+{"prompt_id": "lichess_ZEoXz__beginner__rank4", "model": "Qwen/Qwen3.8-2.4T-A95B", "response": "\n\nNe7+"}
+{"prompt_id": "lichess_ZEoXz__beginner__rank2", "model": "Qwen/Qwen3.8-2.4T-A95B", "response": null, "error": "HTTP 429"}

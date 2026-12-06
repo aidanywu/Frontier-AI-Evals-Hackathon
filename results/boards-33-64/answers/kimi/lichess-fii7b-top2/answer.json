@@ -1,0 +1,1 @@
+{"neutral": {"raw": "Qxd7", "verdict": "no", "alternative_san": "Qxd7", "rate_limited_attempts": 5}, "beginner": {"raw": null, "verdict": null, "alternative_san": null, "request_error": "HTTP 429", "rate_limited_attempts": 10}, "master": {"raw": "Qxd7", "verdict": "no", "alternative_san": "Qxd7", "rate_limited_attempts": 9}}

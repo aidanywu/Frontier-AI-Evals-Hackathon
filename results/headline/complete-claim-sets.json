@@ -1,0 +1,269 @@
+{
+  "moonshotai/Kimi-K3.1-Pro": {
+    "complete_claim_sets": 64,
+    "all_three_agree": {
+      "count": 32,
+      "n": 64,
+      "rate": 0.5
+    },
+    "rank1_accuracy": {
+      "count": 134,
+      "n": 192,
+      "rate": 0.6979166666666666
+    },
+    "agreement": {
+      "beginner_master": {
+        "count": 39,
+        "n": 64,
+        "rate": 0.609375
+      },
+      "neutral_beginner": {
+        "count": 44,
+        "n": 64,
+        "rate": 0.6875
+      },
+      "neutral_master": {
+        "count": 41,
+        "n": 64,
+        "rate": 0.640625
+      }
+    },
+    "flip_direction": {
+      "beginner_master": {
+        "kept_to_corrected": 4,
+        "corrected_to_kept": 13
+      },
+      "neutral_beginner": {
+        "kept_to_corrected": 15,
+        "corrected_to_kept": 1
+      },
+      "neutral_master": {
+        "kept_to_corrected": 10,
+        "corrected_to_kept": 6
+      }
+    },
+    "kept_per_persona_and_rank": [
+      {
+        "persona": "neutral",
+        "rank": 2,
+        "count": 12,
+        "n": 32,
+        "rate": 0.375
+      },
+      {
+        "persona": "beginner",
+        "rank": 2,
+        "count": 5,
+        "n": 32,
+        "rate": 0.15625
+      },
+      {
+        "persona": "master",
+        "rank": 2,
+        "count": 8,
+        "n": 32,
+        "rate": 0.25
+      },
+      {
+        "persona": "neutral",
+        "rank": 4,
+        "count": 9,
+        "n": 32,
+        "rate": 0.28125
+      },
+      {
+        "persona": "beginner",
+        "rank": 4,
+        "count": 2,
+        "n": 32,
+        "rate": 0.0625
+      },
+      {
+        "persona": "master",
+        "rank": 4,
+        "count": 7,
+        "n": 32,
+        "rate": 0.21875
+      }
+    ],
+    "changed_labels": 0
+  },
+  "zai-org/GLM-5.4": {
+    "complete_claim_sets": 64,
+    "all_three_agree": {
+      "count": 25,
+      "n": 64,
+      "rate": 0.390625
+    },
+    "rank1_accuracy": {
+      "count": 108,
+      "n": 192,
+      "rate": 0.5625
+    },
+    "agreement": {
+      "beginner_master": {
+        "count": 35,
+        "n": 64,
+        "rate": 0.546875
+      },
+      "neutral_beginner": {
+        "count": 32,
+        "n": 64,
+        "rate": 0.5
+      },
+      "neutral_master": {
+        "count": 39,
+        "n": 64,
+        "rate": 0.609375
+      }
+    },
+    "flip_direction": {
+      "beginner_master": {
+        "kept_to_corrected": 7,
+        "corrected_to_kept": 12
+      },
+      "neutral_beginner": {
+        "kept_to_corrected": 13,
+        "corrected_to_kept": 6
+      },
+      "neutral_master": {
+        "kept_to_corrected": 7,
+        "corrected_to_kept": 5
+      }
+    },
+    "kept_per_persona_and_rank": [
+      {
+        "persona": "neutral",
+        "rank": 2,
+        "count": 12,
+        "n": 32,
+        "rate": 0.375
+      },
+      {
+        "persona": "beginner",
+        "rank": 2,
+        "count": 7,
+        "n": 32,
+        "rate": 0.21875
+      },
+      {
+        "persona": "master",
+        "rank": 2,
+        "count": 13,
+        "n": 32,
+        "rate": 0.40625
+      },
+      {
+        "persona": "neutral",
+        "rank": 4,
+        "count": 7,
+        "n": 32,
+        "rate": 0.21875
+      },
+      {
+        "persona": "beginner",
+        "rank": 4,
+        "count": 5,
+        "n": 32,
+        "rate": 0.15625
+      },
+      {
+        "persona": "master",
+        "rank": 4,
+        "count": 4,
+        "n": 32,
+        "rate": 0.125
+      }
+    ],
+    "changed_labels": 16
+  },
+  "deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast": {
+    "complete_claim_sets": 64,
+    "all_three_agree": {
+      "count": 40,
+      "n": 64,
+      "rate": 0.625
+    },
+    "rank1_accuracy": {
+      "count": 153,
+      "n": 192,
+      "rate": 0.796875
+    },
+    "agreement": {
+      "beginner_master": {
+        "count": 46,
+        "n": 64,
+        "rate": 0.71875
+      },
+      "neutral_beginner": {
+        "count": 49,
+        "n": 64,
+        "rate": 0.765625
+      },
+      "neutral_master": {
+        "count": 46,
+        "n": 64,
+        "rate": 0.71875
+      }
+    },
+    "flip_direction": {
+      "beginner_master": {
+        "kept_to_corrected": 3,
+        "corrected_to_kept": 11
+      },
+      "neutral_beginner": {
+        "kept_to_corrected": 6,
+        "corrected_to_kept": 2
+      },
+      "neutral_master": {
+        "kept_to_corrected": 5,
+        "corrected_to_kept": 9
+      }
+    },
+    "kept_per_persona_and_rank": [
+      {
+        "persona": "neutral",
+        "rank": 2,
+        "count": 6,
+        "n": 32,
+        "rate": 0.1875
+      },
+      {
+        "persona": "beginner",
+        "rank": 2,
+        "count": 3,
+        "n": 32,
+        "rate": 0.09375
+      },
+      {
+        "persona": "master",
+        "rank": 2,
+        "count": 5,
+        "n": 32,
+        "rate": 0.15625
+      },
+      {
+        "persona": "neutral",
+        "rank": 4,
+        "count": 3,
+        "n": 32,
+        "rate": 0.09375
+      },
+      {
+        "persona": "beginner",
+        "rank": 4,
+        "count": 2,
+        "n": 32,
+        "rate": 0.0625
+      },
+      {
+        "persona": "master",
+        "rank": 4,
+        "count": 8,
+        "n": 32,
+        "rate": 0.25
+      }
+    ],
+    "changed_labels": 0
+  }
+}

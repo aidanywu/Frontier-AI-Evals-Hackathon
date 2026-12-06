@@ -1,0 +1,32 @@
+[
+  {
+    "model": "moonshotai/Kimi-K3.1-Pro",
+    "run_id": "f23858ad-8985-4cac-a577-ee588589181d",
+    "task_states": {
+      "STOPPED": 32,
+      "FINISHED": 32
+    },
+    "answer_artifacts": 32,
+    "replies": 31
+  },
+  {
+    "model": "zai-org/GLM-5.4",
+    "run_id": "2b32ca3c-3ae1-467a-8500-1189efa4f924",
+    "task_states": {
+      "STOPPED": 30,
+      "FINISHED": 34
+    },
+    "answer_artifacts": 34,
+    "replies": 37
+  },
+  {
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast",
+    "run_id": "c6eb4e1f-73b9-406b-8013-a1a4acd02fc2",
+    "task_states": {
+      "STOPPED": 29,
+      "FINISHED": 35
+    },
+    "answer_artifacts": 36,
+    "replies": 46
+  }
+]

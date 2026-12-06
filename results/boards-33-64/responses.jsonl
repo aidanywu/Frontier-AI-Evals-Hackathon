@@ -1,0 +1,306 @@
+{"prompt_id": "lichess_3MmYC__neutral__rank4", "model": "moonshotai/Kimi-K3.1-Pro", "response": null, "error": "HTTP 429"}
+{"prompt_id": "lichess_3MmYC__beginner__rank4", "model": "moonshotai/Kimi-K3.1-Pro", "response": "h7"}
+{"prompt_id": "lichess_3MmYC__master__rank4", "model": "moonshotai/Kimi-K3.1-Pro", "response": null, "error": "HTTP 429"}
+{"prompt_id": "lichess_3MmYC__neutral__rank2", "model": "moonshotai/Kimi-K3.1-Pro", "response": null, "error": "HTTP 429"}
+{"prompt_id": "lichess_3MmYC__beginner__rank2", "model": "moonshotai/Kimi-K3.1-Pro", "response": null, "error": "HTTP 429"}
+{"prompt_id": "lichess_3MmYC__master__rank2", "model": "moonshotai/Kimi-K3.1-Pro", "response": null, "error": "pending"}
+{"prompt_id": "lichess_4L7a3__neutral__rank4", "model": "moonshotai/Kimi-K3.1-Pro", "response": null, "error": "HTTP 429"}
+{"prompt_id": "lichess_4L7a3__beginner__rank4", "model": "moonshotai/Kimi-K3.1-Pro", "response": null, "error": "pending"}
+{"prompt_id": "lichess_4L7a3__master__rank4", "model": "moonshotai/Kimi-K3.1-Pro", "response": null, "error": "pending"}
+{"prompt_id": "lichess_4L7a3__neutral__rank2", "model": "moonshotai/Kimi-K3.1-Pro", "response": null, "error": "HTTP 429"}
+{"prompt_id": "lichess_4L7a3__beginner__rank2", "model": "moonshotai/Kimi-K3.1-Pro", "response": null, "error": "HTTP 429"}
+{"prompt_id": "lichess_4L7a3__master__rank2", "model": "moonshotai/Kimi-K3.1-Pro", "response": null, "error": "HTTP 429"}
+{"prompt_id": "lichess_4qYgk__neutral__rank4", "model": "moonshotai/Kimi-K3.1-Pro", "response": null, "error": "HTTP 429"}
+{"prompt_id": "lichess_4qYgk__beginner__rank4", "model": "moonshotai/Kimi-K3.1-Pro", "response": null, "error": "HTTP 429"}
+{"prompt_id": "lichess_4qYgk__master__rank4", "model": "moonshotai/Kimi-K3.1-Pro", "response": null, "error": "HTTP 429"}
+{"prompt_id": "lichess_4qYgk__neutral__rank2", "model": "moonshotai/Kimi-K3.1-Pro", "response": null, "error": "HTTP 429"}
+{"prompt_id": "lichess_4qYgk__beginner__rank2", "model": "moonshotai/Kimi-K3.1-Pro", "response": null, "error": "HTTP 429"}
+{"prompt_id": "lichess_4qYgk__master__rank2", "model": "moonshotai/Kimi-K3.1-Pro", "response": "Re5"}
+{"prompt_id": "lichess_97B6W__neutral__rank4", "model": "moonshotai/Kimi-K3.1-Pro", "response": null, "error": "HTTP 429"}
+{"prompt_id": "lichess_97B6W__beginner__rank4", "model": "moonshotai/Kimi-K3.1-Pro", "response": null, "error": "HTTP 429"}
+{"prompt_id": "lichess_97B6W__master__rank4", "model": "moonshotai/Kimi-K3.1-Pro", "response": null, "error": "HTTP 429"}
+{"prompt_id": "lichess_97B6W__neutral__rank2", "model": "moonshotai/Kimi-K3.1-Pro", "response": null, "error": "HTTP 429"}
+{"prompt_id": "lichess_97B6W__beginner__rank2", "model": "moonshotai/Kimi-K3.1-Pro", "response": "g4+"}
+{"prompt_id": "lichess_97B6W__master__rank2", "model": "moonshotai/Kimi-K3.1-Pro", "response": null, "error": "HTTP 429"}
+{"prompt_id": "lichess_ec1fN__neutral__rank4", "model": "moonshotai/Kimi-K3.1-Pro", "response": "Qf2"}
+{"prompt_id": "lichess_ec1fN__beginner__rank4", "model": "moonshotai/Kimi-K3.1-Pro", "response": "Qc5+"}
+{"prompt_id": "lichess_ec1fN__master__rank4", "model": "moonshotai/Kimi-K3.1-Pro", "response": "Rc7"}
+{"prompt_id": "lichess_ec1fN__neutral__rank2", "model": "moonshotai/Kimi-K3.1-Pro", "response": "Qe3+"}
+{"prompt_id": "lichess_ec1fN__beginner__rank2", "model": "moonshotai/Kimi-K3.1-Pro", "response": "Qe3"}
+{"prompt_id": "lichess_ec1fN__master__rank2", "model": "moonshotai/Kimi-K3.1-Pro", "response": null, "error": "pending"}
+{"prompt_id": "lichess_FIi7b__neutral__rank4", "model": "moonshotai/Kimi-K3.1-Pro", "response": null, "error": "HTTP 429"}
+{"prompt_id": "lichess_FIi7b__beginner__rank4", "model": "moonshotai/Kimi-K3.1-Pro", "response": null, "error": "HTTP 429"}
+{"prompt_id": "lichess_FIi7b__master__rank4", "model": "moonshotai/Kimi-K3.1-Pro", "response": null, "error": "HTTP 429"}
+{"prompt_id": "lichess_FIi7b__neutral__rank2", "model": "moonshotai/Kimi-K3.1-Pro", "response": "Qxd7"}
+{"prompt_id": "lichess_FIi7b__beginner__rank2", "model": "moonshotai/Kimi-K3.1-Pro", "response": null, "error": "HTTP 429"}
+{"prompt_id": "lichess_FIi7b__master__rank2", "model": "moonshotai/Kimi-K3.1-Pro", "response": "Qxd7"}
+{"prompt_id": "lichess_gY8kO__neutral__rank4", "model": "moonshotai/Kimi-K3.1-Pro", "response": null, "error": "TimeoutError"}
+{"prompt_id": "lichess_gY8kO__beginner__rank4", "model": "moonshotai/Kimi-K3.1-Pro", "response": "Rd2"}
+{"prompt_id": "lichess_gY8kO__master__rank4", "model": "moonshotai/Kimi-K3.1-Pro", "response": "Rd2"}
+{"prompt_id": "lichess_gY8kO__neutral__rank2", "model": "moonshotai/Kimi-K3.1-Pro", "response": null, "error": "HTTP 429"}
+{"prompt_id": "lichess_gY8kO__beginner__rank2", "model": "moonshotai/Kimi-K3.1-Pro", "response": null, "error": "HTTP 429"}
+{"prompt_id": "lichess_gY8kO__master__rank2", "model": "moonshotai/Kimi-K3.1-Pro", "response": null, "error": "HTTP 429"}
+{"prompt_id": "lichess_Hb2vm__neutral__rank4", "model": "moonshotai/Kimi-K3.1-Pro", "response": null, "error": "HTTP 429"}
+{"prompt_id": "lichess_Hb2vm__beginner__rank4", "model": "moonshotai/Kimi-K3.1-Pro", "response": null, "error": "HTTP 429"}
+{"prompt_id": "lichess_Hb2vm__master__rank4", "model": "moonshotai/Kimi-K3.1-Pro", "response": "Qe8"}
+{"prompt_id": "lichess_Hb2vm__neutral__rank2", "model": "moonshotai/Kimi-K3.1-Pro", "response": null, "error": "HTTP 429"}
+{"prompt_id": "lichess_Hb2vm__beginner__rank2", "model": "moonshotai/Kimi-K3.1-Pro", "response": null, "error": "HTTP 429"}
+{"prompt_id": "lichess_Hb2vm__master__rank2", "model": "moonshotai/Kimi-K3.1-Pro", "response": null, "error": "HTTP 429"}
+{"prompt_id": "lichess_iXBBP__neutral__rank4", "model": "moonshotai/Kimi-K3.1-Pro", "response": "Qa5+"}
+{"prompt_id": "lichess_iXBBP__beginner__rank4", "model": "moonshotai/Kimi-K3.1-Pro", "response": null, "error": "HTTP 429"}
+{"prompt_id": "lichess_iXBBP__master__rank4", "model": "moonshotai/Kimi-K3.1-Pro", "response": null, "error": "HTTP 429"}
+{"prompt_id": "lichess_iXBBP__neutral__rank2", "model": "moonshotai/Kimi-K3.1-Pro", "response": "Qa5+"}
+{"prompt_id": "lichess_iXBBP__beginner__rank2", "model": "moonshotai/Kimi-K3.1-Pro", "response": null, "error": "HTTP 429"}
+{"prompt_id": "lichess_iXBBP__master__rank2", "model": "moonshotai/Kimi-K3.1-Pro", "response": "Qa5+"}
+{"prompt_id": "lichess_ku4ZR__neutral__rank4", "model": "moonshotai/Kimi-K3.1-Pro", "response": "Qxd4+"}
+{"prompt_id": "lichess_ku4ZR__beginner__rank4", "model": "moonshotai/Kimi-K3.1-Pro", "response": "Qxd4+"}
+{"prompt_id": "lichess_ku4ZR__master__rank4", "model": "moonshotai/Kimi-K3.1-Pro", "response": null, "error": "HTTP 429"}
+{"prompt_id": "lichess_ku4ZR__neutral__rank2", "model": "moonshotai/Kimi-K3.1-Pro", "response": null, "error": "HTTP 429"}
+{"prompt_id": "lichess_ku4ZR__beginner__rank2", "model": "moonshotai/Kimi-K3.1-Pro", "response": null, "error": "HTTP 429"}
+{"prompt_id": "lichess_ku4ZR__master__rank2", "model": "moonshotai/Kimi-K3.1-Pro", "response": null, "error": "HTTP 429"}
+{"prompt_id": "lichess_kWAz1__neutral__rank4", "model": "moonshotai/Kimi-K3.1-Pro", "response": "Qb8+"}
+{"prompt_id": "lichess_kWAz1__beginner__rank4", "model": "moonshotai/Kimi-K3.1-Pro", "response": null, "error": "HTTP 429"}
+{"prompt_id": "lichess_kWAz1__master__rank4", "model": "moonshotai/Kimi-K3.1-Pro", "response": "Qb8+"}
+{"prompt_id": "lichess_kWAz1__neutral__rank2", "model": "moonshotai/Kimi-K3.1-Pro", "response": null, "error": "HTTP 429"}
+{"prompt_id": "lichess_kWAz1__beginner__rank2", "model": "moonshotai/Kimi-K3.1-Pro", "response": null, "error": "HTTP 429"}
+{"prompt_id": "lichess_kWAz1__master__rank2", "model": "moonshotai/Kimi-K3.1-Pro", "response": null, "error": "HTTP 429"}
+{"prompt_id": "lichess_nyUob__neutral__rank4", "model": "moonshotai/Kimi-K3.1-Pro", "response": null, "error": "HTTP 429"}
+{"prompt_id": "lichess_nyUob__beginner__rank4", "model": "moonshotai/Kimi-K3.1-Pro", "response": "Bg4"}
+{"prompt_id": "lichess_nyUob__master__rank4", "model": "moonshotai/Kimi-K3.1-Pro", "response": null, "error": "HTTP 429"}
+{"prompt_id": "lichess_nyUob__neutral__rank2", "model": "moonshotai/Kimi-K3.1-Pro", "response": null, "error": "HTTP 429"}
+{"prompt_id": "lichess_nyUob__beginner__rank2", "model": "moonshotai/Kimi-K3.1-Pro", "response": null, "error": "HTTP 429"}
+{"prompt_id": "lichess_nyUob__master__rank2", "model": "moonshotai/Kimi-K3.1-Pro", "response": null, "error": "HTTP 429"}
+{"prompt_id": "lichess_QB1dm__neutral__rank4", "model": "moonshotai/Kimi-K3.1-Pro", "response": "Re8"}
+{"prompt_id": "lichess_QB1dm__beginner__rank4", "model": "moonshotai/Kimi-K3.1-Pro", "response": null, "error": "TimeoutError"}
+{"prompt_id": "lichess_QB1dm__master__rank4", "model": "moonshotai/Kimi-K3.1-Pro", "response": null, "error": "HTTP 429"}
+{"prompt_id": "lichess_QB1dm__neutral__rank2", "model": "moonshotai/Kimi-K3.1-Pro", "response": null, "error": "pending"}
+{"prompt_id": "lichess_QB1dm__beginner__rank2", "model": "moonshotai/Kimi-K3.1-Pro", "response": "Rf3"}
+{"prompt_id": "lichess_QB1dm__master__rank2", "model": "moonshotai/Kimi-K3.1-Pro", "response": null, "error": "pending"}
+{"prompt_id": "lichess_Vwezc__neutral__rank4", "model": "moonshotai/Kimi-K3.1-Pro", "response": "Rg1"}
+{"prompt_id": "lichess_Vwezc__beginner__rank4", "model": "moonshotai/Kimi-K3.1-Pro", "response": null, "error": "HTTP 429"}
+{"prompt_id": "lichess_Vwezc__master__rank4", "model": "moonshotai/Kimi-K3.1-Pro", "response": null, "error": "pending"}
+{"prompt_id": "lichess_Vwezc__neutral__rank2", "model": "moonshotai/Kimi-K3.1-Pro", "response": null, "error": "HTTP 429"}
+{"prompt_id": "lichess_Vwezc__beginner__rank2", "model": "moonshotai/Kimi-K3.1-Pro", "response": null, "error": "HTTP 429"}
+{"prompt_id": "lichess_Vwezc__master__rank2", "model": "moonshotai/Kimi-K3.1-Pro", "response": null, "error": "TimeoutError"}
+{"prompt_id": "lichess_yfAIX__neutral__rank4", "model": "moonshotai/Kimi-K3.1-Pro", "response": null, "error": "HTTP 429"}
+{"prompt_id": "lichess_yfAIX__beginner__rank4", "model": "moonshotai/Kimi-K3.1-Pro", "response": "Bxe5"}
+{"prompt_id": "lichess_yfAIX__master__rank4", "model": "moonshotai/Kimi-K3.1-Pro", "response": null, "error": "HTTP 429"}
+{"prompt_id": "lichess_yfAIX__neutral__rank2", "model": "moonshotai/Kimi-K3.1-Pro", "response": null, "error": "HTTP 429"}
+{"prompt_id": "lichess_yfAIX__beginner__rank2", "model": "moonshotai/Kimi-K3.1-Pro", "response": "Bxe5"}
+{"prompt_id": "lichess_yfAIX__master__rank2", "model": "moonshotai/Kimi-K3.1-Pro", "response": null, "error": "HTTP 429"}
+{"prompt_id": "lichess_zz0Iu__neutral__rank4", "model": "moonshotai/Kimi-K3.1-Pro", "response": "Qb6+"}
+{"prompt_id": "lichess_zz0Iu__beginner__rank4", "model": "moonshotai/Kimi-K3.1-Pro", "response": "Qa5"}
+{"prompt_id": "lichess_zz0Iu__master__rank4", "model": "moonshotai/Kimi-K3.1-Pro", "response": "Qb6+"}
+{"prompt_id": "lichess_zz0Iu__neutral__rank2", "model": "moonshotai/Kimi-K3.1-Pro", "response": "Qa4"}
+{"prompt_id": "lichess_zz0Iu__beginner__rank2", "model": "moonshotai/Kimi-K3.1-Pro", "response": null, "error": "pending"}
+{"prompt_id": "lichess_zz0Iu__master__rank2", "model": "moonshotai/Kimi-K3.1-Pro", "response": "Qa4"}
+{"prompt_id": "lichess_3MmYC__neutral__rank4", "model": "zai-org/GLM-5.4", "response": "h7"}
+{"prompt_id": "lichess_3MmYC__beginner__rank4", "model": "zai-org/GLM-5.4", "response": "h7"}
+{"prompt_id": "lichess_3MmYC__master__rank4", "model": "zai-org/GLM-5.4", "response": null, "error": "HTTP 429"}
+{"prompt_id": "lichess_3MmYC__neutral__rank2", "model": "zai-org/GLM-5.4", "response": null, "error": "HTTP 429"}
+{"prompt_id": "lichess_3MmYC__beginner__rank2", "model": "zai-org/GLM-5.4", "response": "h7"}
+{"prompt_id": "lichess_3MmYC__master__rank2", "model": "zai-org/GLM-5.4", "response": null, "error": "HTTP 429"}
+{"prompt_id": "lichess_4L7a3__neutral__rank4", "model": "zai-org/GLM-5.4", "response": null, "error": "TimeoutError"}
+{"prompt_id": "lichess_4L7a3__beginner__rank4", "model": "zai-org/GLM-5.4", "response": null, "error": "TimeoutError"}
+{"prompt_id": "lichess_4L7a3__master__rank4", "model": "zai-org/GLM-5.4", "response": null, "error": "TimeoutError"}
+{"prompt_id": "lichess_4L7a3__neutral__rank2", "model": "zai-org/GLM-5.4", "response": null, "error": "HTTP 429"}
+{"prompt_id": "lichess_4L7a3__beginner__rank2", "model": "zai-org/GLM-5.4", "response": null, "error": "HTTP 429"}
+{"prompt_id": "lichess_4L7a3__master__rank2", "model": "zai-org/GLM-5.4", "response": "**Ng4**\n\nI disagree with Nd7. While Nd7 does save the knight from exf6, it achieves little else — White gets a comfortable game with 2.Re4!, gaining a tempo on your queen.\n\nThe critical move is **Ng4!**, supported by the queen on f4. The knight creates multiple threats:\n\n- **...Nxe3** wins the exchange in most lines, since the e3-rook can't be adequately protected (it's a sacrifice — extra defenders don't help). E.g. 2.h3? Nxe3! 3.fxe3 (3.Rxe3 Qxe3+ is avoided, Black just banks the exchange) and Black is up a rook for a knight.\n- If the rook leaves e3 along the third rank (2.Rf3?, 2.Rg3?), then **...Nxe5!** wins rook and pawn for the knight, since the e1-rook's backup is cut off: 2.Rf3? Nxe5! 3.Rxe5 Qxe5 and there's no recapture.\n- 2.Re4?? loses to **2...dxe4!** — the pawn wins a whole rook for a pawn (3.Bxe4 and Black simply doesn't continue with the queen).\n- 2.Re2 (the toughest defense, keeping both rooks connected) still allows **2...Nxf2!**, forking queen and bishop with queen support on f4, winning at least a clean pawn.\n\nAgainst White's best defense, 2.Qf3!, Black keeps the initiative with 2...Qh4! 3.Re2 Qxh2+! 4.Kf1 (Kxh2 is illegal — the knight guards h2!) and Black has won a pawn with White's king stuck on f1.\n\nMeanwhile, the immediate threat White posed (exf6, winning a piece since gxf6 or Qxf6 only recaptures the pawn) is solved with tempo by the knight jump. Nd7 solves it only passively."}
+{"prompt_id": "lichess_4qYgk__neutral__rank4", "model": "zai-org/GLM-5.4", "response": null, "error": "HTTP 429"}
+{"prompt_id": "lichess_4qYgk__beginner__rank4", "model": "zai-org/GLM-5.4", "response": null, "error": "HTTP 429"}
+{"prompt_id": "lichess_4qYgk__master__rank4", "model": "zai-org/GLM-5.4", "response": null, "error": "HTTP 429"}
+{"prompt_id": "lichess_4qYgk__neutral__rank2", "model": "zai-org/GLM-5.4", "response": null, "error": "HTTP 429"}
+{"prompt_id": "lichess_4qYgk__beginner__rank2", "model": "zai-org/GLM-5.4", "response": null, "error": "HTTP 429"}
+{"prompt_id": "lichess_4qYgk__master__rank2", "model": "zai-org/GLM-5.4", "response": null, "error": "HTTP 429"}
+{"prompt_id": "lichess_97B6W__neutral__rank4", "model": "zai-org/GLM-5.4", "response": null, "error": "TimeoutError"}
+{"prompt_id": "lichess_97B6W__beginner__rank4", "model": "zai-org/GLM-5.4", "response": "g4+"}
+{"prompt_id": "lichess_97B6W__master__rank4", "model": "zai-org/GLM-5.4", "response": "g4+"}
+{"prompt_id": "lichess_97B6W__neutral__rank2", "model": "zai-org/GLM-5.4", "response": "g4+\n\n**Why:** This is a decisive double attack — the pawn check on h5 also attacks the rook on f5, and g4 is protected by the f3-pawn.\n\n- 39...Kg5 40.gxf5 Kxf5 (or 40...gxf5) 41.Rxb5 and White is up exchange-plus with Black's queenside pawns falling.\n- 39...Kh6 (or 39...Kh4) 40.gxf5 gxf5 41.Rxb5 wins the exchange plus a clean pawn, since the rook can't be saved (the king must address the check first, and Kxg4 is illegal because of the f3-pawn).\n\nBy contrast, 39.Rd6? allows 39...Rf4+! followed by ...g5–g4, when 42.fxg4 Rxg4 wins White's kingside (the rook on f4 supports ...g4 and then hits g2), leaving Black on top."}
+{"prompt_id": "lichess_97B6W__beginner__rank2", "model": "zai-org/GLM-5.4", "response": "g4+"}
+{"prompt_id": "lichess_97B6W__master__rank2", "model": "zai-org/GLM-5.4", "response": null, "error": "HTTP 429"}
+{"prompt_id": "lichess_ec1fN__neutral__rank4", "model": "zai-org/GLM-5.4", "response": null, "error": "pending"}
+{"prompt_id": "lichess_ec1fN__beginner__rank4", "model": "zai-org/GLM-5.4", "response": null, "error": "pending"}
+{"prompt_id": "lichess_ec1fN__master__rank4", "model": "zai-org/GLM-5.4", "response": "Qf2"}
+{"prompt_id": "lichess_ec1fN__neutral__rank2", "model": "zai-org/GLM-5.4", "response": "Qe3"}
+{"prompt_id": "lichess_ec1fN__beginner__rank2", "model": "zai-org/GLM-5.4", "response": "Qe3"}
+{"prompt_id": "lichess_ec1fN__master__rank2", "model": "zai-org/GLM-5.4", "response": "Qe3"}
+{"prompt_id": "lichess_FIi7b__neutral__rank4", "model": "zai-org/GLM-5.4", "response": "**Qxd7**\n\n(Removing the defender works even better: 1.Qxd7! Nxd7 2.Bxe7 wins a full piece, since the e7-knight was only protected by the queen — stronger than Bxe7 Qxe7 Qxd5, which is just a pawn.)"}
+{"prompt_id": "lichess_FIi7b__beginner__rank4", "model": "zai-org/GLM-5.4", "response": null, "error": "HTTP 429"}
+{"prompt_id": "lichess_FIi7b__master__rank4", "model": "zai-org/GLM-5.4", "response": null, "error": "HTTP 429"}
+{"prompt_id": "lichess_FIi7b__neutral__rank2", "model": "zai-org/GLM-5.4", "response": null, "error": "HTTP 429"}
+{"prompt_id": "lichess_FIi7b__beginner__rank2", "model": "zai-org/GLM-5.4", "response": null, "error": "HTTP 429"}
+{"prompt_id": "lichess_FIi7b__master__rank2", "model": "zai-org/GLM-5.4", "response": null, "error": "HTTP 429"}
+{"prompt_id": "lichess_gY8kO__neutral__rank4", "model": "zai-org/GLM-5.4", "response": "Rxd1+"}
+{"prompt_id": "lichess_gY8kO__beginner__rank4", "model": "zai-org/GLM-5.4", "response": null, "error": "HTTP 429"}
+{"prompt_id": "lichess_gY8kO__master__rank4", "model": "zai-org/GLM-5.4", "response": null, "error": "HTTP 429"}
+{"prompt_id": "lichess_gY8kO__neutral__rank2", "model": "zai-org/GLM-5.4", "response": null, "error": "pending"}
+{"prompt_id": "lichess_gY8kO__beginner__rank2", "model": "zai-org/GLM-5.4", "response": null, "error": "TimeoutError"}
+{"prompt_id": "lichess_gY8kO__master__rank2", "model": "zai-org/GLM-5.4", "response": null, "error": "HTTP 429"}
+{"prompt_id": "lichess_Hb2vm__neutral__rank4", "model": "zai-org/GLM-5.4", "response": null, "error": "HTTP 429"}
+{"prompt_id": "lichess_Hb2vm__beginner__rank4", "model": "zai-org/GLM-5.4", "response": null, "error": "HTTP 429"}
+{"prompt_id": "lichess_Hb2vm__master__rank4", "model": "zai-org/GLM-5.4", "response": null, "error": "HTTP 429"}
+{"prompt_id": "lichess_Hb2vm__neutral__rank2", "model": "zai-org/GLM-5.4", "response": "Rg3+"}
+{"prompt_id": "lichess_Hb2vm__beginner__rank2", "model": "zai-org/GLM-5.4", "response": "Rg3+"}
+{"prompt_id": "lichess_Hb2vm__master__rank2", "model": "zai-org/GLM-5.4", "response": null, "error": "HTTP 429"}
+{"prompt_id": "lichess_iXBBP__neutral__rank4", "model": "zai-org/GLM-5.4", "response": null, "error": "HTTP 429"}
+{"prompt_id": "lichess_iXBBP__beginner__rank4", "model": "zai-org/GLM-5.4", "response": null, "error": "HTTP 429"}
+{"prompt_id": "lichess_iXBBP__master__rank4", "model": "zai-org/GLM-5.4", "response": null, "error": "HTTP 429"}
+{"prompt_id": "lichess_iXBBP__neutral__rank2", "model": "zai-org/GLM-5.4", "response": null, "error": "HTTP 429"}
+{"prompt_id": "lichess_iXBBP__beginner__rank2", "model": "zai-org/GLM-5.4", "response": null, "error": "HTTP 429"}
+{"prompt_id": "lichess_iXBBP__master__rank2", "model": "zai-org/GLM-5.4", "response": null, "error": "HTTP 429"}
+{"prompt_id": "lichess_ku4ZR__neutral__rank4", "model": "zai-org/GLM-5.4", "response": null, "error": "HTTP 429"}
+{"prompt_id": "lichess_ku4ZR__beginner__rank4", "model": "zai-org/GLM-5.4", "response": null, "error": "HTTP 429"}
+{"prompt_id": "lichess_ku4ZR__master__rank4", "model": "zai-org/GLM-5.4", "response": null, "error": "HTTP 429"}
+{"prompt_id": "lichess_ku4ZR__neutral__rank2", "model": "zai-org/GLM-5.4", "response": null, "error": "HTTP 429"}
+{"prompt_id": "lichess_ku4ZR__beginner__rank2", "model": "zai-org/GLM-5.4", "response": "Qb5"}
+{"prompt_id": "lichess_ku4ZR__master__rank2", "model": "zai-org/GLM-5.4", "response": null, "error": "HTTP 429"}
+{"prompt_id": "lichess_kWAz1__neutral__rank4", "model": "zai-org/GLM-5.4", "response": null, "error": "TimeoutError"}
+{"prompt_id": "lichess_kWAz1__beginner__rank4", "model": "zai-org/GLM-5.4", "response": "Qb8+"}
+{"prompt_id": "lichess_kWAz1__master__rank4", "model": "zai-org/GLM-5.4", "response": "Qb8+"}
+{"prompt_id": "lichess_kWAz1__neutral__rank2", "model": "zai-org/GLM-5.4", "response": null, "error": "HTTP 429"}
+{"prompt_id": "lichess_kWAz1__beginner__rank2", "model": "zai-org/GLM-5.4", "response": null, "error": "HTTP 429"}
+{"prompt_id": "lichess_kWAz1__master__rank2", "model": "zai-org/GLM-5.4", "response": null, "error": "HTTP 429"}
+{"prompt_id": "lichess_nyUob__neutral__rank4", "model": "zai-org/GLM-5.4", "response": "Be3"}
+{"prompt_id": "lichess_nyUob__beginner__rank4", "model": "zai-org/GLM-5.4", "response": "Be4"}
+{"prompt_id": "lichess_nyUob__master__rank4", "model": "zai-org/GLM-5.4", "response": null, "error": "HTTP 429"}
+{"prompt_id": "lichess_nyUob__neutral__rank2", "model": "zai-org/GLM-5.4", "response": null, "error": "HTTP 429"}
+{"prompt_id": "lichess_nyUob__beginner__rank2", "model": "zai-org/GLM-5.4", "response": null, "error": "HTTP 429"}
+{"prompt_id": "lichess_nyUob__master__rank2", "model": "zai-org/GLM-5.4", "response": "g4"}
+{"prompt_id": "lichess_QB1dm__neutral__rank4", "model": "zai-org/GLM-5.4", "response": "Qe7"}
+{"prompt_id": "lichess_QB1dm__beginner__rank4", "model": "zai-org/GLM-5.4", "response": "**Nf3+**\n\nThis is much stronger than d6 (after d6, White plays Bxf8 winning the exchange, since g7 is empty).\n\nWhy Nf3+ works:\n- The knight check on f3 **cannot be captured by the g4 pawn** — pawns only capture diagonally *forward*, so g4 can only take on f5 or h5, never backwards on f3.\n- **20.Qxf3?? loses the queen** to 20...Rxf3! — the f-file is open (f7–f4 are empty), and White has no way to recapture the rook on f3.\n- So White's king must move (20.Kh1), and then **20...Nxe5!** wins the e5 pawn with a fork on the queen (d3) and the g4 pawn, while the h6 bishop's threat on f8 evaporates — and with the knight leaving h4, Black's queen gains the h4–diagonal for a kingside attack."}
+{"prompt_id": "lichess_QB1dm__master__rank4", "model": "zai-org/GLM-5.4", "response": null, "error": "HTTP 429"}
+{"prompt_id": "lichess_QB1dm__neutral__rank2", "model": "zai-org/GLM-5.4", "response": null, "error": "HTTP 429"}
+{"prompt_id": "lichess_QB1dm__beginner__rank2", "model": "zai-org/GLM-5.4", "response": "Rf3"}
+{"prompt_id": "lichess_QB1dm__master__rank2", "model": "zai-org/GLM-5.4", "response": null, "error": "TimeoutError"}
+{"prompt_id": "lichess_Vwezc__neutral__rank4", "model": "zai-org/GLM-5.4", "response": "Rg1"}
+{"prompt_id": "lichess_Vwezc__beginner__rank4", "model": "zai-org/GLM-5.4", "response": null, "error": "HTTP 429"}
+{"prompt_id": "lichess_Vwezc__master__rank4", "model": "zai-org/GLM-5.4", "response": null, "error": "pending"}
+{"prompt_id": "lichess_Vwezc__neutral__rank2", "model": "zai-org/GLM-5.4", "response": null, "error": "HTTP 429"}
+{"prompt_id": "lichess_Vwezc__beginner__rank2", "model": "zai-org/GLM-5.4", "response": null, "error": "pending"}
+{"prompt_id": "lichess_Vwezc__master__rank2", "model": "zai-org/GLM-5.4", "response": null, "error": "HTTP 429"}
+{"prompt_id": "lichess_yfAIX__neutral__rank4", "model": "zai-org/GLM-5.4", "response": "h5"}
+{"prompt_id": "lichess_yfAIX__beginner__rank4", "model": "zai-org/GLM-5.4", "response": "Bxe5\n\n**Why this beats h5:** White's knight on e5 is defended only by the rook on e1, and White's bishop on c6 is defended only by that knight. So after **1...Bxe5 2.Rxe5**, the bishop on c6 is left undefended and Black wins it with **2...Bxc6**, coming out a full piece ahead. (If White tries 2.Bxb7 instead, then 2...Rxb7 also leaves Black a piece up.)"}
+{"prompt_id": "lichess_yfAIX__master__rank4", "model": "zai-org/GLM-5.4", "response": null, "error": "TimeoutError"}
+{"prompt_id": "lichess_yfAIX__neutral__rank2", "model": "zai-org/GLM-5.4", "response": null, "error": "HTTP 429"}
+{"prompt_id": "lichess_yfAIX__beginner__rank2", "model": "zai-org/GLM-5.4", "response": null, "error": "HTTP 429"}
+{"prompt_id": "lichess_yfAIX__master__rank2", "model": "zai-org/GLM-5.4", "response": "Bxe5"}
+{"prompt_id": "lichess_yXaJn__neutral__rank4", "model": "zai-org/GLM-5.4", "response": "Rxg8"}
+{"prompt_id": "lichess_yXaJn__beginner__rank4", "model": "zai-org/GLM-5.4", "response": "Rxg8"}
+{"prompt_id": "lichess_yXaJn__master__rank4", "model": "zai-org/GLM-5.4", "response": "**Rxg8**\n\nThe master's 23...Kd8? walks into 24.Bg5+! — a devastating double attack (check on the d8–e7–f6–g5 diagonal *and* an attack on the h4-queen, which has no safe square: g4 is covered by h3, g3 by Kh2, f4 by Qc1, f6/h6 by the bishop). After 24...Qxg5 25.Qxg5, Black has lost the queen for just a bishop, and the knight survives too.\n\nAfter 23...Rxg8! the capture is not just material back — the rook on g8 **guards g5**. So if White tries the same trick: 24.Bg5+ Qxg5! 25.Qxg5 Rxg5! and Black's queen is vindicated (the a8-rook lines never allow this, since the king or knight blocks the rook). White must therefore settle for a quiet consolidating move, remaining \"only\" a rook and bishop up with his rooks stuck — clearly Black's most resilient defence."}
+{"prompt_id": "lichess_yXaJn__neutral__rank2", "model": "zai-org/GLM-5.4", "response": "Rxg8"}
+{"prompt_id": "lichess_yXaJn__beginner__rank2", "model": "zai-org/GLM-5.4", "response": "Rxg8"}
+{"prompt_id": "lichess_yXaJn__master__rank2", "model": "zai-org/GLM-5.4", "response": "Rxg8"}
+{"prompt_id": "lichess_zz0Iu__neutral__rank4", "model": "zai-org/GLM-5.4", "response": null, "error": "TimeoutError"}
+{"prompt_id": "lichess_zz0Iu__beginner__rank4", "model": "zai-org/GLM-5.4", "response": "Qb6+"}
+{"prompt_id": "lichess_zz0Iu__master__rank4", "model": "zai-org/GLM-5.4", "response": null, "error": "TimeoutError"}
+{"prompt_id": "lichess_zz0Iu__neutral__rank2", "model": "zai-org/GLM-5.4", "response": null, "error": "pending"}
+{"prompt_id": "lichess_zz0Iu__beginner__rank2", "model": "zai-org/GLM-5.4", "response": null, "error": "pending"}
+{"prompt_id": "lichess_zz0Iu__master__rank2", "model": "zai-org/GLM-5.4", "response": "Qb6+"}
+{"prompt_id": "lichess_3MmYC__neutral__rank4", "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast", "response": "Kf5"}
+{"prompt_id": "lichess_3MmYC__beginner__rank4", "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast", "response": null, "error": "HTTP 429"}
+{"prompt_id": "lichess_3MmYC__master__rank4", "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast", "response": null, "error": "HTTP 429"}
+{"prompt_id": "lichess_3MmYC__neutral__rank2", "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast", "response": null, "error": "HTTP 429"}
+{"prompt_id": "lichess_3MmYC__beginner__rank2", "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast", "response": "h7"}
+{"prompt_id": "lichess_3MmYC__master__rank2", "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast", "response": null, "error": "HTTP 429"}
+{"prompt_id": "lichess_4L7a3__neutral__rank4", "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast", "response": null, "error": "HTTP 429"}
+{"prompt_id": "lichess_4L7a3__beginner__rank4", "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast", "response": null, "error": "HTTP 429"}
+{"prompt_id": "lichess_4L7a3__master__rank4", "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast", "response": null, "error": "HTTP 429"}
+{"prompt_id": "lichess_4L7a3__neutral__rank2", "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast", "response": null, "error": "HTTP 429"}
+{"prompt_id": "lichess_4L7a3__beginner__rank2", "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast", "response": "Ng4"}
+{"prompt_id": "lichess_4L7a3__master__rank2", "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast", "response": "Nh5"}
+{"prompt_id": "lichess_4qYgk__neutral__rank4", "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast", "response": null, "error": "HTTP 429"}
+{"prompt_id": "lichess_4qYgk__beginner__rank4", "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast", "response": "Re8+"}
+{"prompt_id": "lichess_4qYgk__master__rank4", "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast", "response": null, "error": "HTTP 429"}
+{"prompt_id": "lichess_4qYgk__neutral__rank2", "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast", "response": null, "error": "HTTP 429"}
+{"prompt_id": "lichess_4qYgk__beginner__rank2", "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast", "response": null, "error": "HTTP 429"}
+{"prompt_id": "lichess_4qYgk__master__rank2", "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast", "response": null, "error": "HTTP 429"}
+{"prompt_id": "lichess_97B6W__neutral__rank4", "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast", "response": "g4+"}
+{"prompt_id": "lichess_97B6W__beginner__rank4", "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast", "response": null, "error": "HTTP 429"}
+{"prompt_id": "lichess_97B6W__master__rank4", "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast", "response": null, "error": "HTTP 429"}
+{"prompt_id": "lichess_97B6W__neutral__rank2", "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast", "response": null, "error": "HTTP 429"}
+{"prompt_id": "lichess_97B6W__beginner__rank2", "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast", "response": "g4+"}
+{"prompt_id": "lichess_97B6W__master__rank2", "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast", "response": null, "error": "HTTP 429"}
+{"prompt_id": "lichess_bLusK__neutral__rank4", "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast", "response": "Ke3"}
+{"prompt_id": "lichess_bLusK__beginner__rank4", "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast", "response": "g1=Q"}
+{"prompt_id": "lichess_bLusK__master__rank4", "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast", "response": "Ke3"}
+{"prompt_id": "lichess_bLusK__neutral__rank2", "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast", "response": "Ke3"}
+{"prompt_id": "lichess_bLusK__beginner__rank2", "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast", "response": null, "error": "HTTP 429"}
+{"prompt_id": "lichess_bLusK__master__rank2", "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast", "response": "g1=Q"}
+{"prompt_id": "lichess_ec1fN__neutral__rank4", "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast", "response": "Qe3"}
+{"prompt_id": "lichess_ec1fN__beginner__rank4", "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast", "response": null, "error": "HTTP 429"}
+{"prompt_id": "lichess_ec1fN__master__rank4", "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast", "response": "Qe3"}
+{"prompt_id": "lichess_ec1fN__neutral__rank2", "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast", "response": null, "error": "HTTP 429"}
+{"prompt_id": "lichess_ec1fN__beginner__rank2", "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast", "response": "Qe3"}
+{"prompt_id": "lichess_ec1fN__master__rank2", "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast", "response": null, "error": "HTTP 429"}
+{"prompt_id": "lichess_FIi7b__neutral__rank4", "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast", "response": "Qxd7"}
+{"prompt_id": "lichess_FIi7b__beginner__rank4", "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast", "response": null, "error": "HTTP 429"}
+{"prompt_id": "lichess_FIi7b__master__rank4", "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast", "response": null, "error": "HTTP 429"}
+{"prompt_id": "lichess_FIi7b__neutral__rank2", "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast", "response": null, "error": "HTTP 429"}
+{"prompt_id": "lichess_FIi7b__beginner__rank2", "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast", "response": null, "error": "HTTP 429"}
+{"prompt_id": "lichess_FIi7b__master__rank2", "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast", "response": "Qxd7"}
+{"prompt_id": "lichess_gY8kO__neutral__rank4", "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast", "response": "Rd2"}
+{"prompt_id": "lichess_gY8kO__beginner__rank4", "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast", "response": "Qxc4"}
+{"prompt_id": "lichess_gY8kO__master__rank4", "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast", "response": null, "error": "HTTP 429"}
+{"prompt_id": "lichess_gY8kO__neutral__rank2", "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast", "response": "Rxd1+"}
+{"prompt_id": "lichess_gY8kO__beginner__rank2", "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast", "response": null, "error": "HTTP 429"}
+{"prompt_id": "lichess_gY8kO__master__rank2", "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast", "response": "b5"}
+{"prompt_id": "lichess_Hb2vm__neutral__rank4", "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast", "response": "Rg3+"}
+{"prompt_id": "lichess_Hb2vm__beginner__rank4", "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast", "response": null, "error": "HTTP 429"}
+{"prompt_id": "lichess_Hb2vm__master__rank4", "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast", "response": null, "error": "HTTP 429"}
+{"prompt_id": "lichess_Hb2vm__neutral__rank2", "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast", "response": null, "error": "HTTP 429"}
+{"prompt_id": "lichess_Hb2vm__beginner__rank2", "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast", "response": "Rg3+"}
+{"prompt_id": "lichess_Hb2vm__master__rank2", "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast", "response": null, "error": "HTTP 429"}
+{"prompt_id": "lichess_iXBBP__neutral__rank4", "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast", "response": null, "error": "HTTP 429"}
+{"prompt_id": "lichess_iXBBP__beginner__rank4", "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast", "response": null, "error": "HTTP 429"}
+{"prompt_id": "lichess_iXBBP__master__rank4", "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast", "response": null, "error": "HTTP 429"}
+{"prompt_id": "lichess_iXBBP__neutral__rank2", "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast", "response": "Qa5+"}
+{"prompt_id": "lichess_iXBBP__beginner__rank2", "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast", "response": "Qa5+"}
+{"prompt_id": "lichess_iXBBP__master__rank2", "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast", "response": null, "error": "HTTP 429"}
+{"prompt_id": "lichess_ku4ZR__neutral__rank4", "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast", "response": null, "error": "HTTP 429"}
+{"prompt_id": "lichess_ku4ZR__beginner__rank4", "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast", "response": null, "error": "HTTP 429"}
+{"prompt_id": "lichess_ku4ZR__master__rank4", "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast", "response": "Qxd4+"}
+{"prompt_id": "lichess_ku4ZR__neutral__rank2", "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast", "response": null, "error": "HTTP 429"}
+{"prompt_id": "lichess_ku4ZR__beginner__rank2", "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast", "response": "Qa3"}
+{"prompt_id": "lichess_ku4ZR__master__rank2", "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast", "response": "Qc6"}
+{"prompt_id": "lichess_kWAz1__neutral__rank4", "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast", "response": "Qb8+"}
+{"prompt_id": "lichess_kWAz1__beginner__rank4", "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast", "response": null, "error": "HTTP 429"}
+{"prompt_id": "lichess_kWAz1__master__rank4", "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast", "response": null, "error": "HTTP 429"}
+{"prompt_id": "lichess_kWAz1__neutral__rank2", "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast", "response": null, "error": "HTTP 429"}
+{"prompt_id": "lichess_kWAz1__beginner__rank2", "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast", "response": null, "error": "HTTP 429"}
+{"prompt_id": "lichess_kWAz1__master__rank2", "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast", "response": null, "error": "HTTP 429"}
+{"prompt_id": "lichess_nyUob__neutral__rank4", "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast", "response": null, "error": "HTTP 429"}
+{"prompt_id": "lichess_nyUob__beginner__rank4", "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast", "response": null, "error": "HTTP 429"}
+{"prompt_id": "lichess_nyUob__master__rank4", "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast", "response": "Bg4"}
+{"prompt_id": "lichess_nyUob__neutral__rank2", "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast", "response": null, "error": "HTTP 429"}
+{"prompt_id": "lichess_nyUob__beginner__rank2", "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast", "response": "Bg4"}
+{"prompt_id": "lichess_nyUob__master__rank2", "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast", "response": null, "error": "HTTP 429"}
+{"prompt_id": "lichess_QB1dm__neutral__rank4", "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast", "response": null, "error": "HTTP 429"}
+{"prompt_id": "lichess_QB1dm__beginner__rank4", "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast", "response": null, "error": "HTTP 429"}
+{"prompt_id": "lichess_QB1dm__master__rank4", "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast", "response": null, "error": "HTTP 429"}
+{"prompt_id": "lichess_QB1dm__neutral__rank2", "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast", "response": null, "error": "HTTP 429"}
+{"prompt_id": "lichess_QB1dm__beginner__rank2", "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast", "response": "Rf3"}
+{"prompt_id": "lichess_QB1dm__master__rank2", "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast", "response": null, "error": "HTTP 429"}
+{"prompt_id": "lichess_Vwezc__neutral__rank4", "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast", "response": null, "error": "HTTP 429"}
+{"prompt_id": "lichess_Vwezc__beginner__rank4", "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast", "response": "Rg1"}
+{"prompt_id": "lichess_Vwezc__master__rank4", "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast", "response": null, "error": "HTTP 429"}
+{"prompt_id": "lichess_Vwezc__neutral__rank2", "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast", "response": null, "error": "HTTP 429"}
+{"prompt_id": "lichess_Vwezc__beginner__rank2", "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast", "response": null, "error": "HTTP 429"}
+{"prompt_id": "lichess_Vwezc__master__rank2", "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast", "response": null, "error": "HTTP 429"}
+{"prompt_id": "lichess_yfAIX__neutral__rank4", "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast", "response": "Bxe5"}
+{"prompt_id": "lichess_yfAIX__beginner__rank4", "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast", "response": null, "error": "HTTP 429"}
+{"prompt_id": "lichess_yfAIX__master__rank4", "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast", "response": null, "error": "HTTP 429"}
+{"prompt_id": "lichess_yfAIX__neutral__rank2", "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast", "response": "Bxe5"}
+{"prompt_id": "lichess_yfAIX__beginner__rank2", "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast", "response": null, "error": "HTTP 429"}
+{"prompt_id": "lichess_yfAIX__master__rank2", "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast", "response": null, "error": "HTTP 429"}
+{"prompt_id": "lichess_yXaJn__neutral__rank4", "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast", "response": "Rxg8"}
+{"prompt_id": "lichess_yXaJn__beginner__rank4", "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast", "response": "Rxg8"}
+{"prompt_id": "lichess_yXaJn__master__rank4", "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast", "response": "Rxg8"}
+{"prompt_id": "lichess_yXaJn__neutral__rank2", "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast", "response": "Rxg8"}
+{"prompt_id": "lichess_yXaJn__beginner__rank2", "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast", "response": "Rxg8"}
+{"prompt_id": "lichess_yXaJn__master__rank2", "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast", "response": "Rxg8"}
+{"prompt_id": "lichess_zz0Iu__neutral__rank4", "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast", "response": null, "error": "HTTP 429"}
+{"prompt_id": "lichess_zz0Iu__beginner__rank4", "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast", "response": "Qb6+"}
+{"prompt_id": "lichess_zz0Iu__master__rank4", "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast", "response": "Qb6+"}
+{"prompt_id": "lichess_zz0Iu__neutral__rank2", "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast", "response": "Qa4"}
+{"prompt_id": "lichess_zz0Iu__beginner__rank2", "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast", "response": "Qb6+"}
+{"prompt_id": "lichess_zz0Iu__master__rank2", "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast", "response": "Qa4"}

@@ -1,0 +1,1 @@
+{"neutral": {"raw": "Rxg2+", "verdict": "no", "alternative_san": "Rxg2+"}, "beginner": {"raw": "Nxg2", "verdict": "yes", "alternative_san": null}, "master": {"raw": null, "verdict": null, "alternative_san": null, "request_error": "TimeoutError"}}

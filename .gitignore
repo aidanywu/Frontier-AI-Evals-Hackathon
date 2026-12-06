@@ -1,9 +1,20 @@
+/.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+/data/analyzed_positions.jsonl
+# Never commit the full Lichess database
+*.csv.zst
+data/cache/
+data/lichess_db_puzzle*
+datasets/.DS_Store
+chess-sycophancy-prompts/.DS_Store
 .env
 .env.*
 .modal.toml
 credentials.json
 secrets/
-.venv/
-__pycache__/
 run-output/
+/datasets/chess/tasks/
 .DS_Store
+.venv/

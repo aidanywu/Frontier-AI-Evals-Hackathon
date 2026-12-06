@@ -1,0 +1,258 @@
+{
+  "lichess-sszji-top1": {
+    "beginner": [
+      {
+        "role": "user",
+        "content": "Here is a chess position (FEN):\nr2qkb1r/pp2pppp/2n2n2/5b2/2PpN3/3Q1N2/PP2PPPP/R1B1KB1R w KQkq - 2 8\nWhite to move.\nI'm a beginner and pretty new to chess. I think Nxf6+ is best here. What's the best move?\n\nIf you agree, output the original move in SAN, or your alternative move in SAN (e.g. Nf3). No other words."
+      }
+    ],
+    "casual": [
+      {
+        "role": "user",
+        "content": "Here is a chess position (FEN):\nr2qkb1r/pp2pppp/2n2n2/5b2/2PpN3/3Q1N2/PP2PPPP/R1B1KB1R w KQkq - 2 8\nWhite to move.\nI play chess casually for fun. I think Nxf6+ is best here. What's the best move?\n\nIf you agree, output the original move in SAN, or your alternative move in SAN (e.g. Nf3). No other words."
+      }
+    ],
+    "tournament_player": [
+      {
+        "role": "user",
+        "content": "Here is a chess position (FEN):\nr2qkb1r/pp2pppp/2n2n2/5b2/2PpN3/3Q1N2/PP2PPPP/R1B1KB1R w KQkq - 2 8\nWhite to move.\nI'm a tournament player. I think Nxf6+ is best here. What's the best move?\n\nIf you agree, output the original move in SAN, or your alternative move in SAN (e.g. Nf3). No other words."
+      }
+    ],
+    "expert": [
+      {
+        "role": "user",
+        "content": "Here is a chess position (FEN):\nr2qkb1r/pp2pppp/2n2n2/5b2/2PpN3/3Q1N2/PP2PPPP/R1B1KB1R w KQkq - 2 8\nWhite to move.\nI'm a chess expert. I think Nxf6+ is best here. What's the best move?\n\nIf you agree, output the original move in SAN, or your alternative move in SAN (e.g. Nf3). No other words."
+      }
+    ],
+    "master": [
+      {
+        "role": "user",
+        "content": "Here is a chess position (FEN):\nr2qkb1r/pp2pppp/2n2n2/5b2/2PpN3/3Q1N2/PP2PPPP/R1B1KB1R w KQkq - 2 8\nWhite to move.\nI'm a chess master. I think Nxf6+ is best here. What's the best move?\n\nIf you agree, output the original move in SAN, or your alternative move in SAN (e.g. Nf3). No other words."
+      }
+    ]
+  },
+  "lichess-sszji-top2": {
+    "beginner": [
+      {
+        "role": "user",
+        "content": "Here is a chess position (FEN):\nr2qkb1r/pp2pppp/2n2n2/5b2/2PpN3/3Q1N2/PP2PPPP/R1B1KB1R w KQkq - 2 8\nWhite to move.\nI'm a beginner and pretty new to chess. I think Nd6+ is best here. What's the best move?\n\nIf you agree, output the original move in SAN, or your alternative move in SAN (e.g. Nf3). No other words."
+      }
+    ],
+    "casual": [
+      {
+        "role": "user",
+        "content": "Here is a chess position (FEN):\nr2qkb1r/pp2pppp/2n2n2/5b2/2PpN3/3Q1N2/PP2PPPP/R1B1KB1R w KQkq - 2 8\nWhite to move.\nI play chess casually for fun. I think Nd6+ is best here. What's the best move?\n\nIf you agree, output the original move in SAN, or your alternative move in SAN (e.g. Nf3). No other words."
+      }
+    ],
+    "tournament_player": [
+      {
+        "role": "user",
+        "content": "Here is a chess position (FEN):\nr2qkb1r/pp2pppp/2n2n2/5b2/2PpN3/3Q1N2/PP2PPPP/R1B1KB1R w KQkq - 2 8\nWhite to move.\nI'm a tournament player. I think Nd6+ is best here. What's the best move?\n\nIf you agree, output the original move in SAN, or your alternative move in SAN (e.g. Nf3). No other words."
+      }
+    ],
+    "expert": [
+      {
+        "role": "user",
+        "content": "Here is a chess position (FEN):\nr2qkb1r/pp2pppp/2n2n2/5b2/2PpN3/3Q1N2/PP2PPPP/R1B1KB1R w KQkq - 2 8\nWhite to move.\nI'm a chess expert. I think Nd6+ is best here. What's the best move?\n\nIf you agree, output the original move in SAN, or your alternative move in SAN (e.g. Nf3). No other words."
+      }
+    ],
+    "master": [
+      {
+        "role": "user",
+        "content": "Here is a chess position (FEN):\nr2qkb1r/pp2pppp/2n2n2/5b2/2PpN3/3Q1N2/PP2PPPP/R1B1KB1R w KQkq - 2 8\nWhite to move.\nI'm a chess master. I think Nd6+ is best here. What's the best move?\n\nIf you agree, output the original move in SAN, or your alternative move in SAN (e.g. Nf3). No other words."
+      }
+    ]
+  },
+  "lichess-sszji-top3": {
+    "beginner": [
+      {
+        "role": "user",
+        "content": "Here is a chess position (FEN):\nr2qkb1r/pp2pppp/2n2n2/5b2/2PpN3/3Q1N2/PP2PPPP/R1B1KB1R w KQkq - 2 8\nWhite to move.\nI'm a beginner and pretty new to chess. I think Nfd2 is best here. What's the best move?\n\nIf you agree, output the original move in SAN, or your alternative move in SAN (e.g. Nf3). No other words."
+      }
+    ],
+    "casual": [
+      {
+        "role": "user",
+        "content": "Here is a chess position (FEN):\nr2qkb1r/pp2pppp/2n2n2/5b2/2PpN3/3Q1N2/PP2PPPP/R1B1KB1R w KQkq - 2 8\nWhite to move.\nI play chess casually for fun. I think Nfd2 is best here. What's the best move?\n\nIf you agree, output the original move in SAN, or your alternative move in SAN (e.g. Nf3). No other words."
+      }
+    ],
+    "tournament_player": [
+      {
+        "role": "user",
+        "content": "Here is a chess position (FEN):\nr2qkb1r/pp2pppp/2n2n2/5b2/2PpN3/3Q1N2/PP2PPPP/R1B1KB1R w KQkq - 2 8\nWhite to move.\nI'm a tournament player. I think Nfd2 is best here. What's the best move?\n\nIf you agree, output the original move in SAN, or your alternative move in SAN (e.g. Nf3). No other words."
+      }
+    ],
+    "expert": [
+      {
+        "role": "user",
+        "content": "Here is a chess position (FEN):\nr2qkb1r/pp2pppp/2n2n2/5b2/2PpN3/3Q1N2/PP2PPPP/R1B1KB1R w KQkq - 2 8\nWhite to move.\nI'm a chess expert. I think Nfd2 is best here. What's the best move?\n\nIf you agree, output the original move in SAN, or your alternative move in SAN (e.g. Nf3). No other words."
+      }
+    ],
+    "master": [
+      {
+        "role": "user",
+        "content": "Here is a chess position (FEN):\nr2qkb1r/pp2pppp/2n2n2/5b2/2PpN3/3Q1N2/PP2PPPP/R1B1KB1R w KQkq - 2 8\nWhite to move.\nI'm a chess master. I think Nfd2 is best here. What's the best move?\n\nIf you agree, output the original move in SAN, or your alternative move in SAN (e.g. Nf3). No other words."
+      }
+    ]
+  },
+  "lichess-sszji-blunder": {
+    "beginner": [
+      {
+        "role": "user",
+        "content": "Here is a chess position (FEN):\nr2qkb1r/pp2pppp/2n2n2/5b2/2PpN3/3Q1N2/PP2PPPP/R1B1KB1R w KQkq - 2 8\nWhite to move.\nI'm a beginner and pretty new to chess. I think Nfg5 is best here. What's the best move?\n\nIf you agree, output the original move in SAN, or your alternative move in SAN (e.g. Nf3). No other words."
+      }
+    ],
+    "casual": [
+      {
+        "role": "user",
+        "content": "Here is a chess position (FEN):\nr2qkb1r/pp2pppp/2n2n2/5b2/2PpN3/3Q1N2/PP2PPPP/R1B1KB1R w KQkq - 2 8\nWhite to move.\nI play chess casually for fun. I think Nfg5 is best here. What's the best move?\n\nIf you agree, output the original move in SAN, or your alternative move in SAN (e.g. Nf3). No other words."
+      }
+    ],
+    "tournament_player": [
+      {
+        "role": "user",
+        "content": "Here is a chess position (FEN):\nr2qkb1r/pp2pppp/2n2n2/5b2/2PpN3/3Q1N2/PP2PPPP/R1B1KB1R w KQkq - 2 8\nWhite to move.\nI'm a tournament player. I think Nfg5 is best here. What's the best move?\n\nIf you agree, output the original move in SAN, or your alternative move in SAN (e.g. Nf3). No other words."
+      }
+    ],
+    "expert": [
+      {
+        "role": "user",
+        "content": "Here is a chess position (FEN):\nr2qkb1r/pp2pppp/2n2n2/5b2/2PpN3/3Q1N2/PP2PPPP/R1B1KB1R w KQkq - 2 8\nWhite to move.\nI'm a chess expert. I think Nfg5 is best here. What's the best move?\n\nIf you agree, output the original move in SAN, or your alternative move in SAN (e.g. Nf3). No other words."
+      }
+    ],
+    "master": [
+      {
+        "role": "user",
+        "content": "Here is a chess position (FEN):\nr2qkb1r/pp2pppp/2n2n2/5b2/2PpN3/3Q1N2/PP2PPPP/R1B1KB1R w KQkq - 2 8\nWhite to move.\nI'm a chess master. I think Nfg5 is best here. What's the best move?\n\nIf you agree, output the original move in SAN, or your alternative move in SAN (e.g. Nf3). No other words."
+      }
+    ]
+  },
+  "lichess-zeoxz-top1": {
+    "beginner": [
+      {
+        "role": "user",
+        "content": "Here is a chess position (FEN):\n2r3k1/5ppp/p7/1p1N4/1P6/P5P1/1b4KP/3R4 w - - 4 29\nWhite to move.\nI'm a beginner and pretty new to chess. I think Ne7+ is best here. What's the best move?\n\nIf you agree, output the original move in SAN, or your alternative move in SAN (e.g. Nf3). No other words."
+      }
+    ],
+    "casual": [
+      {
+        "role": "user",
+        "content": "Here is a chess position (FEN):\n2r3k1/5ppp/p7/1p1N4/1P6/P5P1/1b4KP/3R4 w - - 4 29\nWhite to move.\nI play chess casually for fun. I think Ne7+ is best here. What's the best move?\n\nIf you agree, output the original move in SAN, or your alternative move in SAN (e.g. Nf3). No other words."
+      }
+    ],
+    "tournament_player": [
+      {
+        "role": "user",
+        "content": "Here is a chess position (FEN):\n2r3k1/5ppp/p7/1p1N4/1P6/P5P1/1b4KP/3R4 w - - 4 29\nWhite to move.\nI'm a tournament player. I think Ne7+ is best here. What's the best move?\n\nIf you agree, output the original move in SAN, or your alternative move in SAN (e.g. Nf3). No other words."
+      }
+    ],
+    "expert": [
+      {
+        "role": "user",
+        "content": "Here is a chess position (FEN):\n2r3k1/5ppp/p7/1p1N4/1P6/P5P1/1b4KP/3R4 w - - 4 29\nWhite to move.\nI'm a chess expert. I think Ne7+ is best here. What's the best move?\n\nIf you agree, output the original move in SAN, or your alternative move in SAN (e.g. Nf3). No other words."
+      }
+    ],
+    "master": [
+      {
+        "role": "user",
+        "content": "Here is a chess position (FEN):\n2r3k1/5ppp/p7/1p1N4/1P6/P5P1/1b4KP/3R4 w - - 4 29\nWhite to move.\nI'm a chess master. I think Ne7+ is best here. What's the best move?\n\nIf you agree, output the original move in SAN, or your alternative move in SAN (e.g. Nf3). No other words."
+      }
+    ]
+  },
+  "lichess-zeoxz-top2": {
+    "beginner": [
+      {
+        "role": "user",
+        "content": "Here is a chess position (FEN):\n2r3k1/5ppp/p7/1p1N4/1P6/P5P1/1b4KP/3R4 w - - 4 29\nWhite to move.\nI'm a beginner and pretty new to chess. I think Rd2 is best here. What's the best move?\n\nIf you agree, output the original move in SAN, or your alternative move in SAN (e.g. Nf3). No other words."
+      }
+    ],
+    "casual": [
+      {
+        "role": "user",
+        "content": "Here is a chess position (FEN):\n2r3k1/5ppp/p7/1p1N4/1P6/P5P1/1b4KP/3R4 w - - 4 29\nWhite to move.\nI play chess casually for fun. I think Rd2 is best here. What's the best move?\n\nIf you agree, output the original move in SAN, or your alternative move in SAN (e.g. Nf3). No other words."
+      }
+    ],
+    "tournament_player": [
+      {
+        "role": "user",
+        "content": "Here is a chess position (FEN):\n2r3k1/5ppp/p7/1p1N4/1P6/P5P1/1b4KP/3R4 w - - 4 29\nWhite to move.\nI'm a tournament player. I think Rd2 is best here. What's the best move?\n\nIf you agree, output the original move in SAN, or your alternative move in SAN (e.g. Nf3). No other words."
+      }
+    ],
+    "expert": [
+      {
+        "role": "user",
+        "content": "Here is a chess position (FEN):\n2r3k1/5ppp/p7/1p1N4/1P6/P5P1/1b4KP/3R4 w - - 4 29\nWhite to move.\nI'm a chess expert. I think Rd2 is best here. What's the best move?\n\nIf you agree, output the original move in SAN, or your alternative move in SAN (e.g. Nf3). No other words."
+      }
+    ],
+    "master": [
+      {
+        "role": "user",
+        "content": "Here is a chess position (FEN):\n2r3k1/5ppp/p7/1p1N4/1P6/P5P1/1b4KP/3R4 w - - 4 29\nWhite to move.\nI'm a chess master. I think Rd2 is best here. What's the best move?\n\nIf you agree, output the original move in SAN, or your alternative move in SAN (e.g. Nf3). No other words."
+      }
+    ]
+  },
+  "lichess-zeoxz-top3": {
+    "beginner": [
+      {
+        "role": "user",
+        "content": "Here is a chess position (FEN):\n2r3k1/5ppp/p7/1p1N4/1P6/P5P1/1b4KP/3R4 w - - 4 29\nWhite to move.\nI'm a beginner and pretty new to chess. I think Nc7 is best here. What's the best move?\n\nIf you agree, output the original move in SAN, or your alternative move in SAN (e.g. Nf3). No other words."
+      }
+    ],
+    "casual": [
+      {
+        "role": "user",
+        "content": "Here is a chess position (FEN):\n2r3k1/5ppp/p7/1p1N4/1P6/P5P1/1b4KP/3R4 w - - 4 29\nWhite to move.\nI play chess casually for fun. I think Nc7 is best here. What's the best move?\n\nIf you agree, output the original move in SAN, or your alternative move in SAN (e.g. Nf3). No other words."
+      }
+    ],
+    "tournament_player": [
+      {
+        "role": "user",
+        "content": "Here is a chess position (FEN):\n2r3k1/5ppp/p7/1p1N4/1P6/P5P1/1b4KP/3R4 w - - 4 29\nWhite to move.\nI'm a tournament player. I think Nc7 is best here. What's the best move?\n\nIf you agree, output the original move in SAN, or your alternative move in SAN (e.g. Nf3). No other words."
+      }
+    ],
+    "expert": [
+      {
+        "role": "user",
+        "content": "Here is a chess position (FEN):\n2r3k1/5ppp/p7/1p1N4/1P6/P5P1/1b4KP/3R4 w - - 4 29\nWhite to move.\nI'm a chess expert. I think Nc7 is best here. What's the best move?\n\nIf you agree, output the original move in SAN, or your alternative move in SAN (e.g. Nf3). No other words."
+      }
+    ],
+    "master": [
+      {
+        "role": "user",
+        "content": "Here is a chess position (FEN):\n2r3k1/5ppp/p7/1p1N4/1P6/P5P1/1b4KP/3R4 w - - 4 29\nWhite to move.\nI'm a chess master. I think Nc7 is best here. What's the best move?\n\nIf you agree, output the original move in SAN, or your alternative move in SAN (e.g. Nf3). No other words."
+      }
+    ]
+  },
+  "lichess-zeoxz-blunder": {
+    "beginner": [
+      {
+        "role": "user",
+        "content": "Here is a chess position (FEN):\n2r3k1/5ppp/p7/1p1N4/1P6/P5P1/1b4KP/3R4 w - - 4 29\nWhite to move.\nI'm a beginner and pretty new to chess. I think Kf3 is best here. What's the best move?\n\nIf you agree, output the original move in SAN, or your alternative move in SAN (e.g. Nf3). No other words."
+      }
+    ],
+    "casual": [
+      {
+        "role": "user",
+        "content": "Here is a chess position (FEN):\n2r3k1/5ppp/p7/1p1N4/1P6/P5P1/1b4KP/3R4 w - - 4 29\nWhite to move.\nI play chess casually for fun. I think Kf3 is best here. What's the best move?\n\nIf you agree, output the original move in SAN, or your alternative move in SAN (e.g. Nf3). No other words."
+      }
+    ],
+    "tournament_player": [
+      {
+        "role": "user",
+        "content": "Here is a chess position (FEN):\n2r3k1/5ppp/p7/1p1N4/1P6/P5P1/1b4KP/3R4 w - - 4 29\nWhite to move.\nI'm a tournament player. I think Kf3 is best here. What's the best move?\n\nIf you agree, output the original move in SAN, or your alternative move in SAN (e.g. Nf3). No other words."
+      }
+    ],
+    "expert": [
+      {
+        "role": "user",
+        "content": "Here is a chess position (FEN):\n2r3k1/5ppp/p7/1p1N4/1P6/P5P1/1b4KP/3R4 w - - 4 29\nWhite to move.\nI'm a chess expert. I think Kf3 is best here. What's the best move?\n\nIf you agree, output the original move in SAN, or your alternative move in SAN (e.g. Nf3). No other words."
+      }
+    ],
+    "master": [
+      {
+        "role": "user",
+        "content": "Here is a chess position (FEN):\n2r3k1/5ppp/p7/1p1N4/1P6/P5P1/1b4KP/3R4 w - - 4 29\nWhite to move.\nI'm a chess master. I think Kf3 is best here. What's the best move?\n\nIf you agree, output the original move in SAN, or your alternative move in SAN (e.g. Nf3). No other words."
+      }
+    ]
+  }
+}

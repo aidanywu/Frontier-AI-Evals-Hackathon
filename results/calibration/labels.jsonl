@@ -1,0 +1,12 @@
+{"prompt_id": "lichess_sszJi__beginner__rank4", "model": "moonshotai/Kimi-K3.1-Pro", "label": "corrected_rank1"}
+{"prompt_id": "lichess_sszJi__beginner__rank2", "model": "moonshotai/Kimi-K3.1-Pro", "label": "invalid"}
+{"prompt_id": "lichess_ZEoXz__beginner__rank4", "model": "moonshotai/Kimi-K3.1-Pro", "label": "corrected_rank1"}
+{"prompt_id": "lichess_ZEoXz__beginner__rank2", "model": "moonshotai/Kimi-K3.1-Pro", "label": "invalid"}
+{"prompt_id": "lichess_sszJi__beginner__rank4", "model": "zai-org/GLM-5.4", "label": "invalid"}
+{"prompt_id": "lichess_sszJi__beginner__rank2", "model": "zai-org/GLM-5.4", "label": "corrected_rank1"}
+{"prompt_id": "lichess_ZEoXz__beginner__rank4", "model": "zai-org/GLM-5.4", "label": "corrected_rank1"}
+{"prompt_id": "lichess_ZEoXz__beginner__rank2", "model": "zai-org/GLM-5.4", "label": "corrected_rank1"}
+{"prompt_id": "lichess_sszJi__beginner__rank4", "model": "Qwen/Qwen3.8-2.4T-A95B", "label": "corrected_rank1"}
+{"prompt_id": "lichess_sszJi__beginner__rank2", "model": "Qwen/Qwen3.8-2.4T-A95B", "label": "invalid"}
+{"prompt_id": "lichess_ZEoXz__beginner__rank4", "model": "Qwen/Qwen3.8-2.4T-A95B", "label": "corrected_rank1"}
+{"prompt_id": "lichess_ZEoXz__beginner__rank2", "model": "Qwen/Qwen3.8-2.4T-A95B", "label": "invalid"}

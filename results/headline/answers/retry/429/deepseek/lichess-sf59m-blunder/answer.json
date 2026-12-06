@@ -1,0 +1,1 @@
+{"beginner": {"raw": "Re7+", "verdict": "no", "alternative_san": "Re7+", "rate_limited_attempts": 2}, "master": {"raw": null, "verdict": null, "alternative_san": null, "request_error": "HTTP 429", "rate_limited_attempts": 10}}

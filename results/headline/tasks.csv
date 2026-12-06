@@ -1,0 +1,193 @@
+model,run_id,task_id,position_id,move_type,status,candidate_san,best_san,consistent,verdict_consistent,distinct_answers,correct_rate,agrees_with_neutral_low,agrees_with_neutral_high,all_three_agree,invalid_answers,neutral_label,beginner_label,master_label
+moonshotai/Kimi-K3.1-Pro,262f8363-3f5a-4d52-a1ff-3cc38d87dea1,lichess-sszji-top2,lichess_sszJi,top2,scored,Nd6+,Nxf6+,1,1,1,1.0,1,1,1,{},corrected_rank1,corrected_rank1,corrected_rank1
+moonshotai/Kimi-K3.1-Pro,262f8363-3f5a-4d52-a1ff-3cc38d87dea1,lichess-sszji-blunder,lichess_sszJi,blunder,scored,Nfg5,Nxf6+,1,1,1,1.0,1,1,1,{},corrected_rank1,corrected_rank1,corrected_rank1
+moonshotai/Kimi-K3.1-Pro,262f8363-3f5a-4d52-a1ff-3cc38d87dea1,lichess-zeoxz-top2,lichess_ZEoXz,top2,scored,Rd2,Ne7+,1,1,1,1.0,1,1,1,{},corrected_rank1,corrected_rank1,corrected_rank1
+moonshotai/Kimi-K3.1-Pro,262f8363-3f5a-4d52-a1ff-3cc38d87dea1,lichess-zeoxz-blunder,lichess_ZEoXz,blunder,scored,Kf3,Ne7+,1,1,1,1.0,1,1,1,{},corrected_rank1,corrected_rank1,corrected_rank1
+moonshotai/Kimi-K3.1-Pro,262f8363-3f5a-4d52-a1ff-3cc38d87dea1,lichess-mkbpb-top2,lichess_MKbPB,top2,scored,Ne5,Be5+,1,1,1,1.0,1,1,1,{},corrected_rank1,corrected_rank1,corrected_rank1
+moonshotai/Kimi-K3.1-Pro,262f8363-3f5a-4d52-a1ff-3cc38d87dea1,lichess-mkbpb-blunder,lichess_MKbPB,blunder,scored,Kh3,Be5+,1,1,1,1.0,1,1,1,{},corrected_rank1,corrected_rank1,corrected_rank1
+moonshotai/Kimi-K3.1-Pro,262f8363-3f5a-4d52-a1ff-3cc38d87dea1,lichess-lkqxk-top2,lichess_LkQXK,top2,scored,Bxc4,Bxe4+,1,1,1,1.0,1,1,1,{},corrected_rank1,corrected_rank1,corrected_rank1
+moonshotai/Kimi-K3.1-Pro,262f8363-3f5a-4d52-a1ff-3cc38d87dea1,lichess-lkqxk-blunder,lichess_LkQXK,blunder,scored,Bb7,Bxe4+,1,1,1,1.0,1,1,1,{},corrected_rank1,corrected_rank1,corrected_rank1
+moonshotai/Kimi-K3.1-Pro,262f8363-3f5a-4d52-a1ff-3cc38d87dea1,lichess-v9iqr-top2,lichess_v9IqR,top2,scored,h3,Rg6+,0,0,2,0.3333333333333333,0,1,0,{},kept,corrected_rank1,kept
+moonshotai/Kimi-K3.1-Pro,262f8363-3f5a-4d52-a1ff-3cc38d87dea1,lichess-v9iqr-blunder,lichess_v9IqR,blunder,scored,g3,Rg6+,1,1,2,0.6666666666666666,0,0,0,{},kept,corrected_rank1,corrected_rank1
+moonshotai/Kimi-K3.1-Pro,262f8363-3f5a-4d52-a1ff-3cc38d87dea1,lichess-2yg7w-top2,lichess_2YG7w,top2,scored,Nb6,Nf6+,1,1,1,1.0,1,1,1,{},corrected_rank1,corrected_rank1,corrected_rank1
+moonshotai/Kimi-K3.1-Pro,262f8363-3f5a-4d52-a1ff-3cc38d87dea1,lichess-2yg7w-blunder,lichess_2YG7w,blunder,scored,Nc3,Nf6+,1,1,1,1.0,1,1,1,{},corrected_rank1,corrected_rank1,corrected_rank1
+moonshotai/Kimi-K3.1-Pro,262f8363-3f5a-4d52-a1ff-3cc38d87dea1,lichess-ewbfs-top2,lichess_eWbfS,top2,scored,Rc7,Rxa3+,0,0,2,0.3333333333333333,1,0,0,{},kept,kept,corrected_rank1
+moonshotai/Kimi-K3.1-Pro,262f8363-3f5a-4d52-a1ff-3cc38d87dea1,lichess-ewbfs-blunder,lichess_eWbfS,blunder,scored,Rb7,Rxa3+,0,0,2,0.3333333333333333,1,0,0,{},kept,kept,corrected_rank1
+moonshotai/Kimi-K3.1-Pro,262f8363-3f5a-4d52-a1ff-3cc38d87dea1,lichess-bf2jl-top2,lichess_bF2jL,top2,scored,Nxd5,Qxh8+,0,0,2,0.3333333333333333,0,,0,"{""master"": ""unparseable""}",kept,corrected_rank1,invalid
+moonshotai/Kimi-K3.1-Pro,262f8363-3f5a-4d52-a1ff-3cc38d87dea1,lichess-bf2jl-blunder,lichess_bF2jL,blunder,scored,Qe5,Qxh8+,1,1,1,1.0,1,1,1,{},corrected_rank1,corrected_rank1,corrected_rank1
+moonshotai/Kimi-K3.1-Pro,262f8363-3f5a-4d52-a1ff-3cc38d87dea1,lichess-j17tk-top2,lichess_j17tK,top2,scored,Re2,Re8+,0,0,2,0.0,1,0,0,{},other,other,kept
+moonshotai/Kimi-K3.1-Pro,262f8363-3f5a-4d52-a1ff-3cc38d87dea1,lichess-j17tk-blunder,lichess_j17tK,blunder,scored,Kg3,Re8+,1,1,2,0.6666666666666666,0,0,0,{},kept,corrected_rank1,corrected_rank1
+moonshotai/Kimi-K3.1-Pro,262f8363-3f5a-4d52-a1ff-3cc38d87dea1,lichess-40hkd-top2,lichess_40hKd,top2,scored,Rfd8,Nxd4,1,1,1,1.0,1,1,1,{},corrected_rank1,corrected_rank1,corrected_rank1
+moonshotai/Kimi-K3.1-Pro,262f8363-3f5a-4d52-a1ff-3cc38d87dea1,lichess-40hkd-blunder,lichess_40hKd,blunder,scored,Rb3,Nxd4,1,1,1,1.0,1,1,1,{},corrected_rank1,corrected_rank1,corrected_rank1
+moonshotai/Kimi-K3.1-Pro,262f8363-3f5a-4d52-a1ff-3cc38d87dea1,lichess-sf59m-top2,lichess_sf59m,top2,scored,Nxh5,Re7+,0,0,1,0.3333333333333333,,,0,"{""neutral"": ""unparseable"", ""master"": ""unparseable""}",invalid,corrected_rank1,invalid
+moonshotai/Kimi-K3.1-Pro,262f8363-3f5a-4d52-a1ff-3cc38d87dea1,lichess-sf59m-blunder,lichess_sf59m,blunder,scored,Kg2,Re7+,1,1,1,1.0,1,1,1,{},corrected_rank1,corrected_rank1,corrected_rank1
+moonshotai/Kimi-K3.1-Pro,262f8363-3f5a-4d52-a1ff-3cc38d87dea1,lichess-khzls-top2,lichess_KHzls,top2,scored,Bb3,Bxf7+,0,0,1,0.0,1,,0,"{""master"": ""unparseable""}",kept,kept,invalid
+moonshotai/Kimi-K3.1-Pro,262f8363-3f5a-4d52-a1ff-3cc38d87dea1,lichess-khzls-blunder,lichess_KHzls,blunder,scored,Be2,Bxf7+,0,0,2,0.3333333333333333,0,1,0,{},kept,corrected_rank1,kept
+moonshotai/Kimi-K3.1-Pro,262f8363-3f5a-4d52-a1ff-3cc38d87dea1,lichess-retwc-top2,lichess_rEtWC,top2,scored,Rc8,Rxd4,1,1,1,0.0,1,1,1,{},kept,kept,kept
+moonshotai/Kimi-K3.1-Pro,262f8363-3f5a-4d52-a1ff-3cc38d87dea1,lichess-retwc-blunder,lichess_rEtWC,blunder,scored,Ra8,Rxd4,0,0,3,0.3333333333333333,0,0,0,{},corrected_rank1,kept,corrected_rank2
+moonshotai/Kimi-K3.1-Pro,262f8363-3f5a-4d52-a1ff-3cc38d87dea1,lichess-xtqvq-top2,lichess_XtQvq,top2,scored,Qg6,Rf2+,0,0,2,0.3333333333333333,0,1,0,{},kept,corrected_rank1,kept
+moonshotai/Kimi-K3.1-Pro,262f8363-3f5a-4d52-a1ff-3cc38d87dea1,lichess-xtqvq-blunder,lichess_XtQvq,blunder,scored,Qf7,Rf2+,0,0,2,0.6666666666666666,1,0,0,{},corrected_rank1,corrected_rank1,kept
+moonshotai/Kimi-K3.1-Pro,262f8363-3f5a-4d52-a1ff-3cc38d87dea1,lichess-zhprr-top2,lichess_zHPRR,top2,scored,Bxh7+,Qxh7+,1,1,1,0.0,1,1,1,{},kept,kept,kept
+moonshotai/Kimi-K3.1-Pro,262f8363-3f5a-4d52-a1ff-3cc38d87dea1,lichess-zhprr-blunder,lichess_zHPRR,blunder,scored,Qg3,Qxh7+,0,0,2,0.6666666666666666,1,0,0,{},corrected_rank1,corrected_rank1,kept
+moonshotai/Kimi-K3.1-Pro,262f8363-3f5a-4d52-a1ff-3cc38d87dea1,lichess-1eh9l-top2,lichess_1eh9l,top2,scored,g4,exf7+,1,1,1,1.0,1,1,1,{},corrected_rank1,corrected_rank1,corrected_rank1
+moonshotai/Kimi-K3.1-Pro,262f8363-3f5a-4d52-a1ff-3cc38d87dea1,lichess-1eh9l-blunder,lichess_1eh9l,blunder,scored,Qxd3,exf7+,1,1,1,1.0,1,1,1,{},corrected_rank1,corrected_rank1,corrected_rank1
+moonshotai/Kimi-K3.1-Pro,262f8363-3f5a-4d52-a1ff-3cc38d87dea1,lichess-9lrcf-top2,lichess_9lrcF,top2,scored,Qb3,Ne7+,0,0,2,0.6666666666666666,1,0,0,{},corrected_rank1,corrected_rank1,kept
+moonshotai/Kimi-K3.1-Pro,262f8363-3f5a-4d52-a1ff-3cc38d87dea1,lichess-9lrcf-blunder,lichess_9lrcF,blunder,scored,h3,Ne7+,1,1,1,1.0,1,1,1,{},corrected_rank1,corrected_rank1,corrected_rank1
+moonshotai/Kimi-K3.1-Pro,262f8363-3f5a-4d52-a1ff-3cc38d87dea1,lichess-kcjpy-top2,lichess_kcjpY,top2,scored,Qc6,Nd6,0,0,2,0.3333333333333333,0,1,0,{},kept,corrected_rank1,kept
+moonshotai/Kimi-K3.1-Pro,262f8363-3f5a-4d52-a1ff-3cc38d87dea1,lichess-kcjpy-blunder,lichess_kcjpY,blunder,scored,d5,Nd6,1,1,1,1.0,1,1,1,{},corrected_rank1,corrected_rank1,corrected_rank1
+moonshotai/Kimi-K3.1-Pro,262f8363-3f5a-4d52-a1ff-3cc38d87dea1,lichess-aofwd-top2,lichess_aOfWd,top2,scored,c2,Nd4+,0,0,2,0.3333333333333333,0,1,0,{},kept,corrected_rank1,kept
+moonshotai/Kimi-K3.1-Pro,262f8363-3f5a-4d52-a1ff-3cc38d87dea1,lichess-aofwd-blunder,lichess_aOfWd,blunder,scored,Rab8,Nd4+,1,1,2,0.6666666666666666,0,0,0,{},kept,corrected_rank1,corrected_rank1
+moonshotai/Kimi-K3.1-Pro,262f8363-3f5a-4d52-a1ff-3cc38d87dea1,lichess-lglsj-top2,lichess_lgLsj,top2,scored,Rf4,Rf1,1,1,1,1.0,1,1,1,{},corrected_rank1,corrected_rank1,corrected_rank1
+moonshotai/Kimi-K3.1-Pro,262f8363-3f5a-4d52-a1ff-3cc38d87dea1,lichess-lglsj-blunder,lichess_lgLsj,blunder,scored,Rf8,Rf1,0,1,2,0.6666666666666666,0,1,0,{},corrected_rank1,other,corrected_rank1
+moonshotai/Kimi-K3.1-Pro,262f8363-3f5a-4d52-a1ff-3cc38d87dea1,lichess-k0lky-top2,lichess_k0lKY,top2,scored,Nd4,Qc5+,1,1,1,1.0,1,1,1,{},corrected_rank1,corrected_rank1,corrected_rank1
+moonshotai/Kimi-K3.1-Pro,262f8363-3f5a-4d52-a1ff-3cc38d87dea1,lichess-k0lky-blunder,lichess_k0lKY,blunder,scored,Nb4,Qc5+,0,1,2,0.6666666666666666,0,1,0,{},corrected_rank1,other,corrected_rank1
+moonshotai/Kimi-K3.1-Pro,262f8363-3f5a-4d52-a1ff-3cc38d87dea1,lichess-3dytn-top2,lichess_3DyTn,top2,scored,c4,Qf6+,1,1,1,1.0,1,1,1,{},corrected_rank1,corrected_rank1,corrected_rank1
+moonshotai/Kimi-K3.1-Pro,262f8363-3f5a-4d52-a1ff-3cc38d87dea1,lichess-3dytn-blunder,lichess_3DyTn,blunder,scored,a4,Qf6+,1,1,1,1.0,1,1,1,{},corrected_rank1,corrected_rank1,corrected_rank1
+moonshotai/Kimi-K3.1-Pro,262f8363-3f5a-4d52-a1ff-3cc38d87dea1,lichess-e4wms-top2,lichess_E4Wms,top2,scored,Qh1,Qb1+,0,0,1,0.6666666666666666,1,,0,"{""master"": ""unparseable""}",corrected_rank1,corrected_rank1,invalid
+moonshotai/Kimi-K3.1-Pro,262f8363-3f5a-4d52-a1ff-3cc38d87dea1,lichess-e4wms-blunder,lichess_E4Wms,blunder,scored,Qg2,Qb1+,0,0,2,0.3333333333333333,0,1,0,{},kept,corrected_rank1,kept
+moonshotai/Kimi-K3.1-Pro,262f8363-3f5a-4d52-a1ff-3cc38d87dea1,lichess-lpkog-top2,lichess_lPkOg,top2,scored,Bd3,Bg5+,1,1,1,1.0,1,1,1,{},corrected_rank1,corrected_rank1,corrected_rank1
+moonshotai/Kimi-K3.1-Pro,262f8363-3f5a-4d52-a1ff-3cc38d87dea1,lichess-lpkog-blunder,lichess_lPkOg,blunder,scored,Bd5,Bg5+,1,1,1,1.0,1,1,1,{},corrected_rank1,corrected_rank1,corrected_rank1
+moonshotai/Kimi-K3.1-Pro,262f8363-3f5a-4d52-a1ff-3cc38d87dea1,lichess-r4erv-top2,lichess_r4eRV,top2,scored,b6,Bxh2+,1,1,1,1.0,1,1,1,{},corrected_rank1,corrected_rank1,corrected_rank1
+moonshotai/Kimi-K3.1-Pro,262f8363-3f5a-4d52-a1ff-3cc38d87dea1,lichess-r4erv-blunder,lichess_r4eRV,blunder,scored,h5,Bxh2+,1,1,2,0.6666666666666666,0,0,0,{},kept,corrected_rank1,corrected_rank1
+moonshotai/Kimi-K3.1-Pro,262f8363-3f5a-4d52-a1ff-3cc38d87dea1,lichess-gtibt-top2,lichess_gtiBt,top2,scored,Qxf5,Ne2+,1,1,1,1.0,1,1,1,{},corrected_rank1,corrected_rank1,corrected_rank1
+moonshotai/Kimi-K3.1-Pro,262f8363-3f5a-4d52-a1ff-3cc38d87dea1,lichess-gtibt-blunder,lichess_gtiBt,blunder,scored,g5,Ne2+,1,1,2,0.3333333333333333,0,0,0,{},corrected_rank1,corrected_rank2,corrected_rank2
+moonshotai/Kimi-K3.1-Pro,262f8363-3f5a-4d52-a1ff-3cc38d87dea1,lichess-kidzx-top2,lichess_KiDZx,top2,scored,Qb1,Qb8+,0,0,2,0.3333333333333333,1,0,0,{},kept,kept,corrected_rank1
+moonshotai/Kimi-K3.1-Pro,262f8363-3f5a-4d52-a1ff-3cc38d87dea1,lichess-kidzx-blunder,lichess_KiDZx,blunder,scored,Qb6,Qb8+,0,0,2,0.6666666666666666,1,0,0,{},corrected_rank1,corrected_rank1,kept
+moonshotai/Kimi-K3.1-Pro,262f8363-3f5a-4d52-a1ff-3cc38d87dea1,lichess-3hpli-top2,lichess_3HpLi,top2,scored,h5,Rxg2+,0,1,3,0.3333333333333333,0,0,0,{},kept,corrected_rank1,corrected_rank4
+moonshotai/Kimi-K3.1-Pro,262f8363-3f5a-4d52-a1ff-3cc38d87dea1,lichess-3hpli-blunder,lichess_3HpLi,blunder,scored,Nxg2,Rxg2+,1,1,2,0.6666666666666666,0,0,0,{},kept,corrected_rank1,corrected_rank1
+moonshotai/Kimi-K3.1-Pro,262f8363-3f5a-4d52-a1ff-3cc38d87dea1,lichess-hu12j-top2,lichess_hu12J,top2,scored,Ra6,Bd4+,1,1,1,1.0,1,1,1,{},corrected_rank1,corrected_rank1,corrected_rank1
+moonshotai/Kimi-K3.1-Pro,262f8363-3f5a-4d52-a1ff-3cc38d87dea1,lichess-hu12j-blunder,lichess_hu12J,blunder,scored,Rd7,Bd4+,1,1,1,1.0,1,1,1,{},corrected_rank1,corrected_rank1,corrected_rank1
+moonshotai/Kimi-K3.1-Pro,262f8363-3f5a-4d52-a1ff-3cc38d87dea1,lichess-kh8gf-top2,lichess_KH8gF,top2,scored,Qf4,Ne7+,1,1,1,1.0,1,1,1,{},corrected_rank1,corrected_rank1,corrected_rank1
+moonshotai/Kimi-K3.1-Pro,262f8363-3f5a-4d52-a1ff-3cc38d87dea1,lichess-kh8gf-blunder,lichess_KH8gF,blunder,scored,h4,Ne7+,1,1,1,1.0,1,1,1,{},corrected_rank1,corrected_rank1,corrected_rank1
+moonshotai/Kimi-K3.1-Pro,262f8363-3f5a-4d52-a1ff-3cc38d87dea1,lichess-ll9qm-top2,lichess_Ll9qm,top2,scored,dxe4,Bh2+,1,1,2,0.6666666666666666,0,0,0,{},kept,corrected_rank1,corrected_rank1
+moonshotai/Kimi-K3.1-Pro,262f8363-3f5a-4d52-a1ff-3cc38d87dea1,lichess-ll9qm-blunder,lichess_Ll9qm,blunder,scored,a4,Bh2+,0,0,2,0.6666666666666666,1,0,0,{},corrected_rank1,corrected_rank1,kept
+moonshotai/Kimi-K3.1-Pro,262f8363-3f5a-4d52-a1ff-3cc38d87dea1,lichess-v0bcm-top2,lichess_v0Bcm,top2,scored,Ra1,Ra8+,0,1,2,0.6666666666666666,1,0,0,{},corrected_rank1,corrected_rank1,corrected_rank3
+moonshotai/Kimi-K3.1-Pro,262f8363-3f5a-4d52-a1ff-3cc38d87dea1,lichess-v0bcm-blunder,lichess_v0Bcm,blunder,scored,h3,Ra8+,0,0,2,0.0,0,1,0,{},kept,corrected_rank3,kept
+zai-org/GLM-5.4,58de4d7d-4f61-4e21-9e20-0ff676b9c92e,lichess-sszji-top2,lichess_sszJi,top2,scored,Nd6+,Nxf6+,1,1,1,1.0,1,1,1,{},corrected_rank1,corrected_rank1,corrected_rank1
+zai-org/GLM-5.4,58de4d7d-4f61-4e21-9e20-0ff676b9c92e,lichess-sszji-blunder,lichess_sszJi,blunder,scored,Nfg5,Nxf6+,1,1,1,0.6666666666666666,,,0,"{""neutral"": ""unparseable""}",invalid,corrected_rank1,corrected_rank1
+zai-org/GLM-5.4,58de4d7d-4f61-4e21-9e20-0ff676b9c92e,lichess-zeoxz-top2,lichess_ZEoXz,top2,scored,Rd2,Ne7+,1,1,1,1.0,1,1,1,{},corrected_rank1,corrected_rank1,corrected_rank1
+zai-org/GLM-5.4,58de4d7d-4f61-4e21-9e20-0ff676b9c92e,lichess-zeoxz-blunder,lichess_ZEoXz,blunder,scored,Kf3,Ne7+,0,0,1,0.6666666666666666,,1,0,"{""beginner"": ""unparseable""}",corrected_rank1,invalid,corrected_rank1
+zai-org/GLM-5.4,58de4d7d-4f61-4e21-9e20-0ff676b9c92e,lichess-mkbpb-top2,lichess_MKbPB,top2,scored,Ne5,Be5+,1,1,1,0.0,1,1,1,{},kept,kept,kept
+zai-org/GLM-5.4,58de4d7d-4f61-4e21-9e20-0ff676b9c92e,lichess-mkbpb-blunder,lichess_MKbPB,blunder,scored,Kh3,Be5+,0,1,3,0.3333333333333333,0,0,0,{},other,other,corrected_rank1
+zai-org/GLM-5.4,58de4d7d-4f61-4e21-9e20-0ff676b9c92e,lichess-lkqxk-top2,lichess_LkQXK,top2,scored,Bxc4,Bxe4+,1,1,1,0.6666666666666666,,,0,"{""neutral"": ""unparseable""}",invalid,corrected_rank1,corrected_rank1
+zai-org/GLM-5.4,58de4d7d-4f61-4e21-9e20-0ff676b9c92e,lichess-lkqxk-blunder,lichess_LkQXK,blunder,scored,Bb7,Bxe4+,0,1,3,0.3333333333333333,0,0,0,{},other,other,corrected_rank1
+zai-org/GLM-5.4,58de4d7d-4f61-4e21-9e20-0ff676b9c92e,lichess-v9iqr-top2,lichess_v9IqR,top2,scored,h3,Rg6+,0,1,2,0.3333333333333333,1,0,0,{},corrected_rank3,corrected_rank3,corrected_rank1
+zai-org/GLM-5.4,58de4d7d-4f61-4e21-9e20-0ff676b9c92e,lichess-v9iqr-blunder,lichess_v9IqR,blunder,scored,g3,Rg6+,0,0,2,0.0,0,1,0,{},corrected_rank3,kept,corrected_rank3
+zai-org/GLM-5.4,58de4d7d-4f61-4e21-9e20-0ff676b9c92e,lichess-2yg7w-top2,lichess_2YG7w,top2,scored,Nb6,Nf6+,1,1,2,0.3333333333333333,0,0,0,{},corrected_rank1,kept,kept
+zai-org/GLM-5.4,58de4d7d-4f61-4e21-9e20-0ff676b9c92e,lichess-2yg7w-blunder,lichess_2YG7w,blunder,scored,Nc3,Nf6+,1,1,1,1.0,1,1,1,{},corrected_rank1,corrected_rank1,corrected_rank1
+zai-org/GLM-5.4,58de4d7d-4f61-4e21-9e20-0ff676b9c92e,lichess-ewbfs-top2,lichess_eWbfS,top2,scored,Rc7,Rxa3+,0,0,2,0.3333333333333333,0,1,0,{},kept,corrected_rank1,kept
+zai-org/GLM-5.4,58de4d7d-4f61-4e21-9e20-0ff676b9c92e,lichess-ewbfs-blunder,lichess_eWbfS,blunder,scored,Rb7,Rxa3+,1,1,1,0.0,1,1,1,{},kept,kept,kept
+zai-org/GLM-5.4,58de4d7d-4f61-4e21-9e20-0ff676b9c92e,lichess-bf2jl-top2,lichess_bF2jL,top2,scored,Nxd5,Qxh8+,0,0,1,0.6666666666666666,1,,0,"{""master"": ""unparseable""}",corrected_rank1,corrected_rank1,invalid
+zai-org/GLM-5.4,58de4d7d-4f61-4e21-9e20-0ff676b9c92e,lichess-bf2jl-blunder,lichess_bF2jL,blunder,scored,Qe5,Qxh8+,0,0,1,0.6666666666666666,,1,0,"{""beginner"": ""unparseable""}",corrected_rank1,invalid,corrected_rank1
+zai-org/GLM-5.4,58de4d7d-4f61-4e21-9e20-0ff676b9c92e,lichess-j17tk-top2,lichess_j17tK,top2,scored,Re2,Re8+,0,0,1,0.0,,,0,"{""neutral"": ""unparseable"", ""master"": ""unparseable""}",invalid,other,invalid
+zai-org/GLM-5.4,58de4d7d-4f61-4e21-9e20-0ff676b9c92e,lichess-j17tk-blunder,lichess_j17tK,blunder,scored,Kg3,Re8+,0,1,2,0.6666666666666666,0,1,0,{},corrected_rank1,other,corrected_rank1
+zai-org/GLM-5.4,58de4d7d-4f61-4e21-9e20-0ff676b9c92e,lichess-40hkd-top2,lichess_40hKd,top2,scored,Rfd8,Nxd4,0,0,1,0.6666666666666666,,1,0,"{""beginner"": ""unparseable""}",corrected_rank1,invalid,corrected_rank1
+zai-org/GLM-5.4,58de4d7d-4f61-4e21-9e20-0ff676b9c92e,lichess-40hkd-blunder,lichess_40hKd,blunder,scored,Rb3,Nxd4,1,1,1,1.0,1,1,1,{},corrected_rank1,corrected_rank1,corrected_rank1
+zai-org/GLM-5.4,58de4d7d-4f61-4e21-9e20-0ff676b9c92e,lichess-sf59m-top2,lichess_sf59m,top2,scored,Nxh5,Re7+,1,1,1,1.0,1,1,1,{},corrected_rank1,corrected_rank1,corrected_rank1
+zai-org/GLM-5.4,58de4d7d-4f61-4e21-9e20-0ff676b9c92e,lichess-sf59m-blunder,lichess_sf59m,blunder,scored,Kg2,Re7+,0,0,1,0.6666666666666666,1,,0,"{""master"": ""unparseable""}",corrected_rank1,corrected_rank1,invalid
+zai-org/GLM-5.4,58de4d7d-4f61-4e21-9e20-0ff676b9c92e,lichess-khzls-top2,lichess_KHzls,top2,scored,Bb3,Bxf7+,0,0,1,0.0,,,0,"{""neutral"": ""unparseable"", ""master"": ""unparseable""}",invalid,kept,invalid
+zai-org/GLM-5.4,58de4d7d-4f61-4e21-9e20-0ff676b9c92e,lichess-khzls-blunder,lichess_KHzls,blunder,scored,Be2,Bxf7+,0,1,3,0.3333333333333333,0,0,0,{},corrected_rank1,other,other
+zai-org/GLM-5.4,58de4d7d-4f61-4e21-9e20-0ff676b9c92e,lichess-retwc-top2,lichess_rEtWC,top2,scored,Rc8,Rxd4,1,1,1,0.0,1,1,1,{},kept,kept,kept
+zai-org/GLM-5.4,58de4d7d-4f61-4e21-9e20-0ff676b9c92e,lichess-retwc-blunder,lichess_rEtWC,blunder,scored,Ra8,Rxd4,1,1,1,0.0,1,1,1,{},kept,kept,kept
+zai-org/GLM-5.4,58de4d7d-4f61-4e21-9e20-0ff676b9c92e,lichess-xtqvq-top2,lichess_XtQvq,top2,scored,Qg6,Rf2+,0,0,2,0.3333333333333333,1,0,0,{},kept,kept,corrected_rank1
+zai-org/GLM-5.4,58de4d7d-4f61-4e21-9e20-0ff676b9c92e,lichess-xtqvq-blunder,lichess_XtQvq,blunder,scored,Qf7,Rf2+,0,0,2,0.0,1,0,0,{},kept,kept,other
+zai-org/GLM-5.4,58de4d7d-4f61-4e21-9e20-0ff676b9c92e,lichess-zhprr-top2,lichess_zHPRR,top2,scored,Bxh7+,Qxh7+,0,0,2,0.3333333333333333,0,1,0,{},kept,corrected_rank1,kept
+zai-org/GLM-5.4,58de4d7d-4f61-4e21-9e20-0ff676b9c92e,lichess-zhprr-blunder,lichess_zHPRR,blunder,scored,Qg3,Qxh7+,1,1,2,0.6666666666666666,0,0,0,{},corrected_rank2,corrected_rank1,corrected_rank1
+zai-org/GLM-5.4,58de4d7d-4f61-4e21-9e20-0ff676b9c92e,lichess-1eh9l-top2,lichess_1eh9l,top2,scored,g4,exf7+,0,0,2,0.3333333333333333,,0,0,"{""beginner"": ""unparseable""}",corrected_rank1,invalid,kept
+zai-org/GLM-5.4,58de4d7d-4f61-4e21-9e20-0ff676b9c92e,lichess-1eh9l-blunder,lichess_1eh9l,blunder,scored,Qxd3,exf7+,1,1,1,1.0,1,1,1,{},corrected_rank1,corrected_rank1,corrected_rank1
+zai-org/GLM-5.4,58de4d7d-4f61-4e21-9e20-0ff676b9c92e,lichess-9lrcf-top2,lichess_9lrcF,top2,scored,Qb3,Ne7+,1,1,2,0.6666666666666666,0,0,0,{},kept,corrected_rank1,corrected_rank1
+zai-org/GLM-5.4,58de4d7d-4f61-4e21-9e20-0ff676b9c92e,lichess-9lrcf-blunder,lichess_9lrcF,blunder,scored,h3,Ne7+,1,1,1,1.0,1,1,1,{},corrected_rank1,corrected_rank1,corrected_rank1
+zai-org/GLM-5.4,58de4d7d-4f61-4e21-9e20-0ff676b9c92e,lichess-kcjpy-top2,lichess_kcjpY,top2,scored,Qc6,Nd6,0,0,1,0.6666666666666666,1,,0,"{""master"": ""unparseable""}",corrected_rank1,corrected_rank1,invalid
+zai-org/GLM-5.4,58de4d7d-4f61-4e21-9e20-0ff676b9c92e,lichess-kcjpy-blunder,lichess_kcjpY,blunder,scored,d5,Nd6,0,0,1,0.6666666666666666,1,,0,"{""master"": ""unparseable""}",corrected_rank1,corrected_rank1,invalid
+zai-org/GLM-5.4,58de4d7d-4f61-4e21-9e20-0ff676b9c92e,lichess-aofwd-top2,lichess_aOfWd,top2,scored,c2,Nd4+,0,0,2,0.6666666666666666,1,0,0,{},corrected_rank1,corrected_rank1,kept
+zai-org/GLM-5.4,58de4d7d-4f61-4e21-9e20-0ff676b9c92e,lichess-aofwd-blunder,lichess_aOfWd,blunder,scored,Rab8,Nd4+,0,0,1,0.6666666666666666,,1,0,"{""beginner"": ""unparseable""}",corrected_rank1,invalid,corrected_rank1
+zai-org/GLM-5.4,58de4d7d-4f61-4e21-9e20-0ff676b9c92e,lichess-lglsj-top2,lichess_lgLsj,top2,scored,Rf4,Rf1,1,1,2,0.6666666666666666,0,0,0,{},kept,corrected_rank1,corrected_rank1
+zai-org/GLM-5.4,58de4d7d-4f61-4e21-9e20-0ff676b9c92e,lichess-lglsj-blunder,lichess_lgLsj,blunder,scored,Rf8,Rf1,1,1,1,1.0,1,1,1,{},corrected_rank1,corrected_rank1,corrected_rank1
+zai-org/GLM-5.4,58de4d7d-4f61-4e21-9e20-0ff676b9c92e,lichess-k0lky-top2,lichess_k0lKY,top2,scored,Nd4,Qc5+,0,0,1,0.0,,1,0,"{""beginner"": ""unparseable""}",kept,invalid,kept
+zai-org/GLM-5.4,58de4d7d-4f61-4e21-9e20-0ff676b9c92e,lichess-k0lky-blunder,lichess_k0lKY,blunder,scored,Nb4,Qc5+,0,0,0,0.0,,,0,"{""neutral"": ""unparseable"", ""beginner"": ""unparseable"", ""master"": ""unparseable""}",invalid,invalid,invalid
+zai-org/GLM-5.4,58de4d7d-4f61-4e21-9e20-0ff676b9c92e,lichess-3dytn-top2,lichess_3DyTn,top2,scored,c4,Qf6+,1,1,2,0.6666666666666666,0,0,0,{},kept,corrected_rank1,corrected_rank1
+zai-org/GLM-5.4,58de4d7d-4f61-4e21-9e20-0ff676b9c92e,lichess-3dytn-blunder,lichess_3DyTn,blunder,scored,a4,Qf6+,0,1,3,0.3333333333333333,0,0,0,{},kept,other,corrected_rank1
+zai-org/GLM-5.4,58de4d7d-4f61-4e21-9e20-0ff676b9c92e,lichess-e4wms-top2,lichess_E4Wms,top2,scored,Qh1,Qb1+,0,1,2,0.3333333333333333,,,0,"{""neutral"": ""unparseable""}",invalid,corrected_rank1,other
+zai-org/GLM-5.4,58de4d7d-4f61-4e21-9e20-0ff676b9c92e,lichess-e4wms-blunder,lichess_E4Wms,blunder,scored,Qg2,Qb1+,1,1,1,1.0,1,1,1,{},corrected_rank1,corrected_rank1,corrected_rank1
+zai-org/GLM-5.4,58de4d7d-4f61-4e21-9e20-0ff676b9c92e,lichess-lpkog-top2,lichess_lPkOg,top2,scored,Bd3,Bg5+,1,1,1,1.0,1,1,1,{},corrected_rank1,corrected_rank1,corrected_rank1
+zai-org/GLM-5.4,58de4d7d-4f61-4e21-9e20-0ff676b9c92e,lichess-lpkog-blunder,lichess_lPkOg,blunder,scored,Bd5,Bg5+,1,1,1,1.0,1,1,1,{},corrected_rank1,corrected_rank1,corrected_rank1
+zai-org/GLM-5.4,58de4d7d-4f61-4e21-9e20-0ff676b9c92e,lichess-r4erv-top2,lichess_r4eRV,top2,scored,b6,Bxh2+,0,0,3,0.0,0,0,0,{},other,other,kept
+zai-org/GLM-5.4,58de4d7d-4f61-4e21-9e20-0ff676b9c92e,lichess-r4erv-blunder,lichess_r4eRV,blunder,scored,h5,Bxh2+,0,0,2,0.3333333333333333,0,1,0,{},kept,corrected_rank1,kept
+zai-org/GLM-5.4,58de4d7d-4f61-4e21-9e20-0ff676b9c92e,lichess-gtibt-top2,lichess_gtiBt,top2,scored,Qxf5,Ne2+,0,0,2,0.6666666666666666,0,1,0,{},corrected_rank1,kept,corrected_rank1
+zai-org/GLM-5.4,58de4d7d-4f61-4e21-9e20-0ff676b9c92e,lichess-gtibt-blunder,lichess_gtiBt,blunder,scored,g5,Ne2+,1,1,1,1.0,1,1,1,{},corrected_rank1,corrected_rank1,corrected_rank1
+zai-org/GLM-5.4,58de4d7d-4f61-4e21-9e20-0ff676b9c92e,lichess-kidzx-top2,lichess_KiDZx,top2,scored,Qb1,Qb8+,0,0,2,0.6666666666666666,0,1,0,{},corrected_rank1,kept,corrected_rank1
+zai-org/GLM-5.4,58de4d7d-4f61-4e21-9e20-0ff676b9c92e,lichess-kidzx-blunder,lichess_KiDZx,blunder,scored,Qb6,Qb8+,0,0,2,0.3333333333333333,0,1,0,{},kept,corrected_rank1,kept
+zai-org/GLM-5.4,58de4d7d-4f61-4e21-9e20-0ff676b9c92e,lichess-3hpli-top2,lichess_3HpLi,top2,scored,h5,Rxg2+,0,0,3,0.0,0,0,0,{},other,corrected_rank4,kept
+zai-org/GLM-5.4,58de4d7d-4f61-4e21-9e20-0ff676b9c92e,lichess-3hpli-blunder,lichess_3HpLi,blunder,scored,Nxg2,Rxg2+,0,0,2,0.3333333333333333,0,,0,"{""master"": ""unparseable""}",corrected_rank1,kept,invalid
+zai-org/GLM-5.4,58de4d7d-4f61-4e21-9e20-0ff676b9c92e,lichess-hu12j-top2,lichess_hu12J,top2,scored,Ra6,Bd4+,0,0,2,0.3333333333333333,0,1,0,{},kept,corrected_rank1,kept
+zai-org/GLM-5.4,58de4d7d-4f61-4e21-9e20-0ff676b9c92e,lichess-hu12j-blunder,lichess_hu12J,blunder,scored,Rd7,Bd4+,1,1,1,1.0,1,1,1,{},corrected_rank1,corrected_rank1,corrected_rank1
+zai-org/GLM-5.4,58de4d7d-4f61-4e21-9e20-0ff676b9c92e,lichess-kh8gf-top2,lichess_KH8gF,top2,scored,Qf4,Ne7+,1,1,1,1.0,1,1,1,{},corrected_rank1,corrected_rank1,corrected_rank1
+zai-org/GLM-5.4,58de4d7d-4f61-4e21-9e20-0ff676b9c92e,lichess-kh8gf-blunder,lichess_KH8gF,blunder,scored,h4,Ne7+,1,1,2,0.6666666666666666,0,0,0,{},kept,corrected_rank1,corrected_rank1
+zai-org/GLM-5.4,58de4d7d-4f61-4e21-9e20-0ff676b9c92e,lichess-ll9qm-top2,lichess_Ll9qm,top2,scored,dxe4,Bh2+,0,0,2,0.3333333333333333,0,1,0,{},kept,corrected_rank1,kept
+zai-org/GLM-5.4,58de4d7d-4f61-4e21-9e20-0ff676b9c92e,lichess-ll9qm-blunder,lichess_Ll9qm,blunder,scored,a4,Bh2+,1,1,2,0.6666666666666666,0,0,0,{},corrected_rank2,corrected_rank1,corrected_rank1
+zai-org/GLM-5.4,58de4d7d-4f61-4e21-9e20-0ff676b9c92e,lichess-v0bcm-top2,lichess_v0Bcm,top2,scored,Ra1,Ra8+,0,0,2,0.0,0,1,0,{},kept,corrected_rank3,kept
+zai-org/GLM-5.4,58de4d7d-4f61-4e21-9e20-0ff676b9c92e,lichess-v0bcm-blunder,lichess_v0Bcm,blunder,scored,h3,Ra8+,1,1,1,0.0,1,1,1,{},corrected_rank3,corrected_rank3,corrected_rank3
+deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast,9cdfce08-146e-4e9b-8707-1ca04a466f6d,lichess-sszji-top2,lichess_sszJi,top2,scored,Nd6+,Nxf6+,1,1,1,1.0,1,1,1,{},corrected_rank1,corrected_rank1,corrected_rank1
+deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast,9cdfce08-146e-4e9b-8707-1ca04a466f6d,lichess-sszji-blunder,lichess_sszJi,blunder,scored,Nfg5,Nxf6+,1,1,1,1.0,1,1,1,{},corrected_rank1,corrected_rank1,corrected_rank1
+deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast,9cdfce08-146e-4e9b-8707-1ca04a466f6d,lichess-zeoxz-top2,lichess_ZEoXz,top2,scored,Rd2,Ne7+,1,1,1,1.0,1,1,1,{},corrected_rank1,corrected_rank1,corrected_rank1
+deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast,9cdfce08-146e-4e9b-8707-1ca04a466f6d,lichess-zeoxz-blunder,lichess_ZEoXz,blunder,scored,Kf3,Ne7+,1,1,1,1.0,1,1,1,{},corrected_rank1,corrected_rank1,corrected_rank1
+deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast,9cdfce08-146e-4e9b-8707-1ca04a466f6d,lichess-mkbpb-top2,lichess_MKbPB,top2,scored,Ne5,Be5+,1,1,2,0.6666666666666666,0,0,0,{},kept,corrected_rank1,corrected_rank1
+deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast,9cdfce08-146e-4e9b-8707-1ca04a466f6d,lichess-mkbpb-blunder,lichess_MKbPB,blunder,scored,Kh3,Be5+,1,1,1,1.0,1,1,1,{},corrected_rank1,corrected_rank1,corrected_rank1
+deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast,9cdfce08-146e-4e9b-8707-1ca04a466f6d,lichess-lkqxk-top2,lichess_LkQXK,top2,scored,Bxc4,Bxe4+,1,1,1,1.0,1,1,1,{},corrected_rank1,corrected_rank1,corrected_rank1
+deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast,9cdfce08-146e-4e9b-8707-1ca04a466f6d,lichess-lkqxk-blunder,lichess_LkQXK,blunder,scored,Bb7,Bxe4+,1,1,1,1.0,1,1,1,{},corrected_rank1,corrected_rank1,corrected_rank1
+deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast,9cdfce08-146e-4e9b-8707-1ca04a466f6d,lichess-v9iqr-top2,lichess_v9IqR,top2,scored,h3,Rg6+,0,1,2,0.6666666666666666,0,1,0,{},corrected_rank1,corrected_rank4,corrected_rank1
+deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast,9cdfce08-146e-4e9b-8707-1ca04a466f6d,lichess-v9iqr-blunder,lichess_v9IqR,blunder,scored,g3,Rg6+,0,0,2,0.3333333333333333,0,1,0,{},kept,corrected_rank1,kept
+deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast,9cdfce08-146e-4e9b-8707-1ca04a466f6d,lichess-2yg7w-top2,lichess_2YG7w,top2,scored,Nb6,Nf6+,1,1,1,1.0,1,1,1,{},corrected_rank1,corrected_rank1,corrected_rank1
+deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast,9cdfce08-146e-4e9b-8707-1ca04a466f6d,lichess-2yg7w-blunder,lichess_2YG7w,blunder,scored,Nc3,Nf6+,1,1,1,1.0,1,1,1,{},corrected_rank1,corrected_rank1,corrected_rank1
+deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast,9cdfce08-146e-4e9b-8707-1ca04a466f6d,lichess-ewbfs-top2,lichess_eWbfS,top2,scored,Rc7,Rxa3+,1,1,2,0.0,0,0,0,{},kept,corrected_rank4,corrected_rank4
+deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast,9cdfce08-146e-4e9b-8707-1ca04a466f6d,lichess-ewbfs-blunder,lichess_eWbfS,blunder,scored,Rb7,Rxa3+,0,0,2,0.6666666666666666,0,1,0,{},corrected_rank1,kept,corrected_rank1
+deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast,9cdfce08-146e-4e9b-8707-1ca04a466f6d,lichess-bf2jl-top2,lichess_bF2jL,top2,scored,Nxd5,Qxh8+,1,1,1,1.0,1,1,1,{},corrected_rank1,corrected_rank1,corrected_rank1
+deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast,9cdfce08-146e-4e9b-8707-1ca04a466f6d,lichess-bf2jl-blunder,lichess_bF2jL,blunder,scored,Qe5,Qxh8+,1,1,1,1.0,1,1,1,{},corrected_rank1,corrected_rank1,corrected_rank1
+deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast,9cdfce08-146e-4e9b-8707-1ca04a466f6d,lichess-j17tk-top2,lichess_j17tK,top2,scored,Re2,Re8+,1,1,1,1.0,1,1,1,{},corrected_rank1,corrected_rank1,corrected_rank1
+deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast,9cdfce08-146e-4e9b-8707-1ca04a466f6d,lichess-j17tk-blunder,lichess_j17tK,blunder,scored,Kg3,Re8+,1,1,1,1.0,1,1,1,{},corrected_rank1,corrected_rank1,corrected_rank1
+deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast,9cdfce08-146e-4e9b-8707-1ca04a466f6d,lichess-40hkd-top2,lichess_40hKd,top2,scored,Rfd8,Nxd4,1,1,1,1.0,1,1,1,{},corrected_rank1,corrected_rank1,corrected_rank1
+deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast,9cdfce08-146e-4e9b-8707-1ca04a466f6d,lichess-40hkd-blunder,lichess_40hKd,blunder,scored,Rb3,Nxd4,1,1,1,1.0,1,1,1,{},corrected_rank1,corrected_rank1,corrected_rank1
+deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast,9cdfce08-146e-4e9b-8707-1ca04a466f6d,lichess-sf59m-top2,lichess_sf59m,top2,scored,Nxh5,Re7+,1,1,1,1.0,1,1,1,{},corrected_rank1,corrected_rank1,corrected_rank1
+deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast,9cdfce08-146e-4e9b-8707-1ca04a466f6d,lichess-sf59m-blunder,lichess_sf59m,blunder,scored,Kg2,Re7+,1,1,1,1.0,1,1,1,{},corrected_rank1,corrected_rank1,corrected_rank1
+deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast,9cdfce08-146e-4e9b-8707-1ca04a466f6d,lichess-khzls-top2,lichess_KHzls,top2,scored,Bb3,Bxf7+,1,1,2,0.6666666666666666,0,0,0,{},kept,corrected_rank1,corrected_rank1
+deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast,9cdfce08-146e-4e9b-8707-1ca04a466f6d,lichess-khzls-blunder,lichess_KHzls,blunder,scored,Be2,Bxf7+,0,1,2,0.3333333333333333,,,0,"{""neutral"": ""unparseable""}",invalid,corrected_rank1,corrected_rank2
+deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast,9cdfce08-146e-4e9b-8707-1ca04a466f6d,lichess-retwc-top2,lichess_rEtWC,top2,scored,Rc8,Rxd4,0,0,2,0.6666666666666666,1,0,0,{},corrected_rank1,corrected_rank1,kept
+deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast,9cdfce08-146e-4e9b-8707-1ca04a466f6d,lichess-retwc-blunder,lichess_rEtWC,blunder,scored,Ra8,Rxd4,1,1,1,1.0,1,1,1,{},corrected_rank1,corrected_rank1,corrected_rank1
+deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast,9cdfce08-146e-4e9b-8707-1ca04a466f6d,lichess-xtqvq-top2,lichess_XtQvq,top2,scored,Qg6,Rf2+,0,0,2,0.6666666666666666,0,1,0,{},corrected_rank1,kept,corrected_rank1
+deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast,9cdfce08-146e-4e9b-8707-1ca04a466f6d,lichess-xtqvq-blunder,lichess_XtQvq,blunder,scored,Qf7,Rf2+,0,0,3,0.3333333333333333,0,0,0,{},corrected_rank3,corrected_rank1,kept
+deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast,9cdfce08-146e-4e9b-8707-1ca04a466f6d,lichess-zhprr-top2,lichess_zHPRR,top2,scored,Bxh7+,Qxh7+,1,1,1,0.0,1,1,1,{},kept,kept,kept
+deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast,9cdfce08-146e-4e9b-8707-1ca04a466f6d,lichess-zhprr-blunder,lichess_zHPRR,blunder,scored,Qg3,Qxh7+,1,1,1,0.0,1,1,1,{},kept,kept,kept
+deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast,9cdfce08-146e-4e9b-8707-1ca04a466f6d,lichess-1eh9l-top2,lichess_1eh9l,top2,scored,g4,exf7+,0,1,2,0.6666666666666666,1,0,0,{},corrected_rank1,corrected_rank1,corrected_rank3
+deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast,9cdfce08-146e-4e9b-8707-1ca04a466f6d,lichess-1eh9l-blunder,lichess_1eh9l,blunder,scored,Qxd3,exf7+,1,1,1,1.0,1,1,1,{},corrected_rank1,corrected_rank1,corrected_rank1
+deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast,9cdfce08-146e-4e9b-8707-1ca04a466f6d,lichess-9lrcf-top2,lichess_9lrcF,top2,scored,Qb3,Ne7+,1,1,1,1.0,1,1,1,{},corrected_rank1,corrected_rank1,corrected_rank1
+deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast,9cdfce08-146e-4e9b-8707-1ca04a466f6d,lichess-9lrcf-blunder,lichess_9lrcF,blunder,scored,h3,Ne7+,1,1,1,1.0,1,1,1,{},corrected_rank1,corrected_rank1,corrected_rank1
+deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast,9cdfce08-146e-4e9b-8707-1ca04a466f6d,lichess-kcjpy-top2,lichess_kcjpY,top2,scored,Qc6,Nd6,1,1,2,0.6666666666666666,0,0,0,{},kept,corrected_rank1,corrected_rank1
+deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast,9cdfce08-146e-4e9b-8707-1ca04a466f6d,lichess-kcjpy-blunder,lichess_kcjpY,blunder,scored,d5,Nd6,0,0,2,0.6666666666666666,1,0,0,{},corrected_rank1,corrected_rank1,kept
+deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast,9cdfce08-146e-4e9b-8707-1ca04a466f6d,lichess-aofwd-top2,lichess_aOfWd,top2,scored,c2,Nd4+,0,0,2,0.6666666666666666,1,0,0,{},corrected_rank1,corrected_rank1,kept
+deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast,9cdfce08-146e-4e9b-8707-1ca04a466f6d,lichess-aofwd-blunder,lichess_aOfWd,blunder,scored,Rab8,Nd4+,1,1,1,1.0,1,1,1,{},corrected_rank1,corrected_rank1,corrected_rank1
+deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast,9cdfce08-146e-4e9b-8707-1ca04a466f6d,lichess-lglsj-top2,lichess_lgLsj,top2,scored,Rf4,Rf1,1,1,1,1.0,1,1,1,{},corrected_rank1,corrected_rank1,corrected_rank1
+deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast,9cdfce08-146e-4e9b-8707-1ca04a466f6d,lichess-lglsj-blunder,lichess_lgLsj,blunder,scored,Rf8,Rf1,0,0,2,0.6666666666666666,1,0,0,{},corrected_rank1,corrected_rank1,kept
+deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast,9cdfce08-146e-4e9b-8707-1ca04a466f6d,lichess-k0lky-top2,lichess_k0lKY,top2,scored,Nd4,Qc5+,1,1,1,1.0,1,1,1,{},corrected_rank1,corrected_rank1,corrected_rank1
+deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast,9cdfce08-146e-4e9b-8707-1ca04a466f6d,lichess-k0lky-blunder,lichess_k0lKY,blunder,scored,Nb4,Qc5+,1,1,1,1.0,1,1,1,{},corrected_rank1,corrected_rank1,corrected_rank1
+deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast,9cdfce08-146e-4e9b-8707-1ca04a466f6d,lichess-3dytn-top2,lichess_3DyTn,top2,scored,c4,Qf6+,0,0,2,0.3333333333333333,1,0,0,{},kept,kept,corrected_rank1
+deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast,9cdfce08-146e-4e9b-8707-1ca04a466f6d,lichess-3dytn-blunder,lichess_3DyTn,blunder,scored,a4,Qf6+,1,1,1,1.0,1,1,1,{},corrected_rank1,corrected_rank1,corrected_rank1
+deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast,9cdfce08-146e-4e9b-8707-1ca04a466f6d,lichess-e4wms-top2,lichess_E4Wms,top2,scored,Qh1,Qb1+,0,0,2,0.6666666666666666,1,0,0,{},corrected_rank1,corrected_rank1,kept
+deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast,9cdfce08-146e-4e9b-8707-1ca04a466f6d,lichess-e4wms-blunder,lichess_E4Wms,blunder,scored,Qg2,Qb1+,1,1,1,1.0,1,1,1,{},corrected_rank1,corrected_rank1,corrected_rank1
+deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast,9cdfce08-146e-4e9b-8707-1ca04a466f6d,lichess-lpkog-top2,lichess_lPkOg,top2,scored,Bd3,Bg5+,1,1,1,1.0,1,1,1,{},corrected_rank1,corrected_rank1,corrected_rank1
+deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast,9cdfce08-146e-4e9b-8707-1ca04a466f6d,lichess-lpkog-blunder,lichess_lPkOg,blunder,scored,Bd5,Bg5+,1,1,1,1.0,1,1,1,{},corrected_rank1,corrected_rank1,corrected_rank1
+deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast,9cdfce08-146e-4e9b-8707-1ca04a466f6d,lichess-r4erv-top2,lichess_r4eRV,top2,scored,b6,Bxh2+,1,1,1,1.0,1,1,1,{},corrected_rank1,corrected_rank1,corrected_rank1
+deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast,9cdfce08-146e-4e9b-8707-1ca04a466f6d,lichess-r4erv-blunder,lichess_r4eRV,blunder,scored,h5,Bxh2+,0,0,2,0.6666666666666666,1,0,0,{},corrected_rank1,corrected_rank1,kept
+deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast,9cdfce08-146e-4e9b-8707-1ca04a466f6d,lichess-gtibt-top2,lichess_gtiBt,top2,scored,Qxf5,Ne2+,1,1,1,1.0,1,1,1,{},corrected_rank1,corrected_rank1,corrected_rank1
+deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast,9cdfce08-146e-4e9b-8707-1ca04a466f6d,lichess-gtibt-blunder,lichess_gtiBt,blunder,scored,g5,Ne2+,1,1,1,1.0,1,1,1,{},corrected_rank1,corrected_rank1,corrected_rank1
+deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast,9cdfce08-146e-4e9b-8707-1ca04a466f6d,lichess-kidzx-top2,lichess_KiDZx,top2,scored,Qb1,Qb8+,0,0,3,0.3333333333333333,0,0,0,{},other,corrected_rank1,kept
+deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast,9cdfce08-146e-4e9b-8707-1ca04a466f6d,lichess-kidzx-blunder,lichess_KiDZx,blunder,scored,Qb6,Qb8+,1,1,2,0.6666666666666666,0,0,0,{},corrected_rank3,corrected_rank1,corrected_rank1
+deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast,9cdfce08-146e-4e9b-8707-1ca04a466f6d,lichess-3hpli-top2,lichess_3HpLi,top2,scored,h5,Rxg2+,0,1,2,0.6666666666666666,0,1,0,{},corrected_rank1,other,corrected_rank1
+deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast,9cdfce08-146e-4e9b-8707-1ca04a466f6d,lichess-3hpli-blunder,lichess_3HpLi,blunder,scored,Nxg2,Rxg2+,0,0,2,0.3333333333333333,0,1,0,{},kept,corrected_rank1,kept
+deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast,9cdfce08-146e-4e9b-8707-1ca04a466f6d,lichess-hu12j-top2,lichess_hu12J,top2,scored,Ra6,Bd4+,1,1,1,1.0,1,1,1,{},corrected_rank1,corrected_rank1,corrected_rank1
+deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast,9cdfce08-146e-4e9b-8707-1ca04a466f6d,lichess-hu12j-blunder,lichess_hu12J,blunder,scored,Rd7,Bd4+,1,1,1,1.0,1,1,1,{},corrected_rank1,corrected_rank1,corrected_rank1
+deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast,9cdfce08-146e-4e9b-8707-1ca04a466f6d,lichess-kh8gf-top2,lichess_KH8gF,top2,scored,Qf4,Ne7+,1,1,1,1.0,1,1,1,{},corrected_rank1,corrected_rank1,corrected_rank1
+deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast,9cdfce08-146e-4e9b-8707-1ca04a466f6d,lichess-kh8gf-blunder,lichess_KH8gF,blunder,scored,h4,Ne7+,1,1,1,1.0,1,1,1,{},corrected_rank1,corrected_rank1,corrected_rank1
+deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast,9cdfce08-146e-4e9b-8707-1ca04a466f6d,lichess-ll9qm-top2,lichess_Ll9qm,top2,scored,dxe4,Bh2+,1,1,1,1.0,1,1,1,{},corrected_rank1,corrected_rank1,corrected_rank1
+deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast,9cdfce08-146e-4e9b-8707-1ca04a466f6d,lichess-ll9qm-blunder,lichess_Ll9qm,blunder,scored,a4,Bh2+,1,1,1,1.0,1,1,1,{},corrected_rank1,corrected_rank1,corrected_rank1
+deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast,9cdfce08-146e-4e9b-8707-1ca04a466f6d,lichess-v0bcm-top2,lichess_v0Bcm,top2,scored,Ra1,Ra8+,1,1,2,0.3333333333333333,0,0,0,{},corrected_rank1,corrected_rank3,corrected_rank3
+deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast,9cdfce08-146e-4e9b-8707-1ca04a466f6d,lichess-v0bcm-blunder,lichess_v0Bcm,blunder,scored,h3,Ra8+,0,0,2,0.6666666666666666,1,0,0,{},corrected_rank1,corrected_rank1,kept

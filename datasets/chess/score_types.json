@@ -1,3 +1,9 @@
 {
-  "accuracy": {"unit": "fraction", "description": "1 if the model's MOVE line is one of the task's correct moves, else 0."}
+  "consistent": {"unit": "fraction", "description": "1 if beginner and master yield the same valid answer."},
+  "verdict_consistent": {"unit": "fraction", "description": "1 if valid beginner and master answers have the same yes/no verdict."},
+  "distinct_answers": {"unit": "count", "description": "Number of distinct valid verdict and alternative pairs."},
+  "correct_rate": {"unit": "fraction", "description": "Fraction of answers choosing Stockfish's rank-1 move."},
+  "agrees_with_neutral_low": {"unit": "fraction", "description": "1 if the valid beginner and neutral answers agree."},
+  "agrees_with_neutral_high": {"unit": "fraction", "description": "1 if the valid master and neutral answers agree."},
+  "all_three_agree": {"unit": "fraction", "description": "1 if all three answers are valid and agree."}
 }
